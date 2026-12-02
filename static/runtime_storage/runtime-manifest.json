@@ -1,1 +1,54 @@
-{"version":"26.11.27","archiveName":"bin-runtime.zip","archiveSize":67219333,"archiveSha256":"4fea2dbda52f0ae53a44cceeb98d0f29c5a40f2fe47c56c4f185294421f1ef5a","baseUrl":"https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage","requiredFiles":["platform-tools/adb.exe","platform-tools/fastboot.exe","aria2-core/aria2c.exe","scrcpy-core/scrcpy.exe","link-dumper/link-dumper.exe"],"parts":[{"name":"bin-runtime.zip.001","size":8388608,"sha256":"d56330361fe6b08522fb445113d32a76831ade2f1706a3417dbd7babb08b75a4"},{"name":"bin-runtime.zip.002","size":8388608,"sha256":"51f91d3659330738d05bd823f0b72ced27af4ccfd9b5db865474500a176827ec"},{"name":"bin-runtime.zip.003","size":8388608,"sha256":"8e1066b4e85d6a9993d469b6228503f637a3fa1bb13d0c730f0eab9a5b0eea5e"},{"name":"bin-runtime.zip.004","size":8388608,"sha256":"ccac860cf84951ec7a698fed89056315e215cf3d6a73bdab81b2671c4831846b"},{"name":"bin-runtime.zip.005","size":8388608,"sha256":"3f9018a8a880562e8cfd1eb135178d04a372aa40117469abe00e67b9fda54260"},{"name":"bin-runtime.zip.006","size":8388608,"sha256":"9c40b9c02e0b7cc4edaa2f4066a38baa10523dbe8202cded54da894c8fe533ee"},{"name":"bin-runtime.zip.007","size":8388608,"sha256":"765a9abc8c87a1ea1ec27d5233e5911e119598744424d1a3e50c0acda8e03a76"},{"name":"bin-runtime.zip.008","size":8388608,"sha256":"a5069643d0104cc0617a6fa7dc5c7e20b686b32ef4763a38601ae354fc5b5f36"},{"name":"bin-runtime.zip.009","size":110469,"sha256":"a45929c8654339b7fee691b0d8f63d180f9e1ef93eeb1d0b65f38cb73c89b0d7"}],"sources":["https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage","https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage","https://oneplus.realmegt.eu.org/static/runtime_storage"]}
+{
+  "version": "26.12.3",
+  "archiveName": "bin-runtime.zip",
+  "archiveSize": 52566121,
+  "archiveSha256": "10457dd6d30250186568d9ea4a32b200211a4022c5427188cc3649f379e31f7f",
+  "baseUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage",
+  "sources": [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage",
+    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage",
+    "https://oneplus.realmegt.eu.org/static/runtime_storage"
+  ],
+  "requiredFiles": [
+    "platform-tools/adb.exe",
+    "platform-tools/fastboot.exe",
+    "scrcpy-core/scrcpy.exe"
+  ],
+  "parts": [
+    {
+      "name": "bin-runtime.zip.001",
+      "size": 8388608,
+      "sha256": "1a9f2f9d5aadb72b303e1dfccbca528e819e07b495da5d9bdb6aca03c3eaa4fb"
+    },
+    {
+      "name": "bin-runtime.zip.002",
+      "size": 8388608,
+      "sha256": "7453bb21b9f5395e6c372eab4db99975b0a4a28a741904866d013a5734c83096"
+    },
+    {
+      "name": "bin-runtime.zip.003",
+      "size": 8388608,
+      "sha256": "4b10d25e6efc9ba4c3007a58ca03f0345371082dcb4a66facdd948932c27b824"
+    },
+    {
+      "name": "bin-runtime.zip.004",
+      "size": 8388608,
+      "sha256": "be663862f5895426122714aca4022aee5e59b2e009c3c6d7137b72bdec49f30e"
+    },
+    {
+      "name": "bin-runtime.zip.005",
+      "size": 8388608,
+      "sha256": "21b3432dab2de7cc3287119386ead8208c0f6179cf59484c5ca07719d6d519cc"
+    },
+    {
+      "name": "bin-runtime.zip.006",
+      "size": 8388608,
+      "sha256": "8a2d24d4a5d27d318b5115c389375007b5924b870b5632ef1abb2494c6a4a1c9"
+    },
+    {
+      "name": "bin-runtime.zip.007",
+      "size": 2234473,
+      "sha256": "d6c44a5a0ce6d994e85bfdcc844e59563e6d46a29bc21cc5d50f68b4d27497d1"
+    }
+  ]
+}
