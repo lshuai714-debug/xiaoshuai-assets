@@ -2,7 +2,7 @@
   "version": "26.12.3",
   "archiveName": "bin-runtime.zip",
   "archiveSize": 52566121,
-  "archiveSha256": "10457dd6d30250186568d9ea4a32b200211a4022c5427188cc3649f379e31f7f",
+  "archiveSha256": "edd3109261897529d499ebcbd7f53b7900bebc4d12791ea3e370859e39a531d7",
   "baseUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage",
   "sources": [
     "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage",
@@ -18,27 +18,27 @@
     {
       "name": "bin-runtime.zip.001",
       "size": 8388608,
-      "sha256": "1a9f2f9d5aadb72b303e1dfccbca528e819e07b495da5d9bdb6aca03c3eaa4fb"
+      "sha256": "365421cdf5d7a47e349c50205e501b7592641e375a7c67e6436c5d5155371c77"
     },
     {
       "name": "bin-runtime.zip.002",
       "size": 8388608,
-      "sha256": "7453bb21b9f5395e6c372eab4db99975b0a4a28a741904866d013a5734c83096"
+      "sha256": "69d553367e9f557580cf13fe8fea0f09e7d6a1c9cb1d69d9d10733de3cf404ab"
     },
     {
       "name": "bin-runtime.zip.003",
       "size": 8388608,
-      "sha256": "4b10d25e6efc9ba4c3007a58ca03f0345371082dcb4a66facdd948932c27b824"
+      "sha256": "3559e30dc9f1ed3a246c9778ef8ef1ccab12c73d6b46d73161101503269476b5"
     },
     {
       "name": "bin-runtime.zip.004",
       "size": 8388608,
-      "sha256": "be663862f5895426122714aca4022aee5e59b2e009c3c6d7137b72bdec49f30e"
+      "sha256": "12d3f06f1b247a6ab605e1c5de6d83e9c7972346d2c62254869ab9b9b901b2b5"
     },
     {
       "name": "bin-runtime.zip.005",
       "size": 8388608,
-      "sha256": "21b3432dab2de7cc3287119386ead8208c0f6179cf59484c5ca07719d6d519cc"
+      "sha256": "51d89b54acac76938adc094575157ed5319cef56f2be60901727ceceae2c53f8"
     },
     {
       "name": "bin-runtime.zip.006",
@@ -48,7 +48,884 @@
     {
       "name": "bin-runtime.zip.007",
       "size": 2234473,
-      "sha256": "d6c44a5a0ce6d994e85bfdcc844e59563e6d46a29bc21cc5d50f68b4d27497d1"
+      "sha256": "daa1653dd3664c6f9a8d804847ae91e2be892fd7ce0a2530eb3d309513a11792"
+    }
+  ],
+  "files": [
+    {
+      "path": "app-tools/7z.dll",
+      "size": 1317376,
+      "sha256": "a575175338706d1473e2bebe1cd811283c63c697a17c0865de85ede345898af6"
+    },
+    {
+      "path": "app-tools/7z.exe",
+      "size": 357376,
+      "sha256": "2f17553a71ad019d64ad83b79c82c3f824491281c9ef514dad8006918319e6ff"
+    },
+    {
+      "path": "app-tools/app/一加/oneplus_coloros16-.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/app/一加/oneplus_coloros17.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/app/真我/realme_coloros16-.apk.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/app/真我/realme_coloros17.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/AppLabelHelper.dex",
+      "size": 4356,
+      "sha256": "ea4b5352c646decd5accc0da4a5d940b7ec0a987d88c1fe6dca4c58e59047345"
+    },
+    {
+      "path": "app-tools/edl/SDM450/DevprgProgrammer.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SDM670_710_712/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SDM670_710_712/DevprgProgrammer2.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SDM675_678_730_730G_732_765_765G_768G/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SDM675_678_730_730G_732_765_765G_768G/DevprgProgrammer2.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SDM845/DevprgProgrammer.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM4250_460/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM4250_460/DevprgProgrammer2.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM4250_460/DevprgProgrammer3.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM4250_460/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM4250_460/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM4350_480/DevprgProgrammer.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM4350_480/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM4350_480/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6115_662_6sGen1/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6115_662_6sGen1/DevprgProgrammer2.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6115_662_6sGen1/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6115_662_6sGen1/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6125_665/DevprgProgrammer.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6375_695_6sGen3/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6375_695_6sGen3/DevprgProgrammer2.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6375_695_6sGen3/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6375_695_6sGen3/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6450_6Gen1/DevprgProgrammer.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6450_6Gen1/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM6450_6Gen1/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7225_750G/DevprgProgrammer.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7325_778G/DevprgProgrammer.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7435_7sGen2/DevprgProgrammer.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7435_7sGen2/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7435_7sGen2/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7475_7+Gen2/DevprgProgrammer.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7475_7+Gen2/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7475_7+Gen2/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7550_7Gen3/DevprgProgrammer.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7675_7+Gen3/DevprgProgrammer.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7675_7+Gen3/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM7675_7+Gen3/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8150_855/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8150_855/DevprgProgrammer2.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8250_865_870/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8250_865_870/DevprgProgrammer2.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8250_865_870/DevprgProgrammer3.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8350_888_888Plus/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8350_888_888Plus/DevprgProgrammer2.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8350_888_888Plus/DevprgProgrammer3.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8350_888_888Plus/DevprgProgrammer4.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8350_888_888Plus/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8350_888_888Plus/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8450_8Gen1/DevprgProgrammer1.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8450_8Gen1/DevprgProgrammer2.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8450_8Gen1/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8450_8Gen1/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8475_8+Gen1Plus/DevprgProgrammer.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8475_8+Gen1Plus/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8475_8+Gen1Plus/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8550_8Gen2_8+Gen2/DevprgProgrammer1.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8550_8Gen2_8+Gen2/DevprgProgrammer2.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8550_8Gen2_8+Gen2/DevprgProgrammer3.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8550_8Gen2_8+Gen2/DevprgProgrammer4.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8550_8Gen2_8+Gen2/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8550_8Gen2_8+Gen2/Digest4.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8550_8Gen2_8+Gen2/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8550_8Gen2_8+Gen2/Sign4.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8650_8Gen3/DevprgProgrammer1.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8650_8Gen3/DevprgProgrammer2.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8650_8Gen3/DevprgProgrammer3.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8650_8Gen3/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8650_8Gen3/Digest3.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8650_8Gen3/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8650_8Gen3/Sign3.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8735_8sGen4/8sGen4引导发送失败时尝试更换8Elite的Digest.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8735_8sGen4/DevprgProgrammer1.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8735_8sGen4/DevprgProgrammer2.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8735_8sGen4/Digest_SM8750_8Elite.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8735_8sGen4/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8735_8sGen4/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8750_8Elite/DevprgProgrammer1.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8750_8Elite/DevprgProgrammer2.melf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8750_8Elite/DevprgProgrammer3.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8750_8Elite/Digest.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8750_8Elite/Digest3.elf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8750_8Elite/Sign.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/edl/SM8750_8Elite/Sign3.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/fh_loader.exe",
+      "size": 485888,
+      "sha256": "84bec0a6b64f38104e8ce8f7940c5aa701b9c59f0010cbd79e38ce0c3f7a2722"
+    },
+    {
+      "path": "app-tools/gpttool.exe",
+      "size": 98816,
+      "sha256": "ebc24fa2105de8ed025e4a647d67decae8a18b14a5d71d952cb99c71b30c4016"
+    },
+    {
+      "path": "app-tools/img/misc_tofastbootd_2.img",
+      "size": 8192,
+      "sha256": "f1b5f0019a2e31fe4977b185fa843745e03a9508987c4fcd87b5568558a11200"
+    },
+    {
+      "path": "app-tools/img/misc_tofastbootd.img",
+      "size": 8192,
+      "sha256": "aa74ffff731be318de04007336aaf503c214e15e1dab93fc155e8bb98a910907"
+    },
+    {
+      "path": "app-tools/img/misc_torecovery.img",
+      "size": 8192,
+      "sha256": "837cb829cafa2a6f620266319708ef8820e74717981ee63250afb007c521eed3"
+    },
+    {
+      "path": "app-tools/libusb-1.0.dll",
+      "size": 233047,
+      "sha256": "71635a041ccf3291d28f542af3679b0ae237d9bb0820a7ebb0d372de2ef80a26"
+    },
+    {
+      "path": "app-tools/libwinpthread-1.dll",
+      "size": 242128,
+      "sha256": "5610ca6415100dac76d2d74b3253b750c71e0c829eba47e4df9ceca30b37f254"
+    },
+    {
+      "path": "app-tools/lpmake.exe",
+      "size": 1044992,
+      "sha256": "7bd9e42d29f57b3a919582a11a1874eacfcbd0f4a5e0c6895253bed112ed7c9a"
+    },
+    {
+      "path": "app-tools/lsusb.exe",
+      "size": 75264,
+      "sha256": "9092f5c1ea25cc9febaee92341d8538a4d5e2749a7846388fb1f53befb62c980"
+    },
+    {
+      "path": "app-tools/magiskboot.exe",
+      "size": 924672,
+      "sha256": "4019a9a9891e7ee88bbc1490c2c60e0f5ee1b72cd226073659e8c7b9c570b4d4"
+    },
+    {
+      "path": "app-tools/MagiskPatcher.csv",
+      "size": 10489,
+      "sha256": "1937cd1525baefb8b4379f4814391f1e52c61ca1c1af28b8147829082b9b14ad"
+    },
+    {
+      "path": "app-tools/MagiskPatcher.exe",
+      "size": 56320,
+      "sha256": "b48918ce67c242a72fb518cacb748a0bbd9b71382e6de0f3d747825c0e63dba6"
+    },
+    {
+      "path": "app-tools/payload_dumper_plus.exe",
+      "size": 13107295,
+      "sha256": "b03a3caa1fd887b3a212f53ce6e474b51739962e4e08acaa47d7e384ead20105"
+    },
+    {
+      "path": "app-tools/payload_dumper_rust.exe",
+      "size": 3870720,
+      "sha256": "74f89dfa34ad2ae791469ea5b8462eba38e1478c36d535d2b353ccf3a3ac67fe"
+    },
+    {
+      "path": "app-tools/QSaharaServer.exe",
+      "size": 53248,
+      "sha256": "21c8439cbf5d2a6c355c8bc27974aa42a86297522f51f763a5eabd9bfc3032f8"
+    },
+    {
+      "path": "app-tools/simg2img.exe",
+      "size": 129536,
+      "sha256": "1bf985e85e7764d20e5379ed03e1356b67b40fe87d85cbbcf08e654aa2824f29"
+    },
+    {
+      "path": "app-tools/twoad/my_company.img",
+      "size": 335872,
+      "sha256": "84f4ca8f46ddb044fbada968232ae3e4b723648432780630e18e0a875c4035e0"
+    },
+    {
+      "path": "app-tools/twoad/my_preload.img",
+      "size": 2150400,
+      "sha256": "a720c55e6a3708f0d47296948c0d6086c87972ee29c19edd4bc436ea5d399b08"
+    },
+    {
+      "path": "app-tools/yc/apps/1.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/2.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/春秋检测.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/牛头人32.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/隐藏应用列表3.4.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/ApplistDetector2.4.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/Holmes.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/KsuWebUI.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/luna.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/apps/Momo_4.4.1.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/config/config.json",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/config/keybox.xml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/config/magisk.db",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/config/modules_config.db-wal",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/config/target.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/modules/1.zip",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/modules/2.zip",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/modules/3.zip",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/modules/5.zip",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/modules/6.zip",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/modules/内核模块1.kpm",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/modules/内核模块2.kpm",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app-tools/yc/xiaoshuai.zip",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/APatch/APatch_11282_e8e4651_HEAD-release-signed.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/APatch/APatch_vivo_11288_f814326_HEAD-release-signed.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/FolkPatch/FolkPatch_115404_0f3f42ba_on_main-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/FolkPatch/FolkPatch_vivo_115414_20d92c84_on_HEAD-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/KernelSU_Next/KernelSU_Next_v3.4.2_33355-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/KernelSU_Next/KernelSU_Next_v3.4.2-198-g7ccf6147_vivo_33571-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/KernelSU/KernelSU_v3.3.1_32680-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/KernelSU/KernelSU_v3.3.1-50-g64833c00_vivo_32742-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/kitsunemask/KitsuneMask_R6687BB53-kitsune.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/magisk_Alpha/Magisk-alpha-v31.1.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/magisk/Magisk-v31.1.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/ReSukiSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-universal-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/ReSukiSU/ReSukiSU_v4.2.0-rc3_35171-universal-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/SukiSU_Ultra/SukiSU_Nova_v-manager-ci_vivo_30011-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/SukiSU_Ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/all-in-one-signature.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/antumbra-mt6993.exe",
+      "size": 7143424,
+      "sha256": "1db5bf35be07903d9c47525ded68a1fc9032292369d1856f659abbd008a31699"
+    },
+    {
+      "path": "mtk-tools/antumbra.exe",
+      "size": 8274944,
+      "sha256": "c3984d7df5d3de1ac4d9303f1ce08254a41ba8e911f1aea6814d531068b21360"
+    },
+    {
+      "path": "mtk-tools/da/MT6991_9400/DA_MT6991_9400.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/da/MT6991_9400/MT6991_preloader.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/da/MT6991_9400/OPLUS_mt6991.auth",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/da/MT6993_9500/all-in-one-signature.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/da/MT6993_9500/DA_MT6993_9500.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/LICENSE",
+      "size": 34523,
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "mtk-tools/NOTICE.txt",
+      "size": 1720,
+      "sha256": "f4c4d02a0ec24feea2c186bad9a680732ce9110008f3b324c2e6adf62cdb6af1"
+    },
+    {
+      "path": "mtk-tools/patches/0001-progress-report.patch",
+      "size": 1437,
+      "sha256": "3cb8abe3f78979e2b738a0ec09d47db1e13428e7b086090cebe6dfb39f0bfdf7"
+    },
+    {
+      "path": "mtk-tools/PenumbraDrivers.exe",
+      "size": 3564496,
+      "sha256": "26184b7fc658648520aca5840578d96141a06e4846e1abd5e2e79d30fa66cba6"
+    },
+    {
+      "path": "platform-tools/adb.exe",
+      "size": 5857056,
+      "sha256": "e1657ca239bcf53f60dd622a8476d51b8df3c2a3169f7b6082142942560627ed"
+    },
+    {
+      "path": "platform-tools/AdbWinApi.dll",
+      "size": 108320,
+      "sha256": "fd96c88a315ba271018c0b54e7d696aba16d6bac132d9afc49b60cb14e4a822c"
+    },
+    {
+      "path": "platform-tools/AdbWinUsbApi.dll",
+      "size": 73504,
+      "sha256": "25bb8b33eeb702b340defcf078eb249420c885b8f4fedfc3fc56ada66bcdbc14"
+    },
+    {
+      "path": "platform-tools/fastboot.exe",
+      "size": 1807136,
+      "sha256": "9b9281147b9a79ef7e28b9d6856771933fc08debb33861ce298b3eb9c21715b9"
+    },
+    {
+      "path": "scrcpy-core/avcodec-61.dll",
+      "size": 5522432,
+      "sha256": "1c019897a5956d5fe9e4d4b3509bcceaee8062f3fbe67f564080f225f779ae7b"
+    },
+    {
+      "path": "scrcpy-core/avformat-61.dll",
+      "size": 629248,
+      "sha256": "e51f8ca63e995cf15c57262d7ad0977b8df9289f0558882175153e2e16ace9ea"
+    },
+    {
+      "path": "scrcpy-core/avutil-59.dll",
+      "size": 1031680,
+      "sha256": "3d22a2b033c9b88f2903ebf86e66b66fe79b8f8f03c8bb23c56f1d9b6c81380d"
+    },
+    {
+      "path": "scrcpy-core/icon.png",
+      "size": 6530,
+      "sha256": "8e8ca237898faa16014cdd118396af53405b423f3db0508c50cc3edce08eb313"
+    },
+    {
+      "path": "scrcpy-core/libusb-1.0.dll",
+      "size": 215741,
+      "sha256": "7016ca854cc694f41a46c1a853df9971eb76eaf824eb8d530493daad1b7ee1c5"
+    },
+    {
+      "path": "scrcpy-core/scrcpy-console.bat",
+      "size": 51,
+      "sha256": "b49a3eb642898269e7e690e80f3de17898f966f69e75f11abeb31eb7023b0ee5"
+    },
+    {
+      "path": "scrcpy-core/scrcpy-noconsole.vbs",
+      "size": 212,
+      "sha256": "3ccda94c161f18cef07c50d4d3c4913eb883d4b0fe3b939c35fae52784fb1d2b"
+    },
+    {
+      "path": "scrcpy-core/scrcpy-server",
+      "size": 90164,
+      "sha256": "7e70323ba7f259649dd4acce97ac4fefbae8102b2c6d91e2e7be613fd5354be0"
+    },
+    {
+      "path": "scrcpy-core/scrcpy.exe",
+      "size": 714826,
+      "sha256": "0dddd69d062c112034c17e685cfa6f9d160938483ae6a318e163b87dd6c94575"
+    },
+    {
+      "path": "scrcpy-core/SDL2.dll",
+      "size": 1786368,
+      "sha256": "42fd91b21bdbf406a03aa4dbf40997ed4032b0f67568c42d9acf1fe66b842d8d"
+    },
+    {
+      "path": "scrcpy-core/swresample-5.dll",
+      "size": 123392,
+      "sha256": "23d223e4a4ca4747927b6c027b1b1752cdd74667aabd0acd6f44a51beaf3c828"
+    },
+    {
+      "path": "usb-driver/必备驱动.exe",
+      "size": 15490784,
+      "sha256": "57dc58123b2fea7e3214f9388d9ed6b5f361a44ca1a4e1ad1b7ab0273a3a0249"
     }
   ]
 }

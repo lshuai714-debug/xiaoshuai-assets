@@ -1,0 +1,41 @@
+Third-party component notice
+============================
+
+Component: Penumbra / Antumbra
+Version:   2.0.0 (with local progress-reporting patch)
+License:   AGPL-3.0-or-later (see LICENSE in this folder)
+Upstream:  https://github.com/shomykohai/penumbra
+Source:    https://github.com/shomykohai/penumbra/tree/v2.0.0
+
+Files in this folder:
+  - antumbra.exe              Locally built from the upstream v2.0.0 source with
+                              patches/0001-progress-report.patch applied
+  - PenumbraDrivers.exe       Official unmodified driver installer
+  - LICENSE                   Upstream license text
+  - patches/0001-progress-report.patch
+                              The only source modification
+
+What the patch does
+-------------------
+When the environment variable ANTUMBRA_PROGRESS=1 is set, the progress helper
+also prints machine-readable lines to stdout:
+
+    MTK_PROGRESS <written> <total>
+
+This lets XiaoshuaiTools display a real percentage. The patch does not alter
+any device/flash logic.
+
+AGPL compliance
+---------------
+antumbra.exe is a modified version of Penumbra. The complete corresponding
+source is the upstream v2.0.0 source tree plus the patch in this folder.
+Because XiaoshuaiTools itself is closed source, the modified antumbra source
+MUST be published under AGPL-3.0-or-later. If you redistribute XiaoshuaiTools,
+
+  1. Publish a fork of https://github.com/shomykohai/penumbra at tag v2.0.0
+     with patches/0001-progress-report.patch applied, and
+  2. Replace the "Source:" line above with the public URL of that fork.
+
+PenumbraDrivers.exe is redistributed unmodified. No Penumbra source code is
+compiled into or linked with XiaoshuaiTools; it is invoked only as a separate
+process.

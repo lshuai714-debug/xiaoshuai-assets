@@ -1,0 +1,39 @@
+﻿diff --git a/d:/a/all_tools/5/app/src/cli/helpers/progress_bar.rs b/d:/a/all_tools/output/antumbra-mod/app/src/cli/helpers/progress_bar.rs
+index 1709459..ae3cde5 100644
+--- a/d:/a/all_tools/5/app/src/cli/helpers/progress_bar.rs
++++ b/d:/a/all_tools/output/antumbra-mod/app/src/cli/helpers/progress_bar.rs
+@@ -34,12 +34,26 @@ impl AntumbraProgress {
+         Self { pb, prefix }
+     }
+ 
++    /// Emit a machine-readable progress line when requested by the host app.
++    fn report(&self, written: u64) {
++        if std::env::var_os("ANTUMBRA_PROGRESS").is_none() {
++            return;
++        }
++        use std::io::Write;
++        let total = self.pb.length().unwrap_or(0);
++        let mut stdout = std::io::stdout();
++        let _ = writeln!(stdout, "MTK_PROGRESS {} {}", written, total);
++        let _ = stdout.flush();
++    }
++
+     pub fn update(&self, written: u64, msg: &str) {
+         self.pb.set_position(written);
+         self.pb.set_message(msg.to_string());
++        self.report(written);
+     }
+ 
+     pub fn finish(&self, msg: &str) {
++        self.report(self.pb.length().unwrap_or(0));
+         self.pb.finish_with_message(msg.to_string());
+     }
+ 
+@@ -51,6 +65,7 @@ impl AntumbraProgress {
+         if self.pb.length() != Some(total) {
+             self.pb.set_length(total);
+         }
++        self.report(self.pb.position());
+     }
+ 
+     pub fn get_callback<'a>(
