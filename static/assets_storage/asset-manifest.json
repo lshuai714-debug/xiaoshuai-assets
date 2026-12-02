@@ -1,12 +1,13 @@
 {
   "version": "26.12.3",
-  "baseUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
+  "baseUrl": "https://id5ya383cmsl4w.1yunpan.com",
   "sources": [
+    "https://id5ya383cmsl4w.1yunpan.com",
     "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://oneplus.realmegt.eu.org/static/assets_storage"
   ],
-  "generatedAt": "2026-12-02T19:04:04.650Z",
+  "generatedAt": "2026-12-02T22:22:02.365Z",
   "groups": {
     "edl:SDM450": [
       {
