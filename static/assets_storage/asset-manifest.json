@@ -1,5 +1,5 @@
 {
-  "version": "26.12.4",
+  "version": "26.12.5",
   "baseUrl": "https://id5ya383cmsl4w.1yunpan.com",
   "sources": [
     "https://id5ya383cmsl4w.1yunpan.com",
@@ -7,7 +7,7 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://oneplus.realmegt.eu.org/static/assets_storage"
   ],
-  "generatedAt": "2026-12-03T17:18:32.323Z",
+  "generatedAt": "2026-12-03T18:34:39.327Z",
   "groups": {
     "edl:SDM450": [
       {
