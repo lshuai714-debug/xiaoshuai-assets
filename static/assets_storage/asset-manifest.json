@@ -1,5 +1,5 @@
 {
-  "version": "26.12.3",
+  "version": "26.12.4",
   "baseUrl": "https://id5ya383cmsl4w.1yunpan.com",
   "sources": [
     "https://id5ya383cmsl4w.1yunpan.com",
@@ -7,7 +7,7 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://oneplus.realmegt.eu.org/static/assets_storage"
   ],
-  "generatedAt": "2026-12-02T22:22:02.365Z",
+  "generatedAt": "2026-12-03T17:18:32.323Z",
   "groups": {
     "edl:SDM450": [
       {
@@ -715,36 +715,56 @@
     ],
     "mtk:9400": [
       {
-        "path": "mtk-tools/da/MT6991_9400/DA_MT6991_9400.bin",
-        "size": 1373504,
-        "sha256": "7b2b86e388057ccd1d8c64451ed6a6fe1adf92081d270ebc0508a9e91f51c5b2"
+        "path": "mtk-tools/mtk-assets/d9400/antumbra_core.dll",
+        "size": 2160128,
+        "sha256": "f134bf0f39e1de70b8fea1d30e29f1b94c6396b209445c1784d863ed479de68b"
       },
       {
-        "path": "mtk-tools/da/MT6991_9400/MT6991_preloader.bin",
+        "path": "mtk-tools/mtk-assets/d9400/MT6991_DA1.bin",
+        "size": 829568,
+        "sha256": "fcabc722cf1c83db12137fb427a1ec903c16dc0e3cb0e566ca1336b8b825c895"
+      },
+      {
+        "path": "mtk-tools/mtk-assets/d9400/MT6991_DA2.bin",
+        "size": 543608,
+        "sha256": "bc35cf80be2d1011746e609582c5e683a5ae74d21a526d3f57203368d510095e"
+      },
+      {
+        "path": "mtk-tools/mtk-assets/d9400/MT6991_preloader.bin",
         "size": 1101824,
         "sha256": "a731b7c0fba457c9de91aa99977a8f6aa74746eb5132a0ebc039a0c6978f0e14"
       },
       {
-        "path": "mtk-tools/da/MT6991_9400/OPLUS_mt6991.auth",
+        "path": "mtk-tools/mtk-assets/d9400/OPLUS_DA_mt6991.bin",
+        "size": 1373364,
+        "sha256": "86d986c67c8fcc7bc35322214913837053c405e17f3dd604c8b0e1c25858c522"
+      },
+      {
+        "path": "mtk-tools/mtk-assets/d9400/OPLUS_mt6991.auth",
         "size": 2272,
         "sha256": "747b4da7888fe592d22f32d76236f349e5b6b2fa7b442a5653f60209903f0e3f"
+      },
+      {
+        "path": "mtk-tools/mtk-assets/d9400/payloads/heapbait_sram.bin",
+        "size": 4088,
+        "sha256": "10a329123f0893ace0d343d813eb035f722fc816b06f2b1e4a56cfa5c205b4bb"
       }
     ],
     "mtk:9500": [
       {
-        "path": "mtk-tools/da/MT6993_9500/all-in-one-signature.bin",
-        "size": 209088,
-        "sha256": "df9f6cd4dcbbce07906abd1bfb2d486401f493eb6e5144f42fc05482993f7d75"
+        "path": "mtk-tools/mtk-assets/d9500/auth_sv5.auth",
+        "size": 2272,
+        "sha256": "3be23bc3b3cac037485983e15131bf3089d0842c127fc9b86d193c5215208702"
       },
       {
-        "path": "mtk-tools/da/MT6993_9500/DA_MT6993_9500.bin",
+        "path": "mtk-tools/mtk-assets/d9500/DA_MT6993_售后V4.6.bin",
         "size": 1886224,
         "sha256": "49a039d289fd57f016562fd3996d71289f6072d2fb2b1a97182ced7519ccbfdf"
       },
       {
-        "path": "mtk-tools/all-in-one-signature.bin",
-        "size": 209088,
-        "sha256": "df9f6cd4dcbbce07906abd1bfb2d486401f493eb6e5144f42fc05482993f7d75"
+        "path": "mtk-tools/mtk-assets/d9500/preloader_k6993v1_64.bin",
+        "size": 1234884,
+        "sha256": "a2a03b24881bef4dfb3d705b1d78f447240912ae5b8dcc5b9ceaa390f5d89bb8"
       }
     ]
   },
@@ -1379,35 +1399,55 @@
       "size": 9178797,
       "sha256": "022c49b18573f416faad3f9bb27ecca4ee745914cb2c3f87563e047408213b8a"
     },
-    "mtk-tools/da/MT6991_9400/DA_MT6991_9400.bin": {
+    "mtk-tools/mtk-assets/d9400/antumbra_core.dll": {
       "group": "mtk:9400",
-      "size": 1373504,
-      "sha256": "7b2b86e388057ccd1d8c64451ed6a6fe1adf92081d270ebc0508a9e91f51c5b2"
+      "size": 2160128,
+      "sha256": "f134bf0f39e1de70b8fea1d30e29f1b94c6396b209445c1784d863ed479de68b"
     },
-    "mtk-tools/da/MT6991_9400/MT6991_preloader.bin": {
+    "mtk-tools/mtk-assets/d9400/MT6991_DA1.bin": {
+      "group": "mtk:9400",
+      "size": 829568,
+      "sha256": "fcabc722cf1c83db12137fb427a1ec903c16dc0e3cb0e566ca1336b8b825c895"
+    },
+    "mtk-tools/mtk-assets/d9400/MT6991_DA2.bin": {
+      "group": "mtk:9400",
+      "size": 543608,
+      "sha256": "bc35cf80be2d1011746e609582c5e683a5ae74d21a526d3f57203368d510095e"
+    },
+    "mtk-tools/mtk-assets/d9400/MT6991_preloader.bin": {
       "group": "mtk:9400",
       "size": 1101824,
       "sha256": "a731b7c0fba457c9de91aa99977a8f6aa74746eb5132a0ebc039a0c6978f0e14"
     },
-    "mtk-tools/da/MT6991_9400/OPLUS_mt6991.auth": {
+    "mtk-tools/mtk-assets/d9400/OPLUS_DA_mt6991.bin": {
+      "group": "mtk:9400",
+      "size": 1373364,
+      "sha256": "86d986c67c8fcc7bc35322214913837053c405e17f3dd604c8b0e1c25858c522"
+    },
+    "mtk-tools/mtk-assets/d9400/OPLUS_mt6991.auth": {
       "group": "mtk:9400",
       "size": 2272,
       "sha256": "747b4da7888fe592d22f32d76236f349e5b6b2fa7b442a5653f60209903f0e3f"
     },
-    "mtk-tools/da/MT6993_9500/all-in-one-signature.bin": {
-      "group": "mtk:9500",
-      "size": 209088,
-      "sha256": "df9f6cd4dcbbce07906abd1bfb2d486401f493eb6e5144f42fc05482993f7d75"
+    "mtk-tools/mtk-assets/d9400/payloads/heapbait_sram.bin": {
+      "group": "mtk:9400",
+      "size": 4088,
+      "sha256": "10a329123f0893ace0d343d813eb035f722fc816b06f2b1e4a56cfa5c205b4bb"
     },
-    "mtk-tools/da/MT6993_9500/DA_MT6993_9500.bin": {
+    "mtk-tools/mtk-assets/d9500/auth_sv5.auth": {
+      "group": "mtk:9500",
+      "size": 2272,
+      "sha256": "3be23bc3b3cac037485983e15131bf3089d0842c127fc9b86d193c5215208702"
+    },
+    "mtk-tools/mtk-assets/d9500/DA_MT6993_售后V4.6.bin": {
       "group": "mtk:9500",
       "size": 1886224,
       "sha256": "49a039d289fd57f016562fd3996d71289f6072d2fb2b1a97182ced7519ccbfdf"
     },
-    "mtk-tools/all-in-one-signature.bin": {
+    "mtk-tools/mtk-assets/d9500/preloader_k6993v1_64.bin": {
       "group": "mtk:9500",
-      "size": 209088,
-      "sha256": "df9f6cd4dcbbce07906abd1bfb2d486401f493eb6e5144f42fc05482993f7d75"
+      "size": 1234884,
+      "sha256": "a2a03b24881bef4dfb3d705b1d78f447240912ae5b8dcc5b9ceaa390f5d89bb8"
     }
   }
 }
