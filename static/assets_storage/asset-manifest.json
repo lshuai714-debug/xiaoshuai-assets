@@ -7,7 +7,7 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://oneplus.realmegt.eu.org/static/assets_storage"
   ],
-  "generatedAt": "2026-12-03T18:54:35.641Z",
+  "generatedAt": "2026-12-03T20:11:33.206Z",
   "groups": {
     "edl:SDM450": [
       {
@@ -766,6 +766,39 @@
         "size": 1234884,
         "sha256": "a2a03b24881bef4dfb3d705b1d78f447240912ae5b8dcc5b9ceaa390f5d89bb8"
       }
+    ],
+    "usb-driver": [
+      {
+        "path": "usb-driver/必备驱动.exe",
+        "size": 15490784,
+        "sha256": "57dc58123b2fea7e3214f9388d9ed6b5f361a44ca1a4e1ad1b7ab0273a3a0249"
+      }
+    ],
+    "mtk:drivers": [
+      {
+        "path": "mtk-tools/PenumbraDrivers.exe",
+        "size": 3564496,
+        "sha256": "26184b7fc658648520aca5840578d96141a06e4846e1abd5e2e79d30fa66cba6"
+      }
+    ],
+    "oplk": [
+      {
+        "path": "mtk-tools/mtk-assets/oplk/oplk.exe",
+        "size": 5553869,
+        "sha256": "b0411900a01fb10de83d8bce727bed049148c9ff0956768116b8f71a7774ee59"
+      }
+    ],
+    "twoad": [
+      {
+        "path": "app-tools/twoad/my_company.img",
+        "size": 335872,
+        "sha256": "84f4ca8f46ddb044fbada968232ae3e4b723648432780630e18e0a875c4035e0"
+      },
+      {
+        "path": "app-tools/twoad/my_preload.img",
+        "size": 2150400,
+        "sha256": "a720c55e6a3708f0d47296948c0d6086c87972ee29c19edd4bc436ea5d399b08"
+      }
     ]
   },
   "index": {
@@ -1448,6 +1481,31 @@
       "group": "mtk:9500",
       "size": 1234884,
       "sha256": "a2a03b24881bef4dfb3d705b1d78f447240912ae5b8dcc5b9ceaa390f5d89bb8"
+    },
+    "usb-driver/必备驱动.exe": {
+      "group": "usb-driver",
+      "size": 15490784,
+      "sha256": "57dc58123b2fea7e3214f9388d9ed6b5f361a44ca1a4e1ad1b7ab0273a3a0249"
+    },
+    "mtk-tools/PenumbraDrivers.exe": {
+      "group": "mtk:drivers",
+      "size": 3564496,
+      "sha256": "26184b7fc658648520aca5840578d96141a06e4846e1abd5e2e79d30fa66cba6"
+    },
+    "mtk-tools/mtk-assets/oplk/oplk.exe": {
+      "group": "oplk",
+      "size": 5553869,
+      "sha256": "b0411900a01fb10de83d8bce727bed049148c9ff0956768116b8f71a7774ee59"
+    },
+    "app-tools/twoad/my_company.img": {
+      "group": "twoad",
+      "size": 335872,
+      "sha256": "84f4ca8f46ddb044fbada968232ae3e4b723648432780630e18e0a875c4035e0"
+    },
+    "app-tools/twoad/my_preload.img": {
+      "group": "twoad",
+      "size": 2150400,
+      "sha256": "a720c55e6a3708f0d47296948c0d6086c87972ee29c19edd4bc436ea5d399b08"
     }
   }
 }
