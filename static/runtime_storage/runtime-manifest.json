@@ -1,14 +1,14 @@
 {
-  "version": "26.12.3",
+  "version": "26.12.6",
   "archiveName": "bin-runtime.zip",
-  "archiveSize": 52566121,
-  "archiveSha256": "edd3109261897529d499ebcbd7f53b7900bebc4d12791ea3e370859e39a531d7",
-  "baseUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage",
+  "archiveSize": 57097772,
+  "archiveSha256": "dd98d590f51ed114a301fb5ce5be0e06b985080b457e8b670d0ff7bd4ea7ae4a",
+  "baseUrl": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/runtime",
   "sources": [
-    "https://id5ya383cmsl4w.1yunpan.com",
+    "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/runtime",
+    "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/runtime",
     "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage",
-    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage",
-    "https://oneplus.realmegt.eu.org/static/runtime_storage"
+    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/runtime_storage"
   ],
   "requiredFiles": [
     "platform-tools/adb.exe",
@@ -19,37 +19,37 @@
     {
       "name": "bin-runtime.zip.001",
       "size": 8388608,
-      "sha256": "365421cdf5d7a47e349c50205e501b7592641e375a7c67e6436c5d5155371c77"
+      "sha256": "a2868c04ad85ad87cea71d2556947d34c31eb567f5256f7626a96a78ff13843e"
     },
     {
       "name": "bin-runtime.zip.002",
       "size": 8388608,
-      "sha256": "69d553367e9f557580cf13fe8fea0f09e7d6a1c9cb1d69d9d10733de3cf404ab"
+      "sha256": "2f5d4c905bbdf05161122cb7061ba7e73dcbcd64f4c9f8c11745b600fe7acd7a"
     },
     {
       "name": "bin-runtime.zip.003",
       "size": 8388608,
-      "sha256": "3559e30dc9f1ed3a246c9778ef8ef1ccab12c73d6b46d73161101503269476b5"
+      "sha256": "6f5da6c9d2cbc647ea55242fdcd48497304897f3ecc422b41b4cec3ed6f56d8c"
     },
     {
       "name": "bin-runtime.zip.004",
       "size": 8388608,
-      "sha256": "12d3f06f1b247a6ab605e1c5de6d83e9c7972346d2c62254869ab9b9b901b2b5"
+      "sha256": "b631a22d514f3b239c1f159e0fed5d3aa506c220ee8421f788e72cf35f363327"
     },
     {
       "name": "bin-runtime.zip.005",
       "size": 8388608,
-      "sha256": "51d89b54acac76938adc094575157ed5319cef56f2be60901727ceceae2c53f8"
+      "sha256": "9b15ee1d2a228dcdcadcf909eb862052357678025233916c3e8ebbf22be65aaa"
     },
     {
       "name": "bin-runtime.zip.006",
       "size": 8388608,
-      "sha256": "8a2d24d4a5d27d318b5115c389375007b5924b870b5632ef1abb2494c6a4a1c9"
+      "sha256": "d82a83b7d1285a8050007cb722fbc9180128e80c847b8babf57386c1634526d2"
     },
     {
       "name": "bin-runtime.zip.007",
-      "size": 2234473,
-      "sha256": "daa1653dd3664c6f9a8d804847ae91e2be892fd7ce0a2530eb3d309513a11792"
+      "size": 6766124,
+      "sha256": "6887fa4c95d09619d6de7570eef2554436a6f88899b1825705d8a690f637c4c5"
     }
   ],
   "files": [
@@ -534,16 +534,6 @@
       "sha256": "837cb829cafa2a6f620266319708ef8820e74717981ee63250afb007c521eed3"
     },
     {
-      "path": "app-tools/libusb-1.0.dll",
-      "size": 233047,
-      "sha256": "71635a041ccf3291d28f542af3679b0ae237d9bb0820a7ebb0d372de2ef80a26"
-    },
-    {
-      "path": "app-tools/libwinpthread-1.dll",
-      "size": 242128,
-      "sha256": "5610ca6415100dac76d2d74b3253b750c71e0c829eba47e4df9ceca30b37f254"
-    },
-    {
       "path": "app-tools/lpmake.exe",
       "size": 1044992,
       "sha256": "7bd9e42d29f57b3a919582a11a1874eacfcbd0f4a5e0c6895253bed112ed7c9a"
@@ -590,13 +580,13 @@
     },
     {
       "path": "app-tools/twoad/my_company.img",
-      "size": 335872,
-      "sha256": "84f4ca8f46ddb044fbada968232ae3e4b723648432780630e18e0a875c4035e0"
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "path": "app-tools/twoad/my_preload.img",
-      "size": 2150400,
-      "sha256": "a720c55e6a3708f0d47296948c0d6086c87972ee29c19edd4bc436ea5d399b08"
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "path": "app-tools/yc/apps/1.apk",
@@ -789,64 +779,79 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "mtk-tools/all-in-one-signature.bin",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "mtk-tools/antumbra-mt6993.exe",
-      "size": 7143424,
-      "sha256": "1db5bf35be07903d9c47525ded68a1fc9032292369d1856f659abbd008a31699"
-    },
-    {
-      "path": "mtk-tools/antumbra.exe",
-      "size": 8274944,
-      "sha256": "c3984d7df5d3de1ac4d9303f1ce08254a41ba8e911f1aea6814d531068b21360"
-    },
-    {
-      "path": "mtk-tools/da/MT6991_9400/DA_MT6991_9400.bin",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "mtk-tools/da/MT6991_9400/MT6991_preloader.bin",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "mtk-tools/da/MT6991_9400/OPLUS_mt6991.auth",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "mtk-tools/da/MT6993_9500/all-in-one-signature.bin",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "mtk-tools/da/MT6993_9500/DA_MT6993_9500.bin",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
       "path": "mtk-tools/LICENSE",
       "size": 34523,
       "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
     },
     {
-      "path": "mtk-tools/NOTICE.txt",
-      "size": 1720,
-      "sha256": "f4c4d02a0ec24feea2c186bad9a680732ce9110008f3b324c2e6adf62cdb6af1"
+      "path": "mtk-tools/mtk-assets/d9400/antumbra_core.dll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "mtk-tools/patches/0001-progress-report.patch",
-      "size": 1437,
-      "sha256": "3cb8abe3f78979e2b738a0ec09d47db1e13428e7b086090cebe6dfb39f0bfdf7"
+      "path": "mtk-tools/mtk-assets/d9400/MT6991_DA1.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/d9400/MT6991_DA2.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/d9400/MT6991_preloader.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/d9400/OPLUS_DA_mt6991.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/d9400/OPLUS_mt6991.auth",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/d9400/payloads/heapbait_sram.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/d9500/auth_sv5.auth",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/d9500/DA_MT6993_售后V4.6.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/d9500/preloader_k6993v1_64.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-assets/oplk/oplk.exe",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mtk-tools/mtk-bridge/MtkBridge.exe",
+      "size": 36339753,
+      "sha256": "0571a9b94e1c8bf35d30e1104a5235b37d33861e9c670ae0a940049a97114bec"
+    },
+    {
+      "path": "mtk-tools/NOTICE.txt",
+      "size": 921,
+      "sha256": "185514eb80c70824b098299a08b25ea0fd8bd4da32d1ee6a256159f461dde53c"
     },
     {
       "path": "mtk-tools/PenumbraDrivers.exe",
-      "size": 3564496,
-      "sha256": "26184b7fc658648520aca5840578d96141a06e4846e1abd5e2e79d30fa66cba6"
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "path": "platform-tools/adb.exe",
@@ -925,8 +930,8 @@
     },
     {
       "path": "usb-driver/必备驱动.exe",
-      "size": 15490784,
-      "sha256": "57dc58123b2fea7e3214f9388d9ed6b5f361a44ca1a4e1ad1b7ab0273a3a0249"
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   ]
 }

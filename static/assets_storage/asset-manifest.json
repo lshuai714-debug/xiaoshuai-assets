@@ -1,9 +1,9 @@
 {
   "version": "26.12.6",
-  "baseUrl": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/assets",
+  "baseUrl": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/assets",
   "sources": [
+    "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/assets",
     "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/assets",
-    "https://oneplus.jiawo.eu.org/d/tianyi/xiaoshuai_tools/assets",
     "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage"
   ],
