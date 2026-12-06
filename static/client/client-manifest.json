@@ -3,8 +3,8 @@
   "dateVersion": "20261204050634",
   "date": "2026-12-06",
   "filename": "XiaoshuaiTools.exe",
-  "size": 19465512,
-  "sha256": "b7e301c3d4ba32e97b7a4068485a578c541dfe46947cc1db059dee187908cfac",
+  "size": 19465000,
+  "sha256": "ca56e48a52731d1c7ac5e4ee86b67aaf9549264c5b35fad1ba9e2e6f40d9d6f1",
   "notes": [
     "安全加固：Rust 侧授权守卫、DLL 注入与逆向工具检测、可疑模块封禁",
     "机器码升级 v3（ProductId + 卷序列号 + SMBIOS UUID），兼容 v2 双 ID",
@@ -20,6 +20,6 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.8/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "+1+tFuDiUzZpXQw4wU8pFVb45QW9Qhi0O7f/b1mJeSWHL/nEUNBmza/WYGaloYWggZnSGhjCMMxEYIn8jflcAQ==",
-  "sig_new": "jnL/IDTwt6i0V00KVnou4EZhcLpa6kgD/Q91PPFQEuCZKONK0BSWfIjbcaKaDndN/rq+Rtqu3l7Tr0pWi00LBg=="
+  "sig": "2eW5hGbvplfFl2FaGNGcvaxzwJFxISkhMCEJWRduGA8lu0ljoVLgy6GrrpsT5G4cLYKx8sB0+J6CxfPGGvUmCg==",
+  "sig_new": "SbglK4SiHh9B9lYGIwMfb3Z3fhk9Mf2zz6YtDS7B7ePkJ9bVoTytZXCmfSsvS+PjB36aKlCgo+7crohQZR+eAA=="
 }
