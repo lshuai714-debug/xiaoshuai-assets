@@ -1,25 +1,22 @@
 {
-  "version": "26.12.8",
-  "dateVersion": "20261204050634",
-  "date": "2026-12-06",
+  "version": "26.12.9",
+  "dateVersion": "20261207071117",
+  "date": "2026-12-07",
   "filename": "XiaoshuaiTools.exe",
-  "size": 19465000,
-  "sha256": "ca56e48a52731d1c7ac5e4ee86b67aaf9549264c5b35fad1ba9e2e6f40d9d6f1",
+  "size": 19914752,
+  "sha256": "fc59f1304e7caceb3a5d49c4584cbdc6eb21b7fda502beb993db26b808c14e3d",
   "notes": [
-    "安全加固：Rust 侧授权守卫、DLL 注入与逆向工具检测、可疑模块封禁",
-    "机器码升级 v3（ProductId + 卷序列号 + SMBIOS UUID），兼容 v2 双 ID",
-    "MTK 开启密码与 ROM 库 API 密钥改为云端托管，客户端不存明文",
-    "客户端更新包增加 Ed25519 签名校验，防止镜像投毒",
-    "旧版本客户端将无法通过验证，请更新到 26.12.8"
+    "客户端服务优化，安全升级。",
+    "右上角快捷三横栏新增全局快捷切槽。"
   ],
   "download_url": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
     "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.8/XiaoshuaiTools.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.9/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "2eW5hGbvplfFl2FaGNGcvaxzwJFxISkhMCEJWRduGA8lu0ljoVLgy6GrrpsT5G4cLYKx8sB0+J6CxfPGGvUmCg==",
-  "sig_new": "SbglK4SiHh9B9lYGIwMfb3Z3fhk9Mf2zz6YtDS7B7ePkJ9bVoTytZXCmfSsvS+PjB36aKlCgo+7crohQZR+eAA=="
+  "sig": "AoHUgF94mfeOq+tHtxMTkTy9r3kRBL4B6l+b3EVvBrOiZHjegr60sVCm1QX4wf5G6FvP4w6/2w1r5X48H81fCQ==",
+  "sig_new": ""
 }
