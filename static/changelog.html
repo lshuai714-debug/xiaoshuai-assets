@@ -1,0 +1,436 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>小帅全能 TOOL - 更新日志</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--primary:#3b82f6;--primary-dark:#2563eb;--accent:#8b5cf6;--success:#10b981;--warning:#f59e0b;--danger:#ef4444;--bg:#f8fafc;--card:#fff;--border:#e2e8f0;--text:#1e293b;--text2:#64748b;--text3:#94a3b8;--radius:12px;--shadow:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--shadow-lg:0 10px 25px rgba(0,0,0,.08)}
+html{scroll-padding-top:76px}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--primary);text-decoration:none}a:hover{text-decoration:underline}
+.header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 20px}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:var(--text)}
+.logo-icon{width:34px;height:34px;background:linear-gradient(135deg,var(--primary),var(--accent));border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px}
+.header-nav{display:flex;gap:6px}
+.header-nav a{padding:6px 14px;border-radius:8px;font-size:13px;color:var(--text2);transition:all .2s}
+.header-nav a:hover{background:var(--bg);color:var(--text);text-decoration:none}
+.header-nav a.active{background:var(--primary);color:#fff}
+.menu-btn{display:none;background:none;border:none;font-size:22px;cursor:pointer;padding:4px 8px;color:var(--text)}
+.hero{background:linear-gradient(135deg,#1e293b 0%,#334155 50%,#475569 100%);color:#fff;padding:56px 20px 46px;text-align:center;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(26px,5vw,40px);font-weight:800;margin-bottom:10px;position:relative}
+.hero p{font-size:clamp(14px,2.5vw,17px);opacity:.8;max-width:640px;margin:0 auto;position:relative}
+.hero-badges{display:flex;gap:8px;justify-content:center;margin-top:18px;flex-wrap:wrap;position:relative}
+.hero-badge{padding:5px 14px;border-radius:20px;font-size:12px;font-weight:600;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.15)}
+.main{max-width:1100px;margin:0 auto;padding:30px 20px 60px;display:flex;gap:28px}
+.sidebar{width:220px;flex-shrink:0;position:sticky;top:76px;align-self:flex-start;max-height:calc(100vh - 96px);overflow-y:auto}
+.toc-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text3);margin-bottom:10px;padding:0 10px}
+.toc a{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;font-size:13px;color:var(--text2);transition:all .15s}
+.toc a:hover{background:var(--bg);color:var(--text);text-decoration:none}
+.toc a.active{background:#eff6ff;color:var(--primary);font-weight:600}
+.toc-icon{font-size:15px;width:22px;text-align:center}
+.content{flex:1;min-width:0}
+.section{margin-bottom:32px}
+.section-header{display:flex;align-items:center;gap:10px;margin-bottom:18px;padding-bottom:12px;border-bottom:2px solid var(--border)}
+.section-icon{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.section-title{font-size:20px;font-weight:700}
+.section-desc{font-size:13px;color:var(--text2);margin-top:2px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;margin-bottom:16px;box-shadow:var(--shadow)}
+.card-title{font-size:16px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.card-subtitle{font-size:14px;font-weight:600;color:var(--text);margin:16px 0 8px;display:flex;align-items:center;gap:6px}
+.alert{padding:14px 16px;border-radius:10px;font-size:13px;margin:12px 0;display:flex;gap:10px;align-items:flex-start}
+.alert-icon{font-size:18px;flex-shrink:0;margin-top:1px}
+.alert-info{background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af}
+.tag{display:inline-block;padding:2px 10px;border-radius:6px;font-size:11px;font-weight:600}
+.tag-blue{background:#dbeafe;color:#1d4ed8}
+.tag-green{background:#dcfce7;color:#15803d}
+.tag-orange{background:#fff7ed;color:#c2410c}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--bg);font-weight:600;text-align:left;padding:10px 12px;border-bottom:2px solid var(--border);white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+.table-wrap{overflow-x:auto;margin:12px 0}
+code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:12px;font-family:'Cascadia Code','Fira Code',monospace}
+.footer{background:#1e293b;color:#94a3b8;padding:32px 20px;text-align:center;font-size:13px}
+.footer a{color:#60a5fa}
+.back-top{position:fixed;bottom:24px;right:24px;width:42px;height:42px;background:var(--primary);color:#fff;border:none;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 4px 12px rgba(59,130,246,.3);opacity:0;transform:translateY(10px);transition:all .3s;z-index:99}
+.back-top.show{opacity:1;transform:translateY(0)}
+.badge-new{display:inline-block;padding:1px 8px;border-radius:20px;background:var(--success);color:#fff;font-size:11px;font-weight:700;vertical-align:middle;margin-left:6px}
+@media(max-width:860px){.main{flex-direction:column}.sidebar{width:100%;position:static;max-height:none;display:none}.sidebar.show{display:block}.menu-btn{display:block}.hero{padding:40px 20px 36px}}
+@media(max-width:480px){.card{padding:16px}.header-nav{display:none}.header-nav.show{display:flex;flex-direction:column;position:absolute;top:56px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);padding:8px;box-shadow:var(--shadow-lg)}.header-nav.show a{padding:10px 16px}}
+</style>
+</head>
+<body>
+
+<header class="header">
+<div class="header-inner">
+<div class="logo">
+<div class="logo-icon">⚡</div>
+<span>小帅全能 TOOL</span>
+</div>
+<button class="menu-btn" onclick="document.querySelector('.sidebar').classList.toggle('show');document.querySelector('.header-nav').classList.toggle('show')">☰</button>
+<nav class="header-nav">
+<a href="tutorial.html">使用手册</a>
+<a href="changelog.html" class="active">更新日志</a>
+<a href="tutorial.html#faq">常见问题</a>
+</nav>
+</div>
+</header>
+
+<div class="hero">
+<h1>🆕 更新日志</h1>
+<p>小帅全能 TOOL 版本更新记录，按时间倒序排列</p>
+<div class="hero-badges">
+<span class="hero-badge">当前版本 26.12.7</span>
+<span class="hero-badge">自研 Rust 下载引擎</span>
+<span class="hero-badge">Tauri 2 + Vue 3</span>
+</div>
+</div>
+
+<div class="main">
+<aside class="sidebar" id="sidebar">
+<div class="toc-title">版本导航</div>
+<nav class="toc">
+<a href="#v26127"><span class="toc-icon">🆕</span>26.12.7<span class="badge-new">最新</span></a>
+<a href="#v26126"><span class="toc-icon">⬇️</span>26.12.6</a>
+<a href="#v26125"><span class="toc-icon">⬇️</span>26.12.5</a>
+<a href="#v26124"><span class="toc-icon">⬇️</span>26.12.4</a>
+<a href="#v26123"><span class="toc-icon">⬇️</span>26.12.3</a>
+<a href="#v26122"><span class="toc-icon">⬇️</span>26.12.2</a>
+<a href="#v261130"><span class="toc-icon">⬇️</span>26.11.30</a>
+<a href="#v261129"><span class="toc-icon">⬇️</span>26.11.29</a>
+<a href="#v261128"><span class="toc-icon">🎉</span>26.11.28 正式版</a>
+<a href="#history"><span class="toc-icon">🗂</span>往期小帅工具</a>
+<a href="tutorial.html"><span class="toc-icon">📖</span>返回使用手册</a>
+</nav>
+</aside>
+
+<div class="content">
+
+<!-- ==================== 26.12.7 ==================== -->
+<section class="section" id="v26127" data-version="26.12.7" data-date="2026-12-06">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
+<div>
+<div class="section-title">26.12.7 更新<span class="badge-new">最新</span></div>
+<div class="section-desc">在线依赖源维稳与 FastbootD 稳定性优化</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 26.12.7 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>依赖源维稳：</strong>在线依赖源维稳，保障资源分发稳定</li>
+<li><strong>FastbootD 稳定性：</strong>Fastboot 线刷任务增加 FastbootD 强制等待时间，规避部分电脑 FastbootD 初始化闪烁不稳定导致的问题</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.12.6 ==================== -->
+<section class="section" id="v26126" data-version="26.12.6" data-date="2026-12-05">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
+<div>
+<div class="section-title">26.12.6 更新</div>
+<div class="section-desc">更新进度修复与下载源加速</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 26.12.6 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>进度修复：</strong>修复客户端 exe 更新时进度条长时间停在 5% 的问题，下载过程按实际字节显示实时进度</li>
+<li><strong>下载加速：</strong>依赖文件及客户端、运行时依赖资源切换为国内新源，大幅加快在线依赖的下载速率</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.12.5 ==================== -->
+<section class="section" id="v26125" data-version="26.12.5" data-date="2026-12-04">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
+<div>
+<div class="section-title">26.12.5 更新</div>
+<div class="section-desc">官网今日数据、工具官网入口与下载优化</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 26.12.5 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>官网今日数据：</strong>官网新增今日新增用户、今日登录用户与今日设备登录统计，仅展示当天汇总</li>
+<li><strong>在线依赖：</strong>运行时依赖下载源切换为国内源，减少下载等待时间</li>
+<li><strong>下载优化：</strong>多连接分段调度优化，大文件下载更稳定</li>
+<li><strong>关于工具：</strong>「操作手册」入口调整为「工具官网」，可直接打开小帅全能 TOOL 官网</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.12.4 ==================== -->
+<section class="section" id="v26124" data-version="26.12.4" data-date="2026-12-03">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
+<div>
+<div class="section-title">26.12.4 更新</div>
+<div class="section-desc">MTK 联机与布局调整、个人资料系统与后台优化</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 26.12.4 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>MTK 联机流程：</strong>选择芯片后直接点「读取分区表」，自动等待端口并完成联机，不再需要单独的连接步骤</li>
+<li><strong>MTK 引擎与布局：</strong>统一桥接引擎，9400 与 9500 分别适配联机方案；设备配置入口合并，支持清空预设和其他芯片自选 DA</li>
+<li><strong>OPLK 修补：</strong>MTK 桥接高级新增 OPLK 修补，可对欧加真 lk 镜像一键关闭安全启动校验并输出修补镜像</li>
+<li><strong>MTK 镜像工具：</strong>新增 Modem 修补、Ext4 擦除、EROFS 改名与 Cust 制作</li>
+<li><strong>MTK 云端依赖：</strong>DA、Auth、Preloader 与内核资源改为云端按需下载，本地仅保留占位文件，选择芯片后自动下载</li>
+<li><strong>个人资料：</strong>新增自定义头像、个性签名、签名颜色和签名字体，顶栏默认签名位置实时同步</li>
+<li><strong>后台同步：</strong>用户后台与超管后台补充头像、签名资料字段，客户端和后台均可维护</li>
+<li><strong>后台 UI：</strong>优化用户管理布局与资料展示，保留原有账户、会员和管理功能</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.12.3 ==================== -->
+<section class="section" id="v26123" data-version="26.12.3" data-date="2026-12-03">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
+<div>
+<div class="section-title">26.12.3 更新</div>
+<div class="section-desc">欧加真天玑 9400 / 9500 预置与 DA 云端下载</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 26.12.3 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>MTK 机型预置：</strong>设备配置新增「欧加真」天玑 9400（MT6991）与天玑 9500（MT6993）一键预置，自动匹配 DA / Auth / Preloader</li>
+<li><strong>天玑 9400：</strong>新增 MT6991 联机、读取分区表与分区读写支持（内测）</li>
+<li><strong>DA 云端下载：</strong>MTK DA / Auth / Preloader 资源改为云端按需下载，客户端仅保留占位文件，首次使用自动获取</li>
+<li><strong>运行时增量更新：</strong>运行时资源包支持文件级增量，已存在的文件不再重复下载</li>
+<li><strong>云盘入口：</strong>更新弹窗新增云盘完整包入口，在线更新较慢时可跳转下载</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.12.2 ==================== -->
+<section class="section" id="v26122" data-version="26.12.2" data-date="2026-12-02">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
+<div>
+<div class="section-title">26.12.2 更新</div>
+<div class="section-desc">新增小米 Fastboot 线刷、EDL 设备信息与 MTK 线刷页重构</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 26.12.2 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>EDL 页面：</strong>页面布局调整，新增设备信息查询与强开 OEM 入口</li>
+<li><strong>小米 Fastboot 线刷：</strong>新增小米官方线刷页面，支持清除数据刷机、保留数据刷机、清除数据并回锁 BL，并集成强开小米 USB 安全设置</li>
+<li><strong>Fastboot 双入口：</strong>点击 Fastboot 线刷可在欧加真与小米之间选择，会员验证通过后弹出选择</li>
+<li><strong>MTK 线刷：</strong>页面重构，新增 DA1 / DA2 自动合并、分区读写擦除、GPT 修复、RPMB / NV 操作、存储信息与崩溃到 BROM 等能力（内测）</li>
+<li><strong>Payload 解包：</strong>新增线刷包 ZIP 模式，支持欧加真等不含 payload.bin 的线刷包，云端按需读取并提取所选文件，无需完整下载</li>
+<li><strong>账户信息：</strong>账户信息弹窗支持作者小帅头像</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.11.30 ==================== -->
+<section class="section" id="v261130" data-version="26.11.30" data-date="2026-11-30">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
+<div>
+<div class="section-title">26.11.30 更新</div>
+<div class="section-desc">新增更新日志入口与 EDL 熔断设备提醒</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 26.11.30 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>更新日志入口：</strong>客户端顶栏菜单新增「更新日志」，内容与教程站更新日志保持同步</li>
+<li><strong>EDL 引导连接：</strong>新增已熔断设备提醒，连接已熔断设备时会给出明确提示</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.11.29 ==================== -->
+<section class="section" id="v261129" data-version="26.11.29" data-date="2026-11-29">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">⬇️</div>
+<div>
+<div class="section-title">26.11.29 更新</div>
+<div class="section-desc">自研 Rust 多连接下载引擎，彻底移除 aria2</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🎉 26.11.29 更新：自研 Rust 下载引擎</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">本次彻底移除外部 aria2c，下载器改为应用内原生 Rust 多连接引擎。连接数、断点续传、任务持久化与链接更新全部由客户端自主实现，不再受 aria2 单服务器 16 连接限制。</p>
+
+<div class="card-subtitle">🚀 下载器重构</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li><strong>自研多连接引擎：</strong>支持 1–128 个连接，按文件大小自动规划分段，大文件可开满连接数，速度显著提升</li>
+<li><strong>动态分段调度：</strong>按「连接数 ×4」切成小分段，由连接动态领取；某条连接变慢时其它连接自动接管，明显减少速度波动</li>
+<li><strong>写入合并：</strong>每段在内存合并 512KB 后再落盘，降低随机小写入对磁盘的压力，机械硬盘与杀软环境下更稳定</li>
+<li><strong>暂停 / 继续：</strong>任务卡片与右键菜单新增暂停、继续；暂停保留全部分片，重启客户端后自动变为「已暂停」，点击继续即可断点续传</li>
+<li><strong>任务持久化：</strong>任务列表与断点进度保存在本地，关闭客户端后不会丢失</li>
+<li><strong>自动续传校验：</strong>续传时校验文件总大小与 ETag / Last-Modified，文件被外部删除或链接内容变化时自动从头开始</li>
+</ul>
+
+<div class="card-subtitle">🔗 链接更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li><strong>从云端重新解析：</strong>任务失败且带有来源信息时，可自动从云端 ROM 库重新解析官方直链并继续下载</li>
+<li><strong>更新下载链接（手动）：</strong>支持粘贴用户自己获取的新下载地址，更新后按已有分片继续下载，无需重新开始</li>
+<li>链接失效（401 / 403 / 404 / 410）会给出明确提示，方便刷新链接后继续任务</li>
+</ul>
+
+<div class="card-subtitle">⚙️ 高级设置</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li><strong>自定义 User-Agent：</strong>添加任务时可填写 UA，留空按站点自动匹配（OPPO / 一加 / 真我 CDN 自动使用兼容 UA）</li>
+<li><strong>自定义 Referer：</strong>遇到 403 时可填写资源所在网页地址</li>
+<li><strong>连接数建议：</strong>普通宽带 32–64 即可；服务器未限速且磁盘性能足够时可尝试 64–128</li>
+<li><strong>兼容降级：</strong>服务器不支持 Range 时自动切换单流下载；支持未知大小文件</li>
+</ul>
+
+<div class="card-subtitle">🧹 其它优化</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li>移除内置 aria2c 及对应运行时资源，安装包与资源包体积进一步减小</li>
+<li>修复下载进度中总大小重复显示（如 3.9GB / 3.9GB / 3.9GB）的问题</li>
+<li>速度、进度与剩余时间刷新更平滑，暂停后不再显示过期速度</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.11.28 ==================== -->
+<section class="section" id="v261128" data-version="26.11.28" data-date="2026-11-28">
+<div class="section-header">
+<div class="section-icon" style="background:#dbeafe;color:var(--primary)">🎉</div>
+<div>
+<div class="section-title">26.11.28 正式版</div>
+<div class="section-desc">重构版正式发布，与 Python 旧版工具对比</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🎉 26.11.28 正式版更新（对比旧版工具）</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">本次为「小帅全能工具箱（重构版）」正式发布。与 Python 旧版（26.11.19）相比，新版在整体架构、Root 流程、线刷 / EDL、在线资源与账号体系上做了全面升级，下面按模块说明新增、修复与优化内容。</p>
+
+<div class="card-subtitle">🚀 相对旧版的主要升级</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li><strong>架构升级：</strong>由 Python + Tkinter 迁移到 Tauri 2 + Vue 3 + Rust，界面统一、启动更快、长时间任务更稳定</li>
+<li><strong>Root 修补升级：</strong>从手动选择镜像、手动修补升级为全自动一键 Root，自动识别品牌 / 机型 / 系统版本 / KMI，并从云端 ROM 库获取镜像全自动修补与刷入</li>
+<li><strong>刷机能力升级：</strong>Fastboot 线刷、FastbootD 修复、Payload 解包、Super 合成、EDL 救砖整合为独立工作流，槽位、cow 逻辑分区与 modem 回 Bootloader 自动处理</li>
+<li><strong>在线资源体系：</strong>安装包与运行时资源分离，EDL 引导、Root 管理器、yc 隐藏资源、深度测试 APK 首次使用时按需下载并缓存，安装包体积大幅减小</li>
+<li><strong>更新机制：</strong>客户端与资源包均支持自动检测、SHA256 校验、退出后自动替换并重启</li>
+<li><strong>界面体验：</strong>日志改为右侧抽屉并支持未读提醒，新增长任务进度展示，适配 Windows 10/11 窗口圆角与高 DPI 显示</li>
+</ul>
+
+<div class="card-subtitle">🛠 稳定性与体验修复</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li>修复 FastbootD 下 Root 修补页设备状态反复跳变的问题，并正确读取平台与槽位信息</li>
+<li>修复选择修补方案时提前读取 KMI，导致解析占位 APK 失败的问题；现于资源准备完成后再读取</li>
+<li>在线资源下载改为多连接分段加速，EDL 云端引导、隐藏环境资源按整体进度输出日志，安装管理器 / 深度测试按钮实时显示下载百分比</li>
+<li>「一键隐藏环境」点击后先自动下载所需资源，再继续执行隐藏流程</li>
+<li>EDL 页「内置引导」更名为「云端引导」；KernelSU 及分支支持内核更新至 6.18</li>
+</ul>
+
+<div class="card-subtitle">🚀 客户端与工具链</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li>全新 Tauri 2 + Vue 3 桌面客户端，界面统一，安装包与运行时资源分离，按需准备</li>
+<li>内置 ADB、Fastboot、payload_dumper、lpmake、simg2img、7-Zip、MagiskPatcher、自研下载引擎、scrcpy、EDL、MTK 等工具链</li>
+<li>启动时校验程序完整性，非官方修改版本会被拦截；日志自动归档到 <code>%LOCALAPPDATA%\com.xiaoshuai.tools\logs\</code></li>
+<li>执行日志改为右侧抽屉展示，支持未读数量、复制与长流程输出查看</li>
+</ul>
+
+<div class="card-subtitle">🔧 Root 修补</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li><strong>全自动一键 Root：</strong>勾选「自动获取修补镜像」后点击「一键 Root」，工具会自动识别品牌、机型、系统版本与 KMI，从云端 ROM 库匹配并提取 boot / init_boot，自动修补、自动刷入并安装管理器</li>
+<li>同步 / 适配上游共 16 款 Root 管理器与分支（Magisk、Magisk Alpha、KernelSU、KernelSU Next、SukiSU Ultra、ReSukiSU、APatch、FolkPatch 及 vivo 变体等）</li>
+<li>自动判断 <code>boot</code> / <code>init_boot</code>，自动读取 KMI；云端库无对应机型时仍可手动选择本地镜像</li>
+<li>新增一键卸载 Root：直接刷回官方 boot / init_boot，Fastboot 失败时自动切换 FastbootD 重试</li>
+<li>设备信息首页重构为「摘要 + 检测档案」，新增制造商、型号、安全补丁、基带、SoC、CPU ABI 等信息</li>
+</ul>
+
+<div class="card-subtitle">🧰 新增功能模块</div>
+<div class="feature-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0">
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">📲</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">MTK 线刷（内测）</div><div style="font-size:12px;color:var(--text2)">DA / Preloader / Auth、读取分区表、整包刷写、全盘备份、目录刷写</div></div>
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">🗂</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">文件管理</div><div style="font-size:12px;color:var(--text2)">手机文件浏览、上传 / 拉取、新建、重命名、删除与搜索</div></div>
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">📦</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">应用管理</div><div style="font-size:12px;color:var(--text2)">安装 / 卸载、冻结 / 解冻、APK 提取、一键禁网 / 恢复</div></div>
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">☁️</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">Rom 固件</div><div style="font-size:12px;color:var(--text2)">在线解析固件站点，按品牌 / 地区 / 机型浏览并加入下载器</div></div>
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">🐙</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">GitHub APK</div><div style="font-size:12px;color:var(--text2)">读取任意仓库 Releases 的 APK，筛选正式版 / 预发布 / 草稿</div></div>
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">🧩</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">分区管理</div><div style="font-size:12px;color:var(--text2)">分区表查看、镜像提取、批量格式化</div></div>
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">⌨️</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">自定义指令</div><div style="font-size:12px;color:var(--text2)">自定义 adb / fastboot 指令卡片，拖拽排序、批量执行</div></div>
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">⬇️</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">下载器</div><div style="font-size:12px;color:var(--text2)">自研多线程、换源、断点续传与任务管理</div></div>
+<div class="feature-item" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px"><div style="font-size:28px;margin-bottom:8px">🎨</div><div style="font-weight:600;font-size:14px;margin-bottom:4px">超级调色盘</div><div style="font-size:12px;color:var(--text2)">12 套预设配色 + 自选主色 / 背景色，全站实时换色并本地保存</div></div>
+</div>
+
+<div class="card-subtitle">🎨 超级调色盘（新增）</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li>新增 QQ 同款超级调色盘：支持主色与页面背景自定义，侧栏选中态、按钮、标签、进度条、弹窗与登录页同步换色</li>
+<li>内置 3 组共 12 套预设配色（精品尝鲜 / 水墨国风 / 神秘美学），并支持色相环自选、HEX / RGB 输入、屏幕取色与最近使用记录</li>
+<li>页面背景支持跟随主色自动生成或自定义；配色保存在本机，重启工具后自动恢复，并提供「恢复默认」一键还原</li>
+</ul>
+
+<div class="card-subtitle">🔐 账号与权益</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li>新增注册、登录、找回用户名 / 密码，支持 QQ 邮箱验证码与谷歌验证器</li>
+<li>VIP 解锁 Fastboot、EDL 与 ROM 固件；ROM 为终身权益，需在有效 VIP 基础上二次开通</li>
+</ul>
+
+<div class="card-subtitle">🔄 更新与在线依赖</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li>客户端更新检测正式启用：启动后自动检查新版本，支持下载、SHA256 校验、退出后自动替换并重启</li>
+<li>运行时资源包启动自动检测并更新，分卷下载 + 整包 SHA256 校验</li>
+<li>次要依赖改为按需在线下载：EDL 引导、Root 管理器 APK、yc 隐藏资源、深度测试 APK 首次使用时下载并缓存，安装包体积大幅减小</li>
+<li>去重瘦身：移除重复的「必备驱动」与重复的 magiskboot</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 往期历史 ==================== -->
+<section class="section" id="history">
+<div class="section-header">
+<div class="section-icon" style="background:#f1f5f9;color:var(--text2)">🗂</div>
+<div>
+<div class="section-title">往期小帅工具历史</div>
+<div class="section-desc">旧版工具的发布记录与功能演进</div>
+</div>
+</div>
+
+<div class="card">
+<p style="font-size:13px;color:var(--text2);margin-bottom:10px">旧版小帅工具的发布记录与功能演进可在酷安查阅（按发布时间从早到晚排列）：</p>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px;line-height:2">
+<li><a href="https://www.coolapk.com/feed/31038934?s=MWI1MmY3YWM1YjFjMzBnNmIwOWMxOGJ6a1673" target="_blank">小帅工具历史记录（一）：Realme GT 全系列解锁 BL + ROOT 教程（2021-10-29）</a></li>
+<li><a href="https://www.coolapk.com/feed/36672898?s=ZTkwNzJjNzE1YjFjMzBnNmIwOWMxYjl6a1673" target="_blank">小帅工具历史记录（二）：GT 系列线刷 / 降级 / 救砖包（2022-06-12）</a></li>
+<li><a href="https://www.coolapk.com/feed/70707809?s=YzY0YTFjNGM1YjFjMzBnNmIwOGIwOGZ6a1673" target="_blank">小帅工具历史记录（三）：真我 GT/Neo 通用 ROOT 工具箱 2026 版（2026-03-15）</a></li>
+<li><a href="https://www.coolapk.com/feed/70879214?s=ZjllNmIwOWU1YjFjMzBnNmIwOGIwNzh6a1673" target="_blank">小帅工具历史记录（四）：小帅 ROOT 工具箱 26.3，BAT → Python 重构（2026-03-25）</a></li>
+<li><a href="https://www.coolapk.com/feed/73106823?s=ZDg2NzBiNzE1YjFjMzBnNmIwOGIwMDN6a1673" target="_blank">小帅工具历史记录（五）：小帅全能 TOOL 整合发布（2026-08-06）</a></li>
+</ul>
+<div class="alert alert-info">
+<span class="alert-icon">ℹ️</span>
+<div>旧版工具通过 <code>Tools.7z</code> 更新外部工具；新版改为分卷资源包，在客户端启动时自动检查与准备。两者的资源包格式<strong>不通用</strong>，请使用对应版本的完整安装包。</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+
+<footer class="footer">
+<p>小帅全能 TOOL — OPPO / 一加 / 真我 通用刷机工具</p>
+<p style="margin-top:4px">© 2026 R+B玩机乐园工作室 · 小帅</p>
+<p style="margin-top:8px;font-size:12px;opacity:.7">更新日志更新：2026-12-06 · 客户端版本 26.12.7</p>
+<p style="margin-top:4px;font-size:12px;opacity:.7">本工具仅供学习交流使用，请勿用于商业用途</p>
+</footer>
+
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+window.addEventListener('scroll',()=>{const btn=document.getElementById('backTop');if(btn)btn.classList.toggle('show',window.scrollY>400);});
+const sections=document.querySelectorAll('.section');
+const tocLinks=document.querySelectorAll('.toc a');
+const hashOf=l=>{const h=l.getAttribute('href')||'';const i=h.indexOf('#');return i>=0?h.slice(i+1):'';};
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){tocLinks.forEach(l=>l.classList.toggle('active',hashOf(l)===e.target.id));}});},{rootMargin:'-20% 0px -70% 0px'});
+sections.forEach(s=>observer.observe(s));
+</script>
+</body></html>
+
