@@ -1,10 +1,10 @@
 {
-  "version": "26.12.10",
-  "dateVersion": "20261207082134",
+  "version": "26.12.11",
+  "dateVersion": "2026.12.11",
   "date": "2026-12-07",
   "filename": "XiaoshuaiTools.exe",
-  "size": 19962368,
-  "sha256": "60116751aa5b906405cffdf3b41200fb1cb208706acc9f5b0da90b4b9b5dde9b",
+  "size": 19966976,
+  "sha256": "14825d654f11fd10c9dc92e6e4fe78c33bf5e1f559d5a36863b94b8cc985b95e",
   "notes": [
     "客户端服务优化，安全升级。",
     "右上角快捷三横栏新增全局快捷切槽。"
@@ -14,9 +14,10 @@
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
     "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.10/XiaoshuaiTools.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.11/XiaoshuaiTools.exe",
+    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.11/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "1K90Ib+xvnsM8w64opFXaLgoK8n1N4m/dv2d1uoh3vudjjwbtbx7TTuxvV75EsSnweYJIX5mRb7kWwW7wQJrAA==",
+  "sig": "JJAr/oifwcoOHV69q0hVFjdQXc42scrDzO8PwCTmgeOzNVmZFNt+uqM5H4sLfzuSaxJGUt2uXPqWwBaiIoS1BQ==",
   "sig_new": ""
 }
