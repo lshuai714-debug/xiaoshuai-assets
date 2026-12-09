@@ -1,29 +1,22 @@
 {
-  "version": "26.12.13",
-  "dateVersion": "20261209032247",
-  "date": "2026-12-09",
+  "version": "26.12.14",
+  "dateVersion": "20261210001455",
+  "date": "2026-12-10",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20195840,
-  "sha256": "d71d2ecf3e98e83571038e7666c138c1472c38b3fee0290b68e9ca16a7674886",
+  "size": 20192256,
+  "sha256": "a86a87551e0ea0b88041ad96f4703ca18c26d39c38aecc63f7809a5135471d26",
   "notes": [
-    "修复 Root 修补页解锁 / 回锁被误判为 VIP 功能的问题，恢复为免费功能",
-    "自定义指令页的 fastboot 指令（含 flash / erase）不再要求 VIP；Fastboot 线刷页的批量刷写仍保留 VIP 鉴权",
-    "修复全局停止无法中断全自动 Root（等待进入 FastbootD 阶段）的问题",
-    "登录后 TPM 登记失败时，客户端会弹出具体失败原因并写入日志（应用日志目录/account/tpm.log）",
-    "自动登录（记住登录状态）也会补做本机 TPM 登记，避免换机后未登记导致 VIP 功能提示设备安全验证未完成",
-    "修复 EDL、MTK、Fastboot、Root 修补、隐藏环境、Payload 提取、Super 合成等页面手动保存日志无效的问题",
-    "修复分区管理页擦除 / 刷写在非 VIP 状态下被拦截的问题",
-    "顶部栏活动槽位切换在非 VIP 页面恢复正常使用"
+    "代码422注册提示修复"
   ],
   "download_url": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
     "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.13/XiaoshuaiTools.exe",
-    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.13/XiaoshuaiTools.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.14/XiaoshuaiTools.exe",
+    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.14/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "+t4TTNI5gyeMtWmheqLkGeuX0Qeg6Ssi9c/VPCAVOtUe5WhOhb9ijTisgFBoYNmekgnpeXakigmGyJ43YxBZBw==",
+  "sig": "grbhQd1pJyHOijpe5wCvyDZEZpospAmD1AjlDnnJn5aTYy1L0e5reLRwOJVQmHnxDC63UwNaXFMvoYo0ItOFBg==",
   "sig_new": ""
 }
