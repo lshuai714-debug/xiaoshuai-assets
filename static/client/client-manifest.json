@@ -1,22 +1,20 @@
 {
-  "version": "26.12.14",
-  "dateVersion": "20261210001455",
-  "date": "2026-12-10",
+  "version": "26.12.15",
+  "dateVersion": "20261211000000",
+  "date": "2026-12-11",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20192256,
-  "sha256": "a86a87551e0ea0b88041ad96f4703ca18c26d39c38aecc63f7809a5135471d26",
-  "notes": [
-    "代码422注册提示修复"
-  ],
+  "size": 20203008,
+  "sha256": "8fcb503190fd7edee6fb17ca604331543ed94c49d5c64db98255576855a44a22",
+  "notes": [],
   "download_url": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
     "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.14/XiaoshuaiTools.exe",
-    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.14/XiaoshuaiTools.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.15/XiaoshuaiTools.exe",
+    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.15/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "grbhQd1pJyHOijpe5wCvyDZEZpospAmD1AjlDnnJn5aTYy1L0e5reLRwOJVQmHnxDC63UwNaXFMvoYo0ItOFBg==",
+  "sig": "3huLMDzKJTN2IkdqMIyuXHGm6ou7jTJojLKMNgfn0gAn2LzWnM3Y6eBs/F/sppixCOepGa2UF8+trM1c5JnlDg==",
   "sig_new": ""
 }
