@@ -6,7 +6,7 @@
   "size": 20207104,
   "sha256": "a766b636783f36bc8240ee8e2bf353c39561f167aa0da7b7df63ad73bbba7b57",
   "notes": [],
-  "download_url": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
+  "download_url": "https://oneplus.realmegt.eu.org/api/apps/download-current",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
@@ -15,6 +15,6 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.15/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "O9J1+7SSjM488D5UlXRjZ/lKLcK53RMnPbyMvTkFUkKhVkm/W/TXdZy9rdrfpYHjc75TfRg7DF6bFktbBlVDCQ==",
+  "sig": "0/T8HL581EqkgKzsMDbxIOwYRU6H5ljbxBKD8Lc/ly+VYNahe0SHI8/P8wlRVdejYC3awmTzy0Y8dyS2vWCjBg==",
   "sig_new": ""
 }
