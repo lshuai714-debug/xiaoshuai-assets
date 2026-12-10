@@ -3,8 +3,8 @@
   "dateVersion": "20261211000000",
   "date": "2026-12-11",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20203008,
-  "sha256": "8fcb503190fd7edee6fb17ca604331543ed94c49d5c64db98255576855a44a22",
+  "size": 20207104,
+  "sha256": "a766b636783f36bc8240ee8e2bf353c39561f167aa0da7b7df63ad73bbba7b57",
   "notes": [],
   "download_url": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
@@ -15,6 +15,6 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.15/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "3huLMDzKJTN2IkdqMIyuXHGm6ou7jTJojLKMNgfn0gAn2LzWnM3Y6eBs/F/sppixCOepGa2UF8+trM1c5JnlDg==",
+  "sig": "O9J1+7SSjM488D5UlXRjZ/lKLcK53RMnPbyMvTkFUkKhVkm/W/TXdZy9rdrfpYHjc75TfRg7DF6bFktbBlVDCQ==",
   "sig_new": ""
 }
