@@ -79,7 +79,7 @@ code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:12px;font-fa
 <h1>🆕 更新日志</h1>
 <p>小帅全能 TOOL 版本更新记录，按时间倒序排列</p>
 <div class="hero-badges">
-<span class="hero-badge">当前版本 26.12.14</span>
+<span class="hero-badge">当前版本 26.12.16</span>
 <span class="hero-badge">自研 Rust 下载引擎</span>
 <span class="hero-badge">Tauri 2 + Vue 3</span>
 </div>
@@ -89,7 +89,9 @@ code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:12px;font-fa
 <aside class="sidebar" id="sidebar">
 <div class="toc-title">版本导航</div>
 <nav class="toc">
-<a href="#v261214"><span class="toc-icon">🆕</span>26.12.14<span class="badge-new">最新</span></a>
+<a href="#v261216"><span class="toc-icon">🆕</span>26.12.16<span class="badge-new">最新</span></a>
+<a href="#v261215"><span class="toc-icon">⬇️</span>26.12.15</a>
+<a href="#v261214"><span class="toc-icon">⬇️</span>26.12.14</a>
 <a href="#v261212"><span class="toc-icon">⬇️</span>26.12.12</a>
 <a href="#v26129"><span class="toc-icon">⬇️</span>26.12.9</a>
 <a href="#v26127"><span class="toc-icon">⬇️</span>26.12.7</a>
@@ -108,12 +110,53 @@ code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:12px;font-fa
 
 <div class="content">
 
+<!-- ==================== 26.12.16 ==================== -->
+<section class="section" id="v261216" data-version="26.12.16" data-date="2026-12-12">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
+<div>
+<div class="section-title">26.12.16 更新<span class="badge-new">最新</span></div>
+<div class="section-desc">Fastboot 自定义刷写增强</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 26.12.16 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>AB 双槽：</strong>Fastboot 线刷页「刷入文件」自定义刷写新增 AB 双槽，可一次刷入 A/B 双槽（super 分区不带槽位）。</li>
+<li><strong>COW 清理：</strong>自定义添加刷写栏新增可选删除 cow 临时逻辑分区。</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== 26.12.15 ==================== -->
+<section class="section" id="v261215" data-version="26.12.15" data-date="2026-12-11">
+<div class="section-header">
+<div class="section-icon" style="background:#e0f2fe;color:#0284c7">🛠</div>
+<div>
+<div class="section-title">26.12.15 更新</div>
+<div class="section-desc">稳定性修复与权限调整</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🛠 26.12.15 更新</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>ROOT 取镜像：</strong>ROOT 页云端自动获取 boot/init_boot 镜像恢复为免费功能，不再要求 ROM 板块权限。</li>
+<li><strong>9400 刷写修复：</strong>修复刷写 super 后 userdata 超时、后续分区中断的问题。</li>
+<li><strong>9500 写入超时：</strong>修复刷写 super 大镜像时写入超时的问题。</li>
+<li><strong>9500 擦除上限：</strong>修复擦除 userdata 等大分区时提示超出擦除上限的问题。</li>
+<li><strong>MTK super 合成：</strong>修复 super 合成误报 VIP 授权校验失败的问题。</li>
+</ul>
+</div>
+</section>
+
 <!-- ==================== 26.12.14 ==================== -->
 <section class="section" id="v261214" data-version="26.12.14" data-date="2026-12-10">
 <div class="section-header">
 <div class="section-icon" style="background:#dcfce7;color:var(--success)">🆕</div>
 <div>
-<div class="section-title">26.12.14 更新<span class="badge-new">最新</span></div>
+<div class="section-title">26.12.14 更新</div>
 <div class="section-desc">注册提示与账密限制修复</div>
 </div>
 </div>
@@ -495,7 +538,7 @@ code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:12px;font-fa
 <footer class="footer">
 <p>小帅全能 TOOL — OPPO / 一加 / 真我 通用刷机工具</p>
 <p style="margin-top:4px">© 2026 R+B玩机乐园工作室 · 小帅</p>
-<p style="margin-top:8px;font-size:12px;opacity:.7">更新日志更新：2026-12-10 · 客户端版本 26.12.14</p>
+<p style="margin-top:8px;font-size:12px;opacity:.7">更新日志更新：2026-12-12 · 客户端版本 26.12.16</p>
 <p style="margin-top:4px;font-size:12px;opacity:.7">本工具仅供学习交流使用，请勿用于商业用途</p>
 </footer>
 
