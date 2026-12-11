@@ -10,14 +10,14 @@
     "自定义添加刷写栏新增可选删除 cow 临时逻辑分区"
   ],
   "download_url": "https://oneplus.realmegt.eu.org/api/apps/download-current",
-  "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
+  "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe?v=26.12.16",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
+    "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe?v=26.12.16",
     "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.16/XiaoshuaiTools.exe",
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.16/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "2X3sUfRMsCobsI57+VQMxU9x/ZdytNeTKwmbgHODPyI8FJXDVxF8ruLg/J8CuhLQlZehm92Z6QgglW9h98pTBA==",
+  "sig": "TqGbvZTCFh8Vu/53Ud/aC0hArrDlBxOocno1cXA10Pbq/db/T9i47Kp32RwLOT7hbO7H9YVsgDLlqOUMKpXzDw==",
   "sig_new": ""
 }
