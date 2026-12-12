@@ -3,8 +3,8 @@
   "dateVersion": "20261213010000",
   "date": "2026-12-13",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20212224,
-  "sha256": "3703fd4a63aee8e48136f8292e44831137a1f1b811860bd78664e2bbce1d8df4",
+  "size": 20215296,
+  "sha256": "61f5c49447674dc627ae9b3efdcbe63efaa5eb87e577cad7246d58d5ebfee51a",
   "notes": [
     "更新 Root 管理器：APatch、FolkPatch、KernelSU、BakaSU（原 ReSukiSU 更名）、SukiSU_Ultra，KitsuneMask 升级至 v30.7",
     "Magisk / Magisk_Alpha / KitsuneMask 修补方案升级：改为推送资源到手机端修补后拉回刷入，兼容新旧 Magisk 布局，适配性提高，移除电脑端 MagiskPatcher",
@@ -20,6 +20,6 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.18/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "yV/KVIQp8z3GnHuYe7vO6Z2nY25eUj1NY+J6WnALOYodStu8AJbMLVY0fEzLqj/gV3yHkj0MQeeAEcEjtq7WCA==",
+  "sig": "wrGhLSw8lRnukvShXE19iBtVgNL5GuGSQ75lbSw0fdcxLSzxpHvqh74nfVdlRTFDv/8Rf9wRbYcY5orRMhLVCA==",
   "sig_new": ""
 }
