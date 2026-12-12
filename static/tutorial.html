@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <!-- saved from url=(0058)https://oneplus.realmegt.eu.org/tutorial.html#fb-downgrade -->
-<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<html lang="zh-CN"><head><base href="/learn/"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>小帅全能 TOOL - 使用教程（26.12.4）</title>
+<title>小帅全能 TOOL - 使用手册（26.12.17）</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--primary:#3b82f6;--primary-dark:#2563eb;--accent:#8b5cf6;--success:#10b981;--warning:#f59e0b;--danger:#ef4444;--bg:#f8fafc;--card:#fff;--border:#e2e8f0;--text:#1e293b;--text2:#64748b;--text3:#94a3b8;--radius:12px;--shadow:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--shadow-lg:0 10px 25px rgba(0,0,0,.08)}
@@ -164,8 +164,8 @@ pre code{background:none;color:inherit;padding:0}
 
 <!-- Hero -->
 <div class="hero">
-<h1>📖 使用教程</h1>
-<p>26.12.4 使用指南：MTK 联机流程调整、个人资料与后台同步</p>
+<h1>📖 使用手册</h1>
+<p>26.12.18 使用指南：管理器更新、Magisk 修补升级与解包修复</p>
 <div class="hero-badges">
 <span class="hero-badge">📱 OPPO / 一加 / 真我</span>
 <span class="hero-badge">🤖 全自动一键 Root</span>
@@ -308,13 +308,12 @@ pre code{background:none;color:inherit;padding:0}
 </div>
 
 <div class="card">
-<div class="card-title">🆕 最新版本 26.12.4：MTK 联机调整、个人资料与后台同步</div>
+<div class="card-title">🆕 最新版本 26.12.18：管理器更新与 Magisk 修补升级</div>
 <ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
-<li>选择 9400 / 9500 后直接点「读取分区表」，自动等待端口并联机</li>
-<li>MTK 设备配置入口合并，支持清空预设与「其他芯片」自选 DA</li>
-<li>DA、Auth、Preloader 与内核资源改为云端按需下载，本地仅保留占位文件</li>
-<li>新增自定义头像、个性签名、签名颜色和签名字体</li>
-<li>后台用户管理与超管后台同步头像、签名资料，UI 同步优化</li>
+<li>更新 Root 管理器：APatch、FolkPatch、KernelSU、BakaSU（原 ReSukiSU 更名）、SukiSU_Ultra，KitsuneMask 升级至 v30.7</li>
+<li>Magisk / Magisk_Alpha / KitsuneMask 修补方案升级为手机端执行，兼容新旧布局，适配性提高</li>
+<li>修复部分电脑缺少 vcruntime140 运行库导致全量包解包不可用的问题</li>
+<li>用户后台更新 ROM 库网页端，官网 ROM 库页面同步更新</li>
 </ul>
 <a href="changelog.html" style="display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px">查看完整更新日志 →</a>
 </div>
@@ -370,7 +369,7 @@ pre code{background:none;color:inherit;padding:0}
 </div>
 <div class="alert alert-info">
 <span class="alert-icon">💡</span>
-<div>VIP 卡密可通过 <a href="https://oneplus.realmegt.eu.org/VIP" target="_blank">VIP 页面</a> 获取；登录后点击右上角用户头像即可查看会员状态。</div>
+<div>VIP 卡密可通过 <a href="https://oneplus.xiaoshuai.skin/VIP" target="_blank">VIP 页面</a> 获取；登录后点击右上角用户头像即可查看会员状态。</div>
 </div>
 </div>
 
@@ -381,7 +380,7 @@ pre code{background:none;color:inherit;padding:0}
 <li>开通后<strong>终身有效</strong>；但每次访问仍需保持 VIP 有效，VIP 到期时会暂时锁定。</li>
 <li>购买卡密：<a href="https://realme.gtrom.eu.org?cid=48&amp;mid=595" target="_blank">ROM 卡密购买页</a></li>
 <li>开通方式：进入「Rom 固件」页面，在弹窗中点击「卡密开通」并输入卡密。</li>
-<li>用户中心：<a href="https://oneplus.realmegt.eu.org/user" target="_blank">查看账号、会员、卡密与订单</a></li>
+<li>用户中心：<a href="https://oneplus.xiaoshuai.skin/user" target="_blank">查看账号、会员、卡密与订单</a></li>
 </ul>
 <div class="alert alert-warning">
 <span class="alert-icon">⚠️</span>
@@ -570,7 +569,7 @@ pre code{background:none;color:inherit;padding:0}
 <table>
 <thead><tr><th>项目</th><th>包含内容</th><th>更新方式</th></tr></thead>
 <tbody>
-<tr><td><strong>客户端本体</strong></td><td>界面、功能与命令逻辑，当前版本 26.12.4</td><td>启动后自动检查；发现新版本可一键下载、校验并自动替换重启</td></tr>
+<tr><td><strong>客户端本体</strong></td><td>界面、功能与命令逻辑，当前版本 26.12.17</td><td>启动后自动检查；发现新版本可一键下载、校验并自动替换重启</td></tr>
 <tr><td><strong>运行时资源包（bin）</strong></td><td>ADB、Fastboot、驱动、EDL / MTK 工具链等基础工具</td><td>启动时自动检查版本与 SHA256，支持文件级增量，仅下载变化文件；完整包分卷兜底</td></tr>
 <tr><td><strong>在线依赖</strong></td><td>EDL 引导、Root 管理器 APK、yc 隐藏资源、深度测试 APK</td><td>首次使用对应功能时按需下载并缓存，之后离线可用</td></tr>
 </tbody>
@@ -719,9 +718,9 @@ pre code{background:none;color:inherit;padding:0}
 <table>
 <thead><tr><th>方案</th><th>修补位置</th><th>KMI</th><th>适用内核</th><th>特点</th></tr></thead>
 <tbody>
-<tr><td><strong>Magisk / Magisk Alpha / KitsuneMask</strong></td><td>设备端</td><td>不需要</td><td>全内核</td><td>兼容性最好，模块生态最全</td></tr>
+<tr><td><strong>Magisk / Magisk Alpha</strong></td><td>设备端修补（推送资源到手机）</td><td>不需要</td><td>全内核</td><td>兼容性最好，模块生态最全</td></tr>
 <tr><td><strong>KernelSU</strong></td><td>设备端</td><td>需要</td><td>5.10 / 5.15 / 6.1 / 6.6 / 6.12 / 6.18</td><td>内核级方案，需 GKI 内核</td></tr>
-<tr><td><strong>KernelSU Next / SukiSU Ultra / BakaSU</strong></td><td>设备端</td><td>需要</td><td>同上</td><td>KernelSU 分支，功能与兼容性各有侧重</td></tr>
+<tr><td><strong>KernelSU Next / SukiSU Ultra / BakaSU（原 ReSukiSU）</strong></td><td>设备端</td><td>需要</td><td>同上</td><td>KernelSU 分支，功能与兼容性各有侧重</td></tr>
 <tr><td><strong>APatch</strong></td><td>设备端</td><td>不需要</td><td>全内核</td><td>需 SuperKey，工具可自动生成并校验</td></tr>
 <tr><td><strong>FolkPatch</strong></td><td>设备端</td><td>不需要</td><td>全内核</td><td>轻量方案，适合部分新机</td></tr>
 </tbody>
@@ -1990,7 +1989,7 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 
 <div class="card-subtitle">Q: 提示「该功能仅对 VIP 用户开放」？</div>
 <div style="font-size:13px;color:var(--text2);margin-bottom:16px">
-<p>Fastboot 线刷、EDL 9008 为 VIP 专属功能。可在 <a href="https://oneplus.realmegt.eu.org/VIP" target="_blank">VIP 页面</a> 获取卡密，登录后在客户端升级，或联系作者小帅。</p>
+<p>Fastboot 线刷、EDL 9008 为 VIP 专属功能。可在 <a href="https://oneplus.xiaoshuai.skin/VIP" target="_blank">VIP 页面</a> 获取卡密，登录后在客户端升级，或联系作者小帅。</p>
 </div>
 
 <div class="card-subtitle">Q: Rom 固件提示「需二次开通」？</div>
@@ -2056,7 +2055,7 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 <footer class="footer">
 <p>小帅全能 TOOL — OPPO / 一加 / 真我 通用刷机工具</p>
 <p style="margin-top:4px">© 2026 R+B玩机乐园工作室 · 小帅</p>
-<p style="margin-top:8px;font-size:12px;opacity:.7">教程更新：2026-12-03 · 客户端版本 26.12.4</p>
+<p style="margin-top:8px;font-size:12px;opacity:.7">教程更新：2026-12-12 · 客户端版本 26.12.17</p>
 <p style="margin-top:4px;font-size:12px;opacity:.7">本工具仅供学习交流使用，请勿用于商业用途</p>
 </footer>
 
@@ -2142,3 +2141,4 @@ history.replaceState(null,'','#'+hash);
 </script>
 
 </body></html>
+
