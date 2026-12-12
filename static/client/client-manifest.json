@@ -1,23 +1,25 @@
 {
-  "version": "26.12.17",
-  "dateVersion": "20261212010000",
-  "date": "2026-12-12",
+  "version": "26.12.18",
+  "dateVersion": "20261213010000",
+  "date": "2026-12-13",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20219904,
-  "sha256": "7c74887a18201195e27378311b884206fa4f5a8d21bdab277bfa04d2ec978da3",
+  "size": 20216320,
+  "sha256": "d51ce83d326c1f2efc0c62995a9bab36e04363d5cb69fe36a3a621092056b2b2",
   "notes": [
-    "修复部分机型内核版本识别错误的问题",
-    "修复下载器部分源链，文件名解析错误的问题"
+    "更新 Root 管理器：APatch、FolkPatch、KernelSU、BakaSU（原 ReSukiSU 更名）、SukiSU_Ultra，KitsuneMask 升级至 v30.7",
+    "Magisk / Magisk_Alpha / KitsuneMask 修补方案升级：改为推送资源到手机端修补后拉回刷入，兼容新旧 Magisk 布局，适配性提高，移除电脑端 MagiskPatcher",
+    "修复部分电脑缺少 vcruntime140 运行库导致全量包解包不可用的问题",
+    "用户后台更新 ROM 库网页端，官网 ROM 库页面同步更新"
   ],
   "download_url": "https://oneplus.realmegt.eu.org/api/apps/download-current",
-  "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe?v=26.12.17",
+  "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe?v=26.12.18",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe?v=26.12.17",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.17/XiaoshuaiTools.exe",
-    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.17/XiaoshuaiTools.exe",
+    "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe?v=26.12.18",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.18/XiaoshuaiTools.exe",
+    "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.18/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "dPW/U8lBU6aZCuIZvp0KmpzoMXYjhWpCtBbjgTYF7A5VDGlDuGTV2WqX8M8CQ5c6Yul2Vxz5/GKb0RjSdU3BDA==",
+  "sig": "2bZafn7JsDBVUWVOtyj4U0bLW0kRBnQvUPTN3Kd1AqotLEA0W1DnxZifETZfYodl9ayWcWwnBiyJyOEMNIn4Cw==",
   "sig_new": ""
 }
