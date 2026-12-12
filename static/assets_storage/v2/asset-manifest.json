@@ -8,7 +8,7 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://oneplus.realmegt.eu.org/static/assets_storage"
   ],
-  "generatedAt": "2026-12-12T18:56:44.496Z",
+  "generatedAt": "2026-12-12T21:09:05.394Z",
   "groups": {
     "edl:SDM450": [
       {
@@ -492,6 +492,18 @@
         "sha256": "db8b153d6cf51b45c38e68580bb556eb63e566c34c689752aa671b642d546bca"
       }
     ],
+    "boot-patch:BakaSU": [
+      {
+        "path": "boot-patch/BakaSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-arm64-v8a-release.apk",
+        "size": 11579720,
+        "sha256": "81fe01ec9982d2c5571f8840daf3964b4ec803c5bab481368f8777bb2463727f"
+      },
+      {
+        "path": "boot-patch/BakaSU/BakaSU_v4.2.0-rc3_35308-arm64-v8a-release.apk",
+        "size": 10473853,
+        "sha256": "8ec6570e0e0f802a8def0dad3ea50691564d575b810d167eee81aad91ef893d6"
+      }
+    ],
     "boot-patch:FolkPatch": [
       {
         "path": "boot-patch/FolkPatch/FolkPatch_115465_c458d7e1_on_main-release.apk",
@@ -530,9 +542,9 @@
     ],
     "boot-patch:kitsunemask": [
       {
-        "path": "boot-patch/kitsunemask/KitsuneMask_R6687BB53-kitsune.apk",
-        "size": 12880326,
-        "sha256": "5a3e77d28d4ead274e39b83fa7a4c60d201c43b2d665b30955685179c77d53e7"
+        "path": "boot-patch/kitsunemask/KitsuneMask_v30.7-kitsune.apk",
+        "size": 21029893,
+        "sha256": "18a0f7b96a930bcc26ba705073ab0436df7c4e26ec4b01a678655435f9776a9f"
       }
     ],
     "boot-patch:magisk": [
@@ -547,18 +559,6 @@
         "path": "boot-patch/magisk_Alpha/Magisk-alpha-v31.1.apk",
         "size": 10683186,
         "sha256": "fb613e30f4889d03a88c7352a23a520f94753ed75c3e2b36498e074424691a24"
-      }
-    ],
-    "boot-patch:ReSukiSU": [
-      {
-        "path": "boot-patch/ReSukiSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-arm64-v8a-release.apk",
-        "size": 11579720,
-        "sha256": "81fe01ec9982d2c5571f8840daf3964b4ec803c5bab481368f8777bb2463727f"
-      },
-      {
-        "path": "boot-patch/ReSukiSU/ReSukiSU_v4.2.0-rc3_35171-universal-release.apk",
-        "size": 15679795,
-        "sha256": "38a7d56a9c133f5ec4d9d9fbbe8bdc38a12b4d098f6f55884c26019ed4ed56d2"
       }
     ],
     "boot-patch:SukiSU_Ultra": [
@@ -1233,6 +1233,16 @@
       "size": 6720522,
       "sha256": "db8b153d6cf51b45c38e68580bb556eb63e566c34c689752aa671b642d546bca"
     },
+    "boot-patch/BakaSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-arm64-v8a-release.apk": {
+      "group": "boot-patch:BakaSU",
+      "size": 11579720,
+      "sha256": "81fe01ec9982d2c5571f8840daf3964b4ec803c5bab481368f8777bb2463727f"
+    },
+    "boot-patch/BakaSU/BakaSU_v4.2.0-rc3_35308-arm64-v8a-release.apk": {
+      "group": "boot-patch:BakaSU",
+      "size": 10473853,
+      "sha256": "8ec6570e0e0f802a8def0dad3ea50691564d575b810d167eee81aad91ef893d6"
+    },
     "boot-patch/FolkPatch/FolkPatch_115465_c458d7e1_on_main-release.apk": {
       "group": "boot-patch:FolkPatch",
       "size": 18826498,
@@ -1263,10 +1273,10 @@
       "size": 16682167,
       "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58"
     },
-    "boot-patch/kitsunemask/KitsuneMask_R6687BB53-kitsune.apk": {
+    "boot-patch/kitsunemask/KitsuneMask_v30.7-kitsune.apk": {
       "group": "boot-patch:kitsunemask",
-      "size": 12880326,
-      "sha256": "5a3e77d28d4ead274e39b83fa7a4c60d201c43b2d665b30955685179c77d53e7"
+      "size": 21029893,
+      "sha256": "18a0f7b96a930bcc26ba705073ab0436df7c4e26ec4b01a678655435f9776a9f"
     },
     "boot-patch/magisk/Magisk-v31.1.apk": {
       "group": "boot-patch:magisk",
@@ -1277,16 +1287,6 @@
       "group": "boot-patch:magisk_Alpha",
       "size": 10683186,
       "sha256": "fb613e30f4889d03a88c7352a23a520f94753ed75c3e2b36498e074424691a24"
-    },
-    "boot-patch/ReSukiSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-arm64-v8a-release.apk": {
-      "group": "boot-patch:ReSukiSU",
-      "size": 11579720,
-      "sha256": "81fe01ec9982d2c5571f8840daf3964b4ec803c5bab481368f8777bb2463727f"
-    },
-    "boot-patch/ReSukiSU/ReSukiSU_v4.2.0-rc3_35171-universal-release.apk": {
-      "group": "boot-patch:ReSukiSU",
-      "size": 15679795,
-      "sha256": "38a7d56a9c133f5ec4d9d9fbbe8bdc38a12b4d098f6f55884c26019ed4ed56d2"
     },
     "boot-patch/SukiSU_Ultra/SukiSU_Nova_v3.0.0-r1_35189-arm64-v8a-release.apk": {
       "group": "boot-patch:SukiSU_Ultra",
