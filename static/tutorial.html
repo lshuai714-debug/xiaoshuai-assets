@@ -1,0 +1,2144 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)https://oneplus.realmegt.eu.org/tutorial.html#fb-downgrade -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>小帅全能 TOOL - 使用教程（26.12.4）</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--primary:#3b82f6;--primary-dark:#2563eb;--accent:#8b5cf6;--success:#10b981;--warning:#f59e0b;--danger:#ef4444;--bg:#f8fafc;--card:#fff;--border:#e2e8f0;--text:#1e293b;--text2:#64748b;--text3:#94a3b8;--radius:12px;--shadow:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--shadow-lg:0 10px 25px rgba(0,0,0,.08)}
+html{scroll-padding-top:76px}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--primary);text-decoration:none}a:hover{text-decoration:underline}
+
+/* Header */
+.header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 20px}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:var(--text)}
+.logo-icon{width:34px;height:34px;background:linear-gradient(135deg,var(--primary),var(--accent));border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px}
+.header-nav{display:flex;gap:6px}
+.header-nav a{padding:6px 14px;border-radius:8px;font-size:13px;color:var(--text2);transition:all .2s}
+.header-nav a:hover{background:var(--bg);color:var(--text);text-decoration:none}
+.header-nav a.active{background:var(--primary);color:#fff}
+.menu-btn{display:none;background:none;border:none;font-size:22px;cursor:pointer;padding:4px 8px;color:var(--text)}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#1e293b 0%,#334155 50%,#475569 100%);color:#fff;padding:60px 20px 50px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(59,130,246,.12) 0%,transparent 60%);animation:heroGlow 8s ease-in-out infinite alternate}
+@keyframes heroGlow{0%{transform:translate(0,0)}100%{transform:translate(5%,3%)}}
+.hero h1{font-size:clamp(26px,5vw,40px);font-weight:800;margin-bottom:10px;position:relative}
+.hero p{font-size:clamp(14px,2.5vw,17px);opacity:.8;max-width:600px;margin:0 auto;position:relative}
+.hero-badges{display:flex;gap:8px;justify-content:center;margin-top:18px;flex-wrap:wrap;position:relative}
+.hero-badge{padding:5px 14px;border-radius:20px;font-size:12px;font-weight:600;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(4px)}
+
+/* Layout */
+.main{max-width:1100px;margin:0 auto;padding:30px 20px 60px;display:flex;gap:28px}
+
+/* Sidebar TOC */
+.sidebar{width:220px;flex-shrink:0;position:sticky;top:76px;align-self:flex-start;max-height:calc(100vh - 96px);overflow-y:auto}
+.sidebar::-webkit-scrollbar{width:3px}.sidebar::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+.toc-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text3);margin-bottom:10px;padding:0 10px}
+.toc a{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;font-size:13px;color:var(--text2);transition:all .15s}
+.toc a:hover{background:var(--bg);color:var(--text);text-decoration:none}
+.toc a.active{background:#eff6ff;color:var(--primary);font-weight:600}
+.toc-icon{font-size:15px;width:22px;text-align:center}
+
+/* Content */
+.content{flex:1;min-width:0}
+
+/* Section */
+.section{margin-bottom:32px}
+.section-header{display:flex;align-items:center;gap:10px;margin-bottom:18px;padding-bottom:12px;border-bottom:2px solid var(--border)}
+.section-icon{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.section-title{font-size:20px;font-weight:700}
+.section-desc{font-size:13px;color:var(--text2);margin-top:2px}
+
+/* Card */
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;margin-bottom:16px;box-shadow:var(--shadow)}
+.card-title{font-size:16px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.card-subtitle{font-size:14px;font-weight:600;color:var(--text);margin:16px 0 8px;display:flex;align-items:center;gap:6px}
+
+/* Steps */
+.steps{counter-reset:step}
+.step{position:relative;padding-left:44px;margin-bottom:20px}
+.step::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:30px;height:30px;background:var(--primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+.step-title{font-weight:600;font-size:14px;margin-bottom:4px}
+.step-content{font-size:13px;color:var(--text2)}
+.step-content ul{margin:6px 0 0 18px}
+.step-content li{margin-bottom:4px}
+
+/* Alert */
+.alert{padding:14px 16px;border-radius:10px;font-size:13px;margin:12px 0;display:flex;gap:10px;align-items:flex-start}
+.alert-icon{font-size:18px;flex-shrink:0;margin-top:1px}
+.alert-info{background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af}
+.alert-warning{background:#fffbeb;border:1px solid #fde68a;color:#92400e}
+.alert-danger{background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+.alert-success{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534}
+
+/* Tag */
+.tag{display:inline-block;padding:2px 10px;border-radius:6px;font-size:11px;font-weight:600}
+.tag-blue{background:#dbeafe;color:#1d4ed8}
+.tag-green{background:#dcfce7;color:#15803d}
+.tag-purple{background:#ede9fe;color:#6d28d9}
+.tag-orange{background:#fff7ed;color:#c2410c}
+.tag-red{background:#fef2f2;color:#b91c1c}
+
+/* Table */
+.table-wrap{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--bg);font-weight:600;text-align:left;padding:10px 12px;border-bottom:2px solid var(--border);white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:hover td{background:#f8fafc}
+
+/* Feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0}
+.feature-item{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px;transition:all .2s}
+.feature-item:hover{border-color:var(--primary);box-shadow:var(--shadow)}
+.feature-icon{font-size:28px;margin-bottom:8px}
+.feature-name{font-weight:600;font-size:14px;margin-bottom:4px}
+.feature-desc{font-size:12px;color:var(--text2)}
+
+/* Code */
+code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:12px;font-family:'Cascadia Code','Fira Code',monospace}
+pre{background:#1e293b;color:#e2e8f0;padding:16px;border-radius:10px;overflow-x:auto;font-size:13px;line-height:1.6;margin:10px 0}
+pre code{background:none;color:inherit;padding:0}
+
+/* Quick reference */
+.quick-ref{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:12px 0}
+.quick-ref-item{background:var(--bg);border-radius:8px;padding:12px;text-align:center;border:1px solid var(--border)}
+.quick-ref-icon{font-size:24px;margin-bottom:6px}
+.quick-ref-label{font-size:12px;color:var(--text2)}
+.quick-ref-value{font-size:14px;font-weight:600}
+
+/* Footer */
+.footer{background:#1e293b;color:#94a3b8;padding:32px 20px;text-align:center;font-size:13px}
+.footer a{color:#60a5fa}
+
+/* Back to top */
+.back-top{position:fixed;bottom:24px;right:24px;width:42px;height:42px;background:var(--primary);color:#fff;border:none;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 4px 12px rgba(59,130,246,.3);opacity:0;transform:translateY(10px);transition:all .3s;z-index:99}
+.back-top.show{opacity:1;transform:translateY(0)}
+
+/* Responsive */
+@media(max-width:860px){
+.main{flex-direction:column}
+.sidebar{width:100%;position:static;max-height:none;display:none}
+.sidebar.show{display:block}
+.menu-btn{display:block}
+.feature-grid{grid-template-columns:1fr}
+.quick-ref{grid-template-columns:repeat(2,1fr)}
+.hero{padding:40px 20px 36px}
+}
+@media(max-width:480px){
+.card{padding:16px}
+.quick-ref{grid-template-columns:1fr}
+.header-nav{display:none}
+.header-nav.show{display:flex;flex-direction:column;position:absolute;top:56px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);padding:8px;box-shadow:var(--shadow-lg)}
+.header-nav.show a{padding:10px 16px}
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+<div class="header-inner">
+<div class="logo">
+<div class="logo-icon">⚡</div>
+<span>小帅全能 TOOL</span>
+</div>
+<button class="menu-btn" onclick="document.querySelector(&#39;.sidebar&#39;).classList.toggle(&#39;show&#39;);document.querySelector(&#39;.header-nav&#39;).classList.toggle(&#39;show&#39;)">☰</button>
+<nav class="header-nav">
+<a href="#quickstart">快速开始</a>
+<a href="changelog.html">更新日志</a>
+<a href="#account">账号权益</a>
+<a href="#palette">超级调色盘</a>
+<a href="#root">Root 修补</a>
+<a href="#fastboot">Fastboot 线刷</a>
+<a href="#edl">EDL 9008</a>
+<a href="#mtk-inner">MTK 线刷</a>
+<a href="#hide">环境隐藏</a>
+<a href="#unpack">Payload 解包</a>
+<a href="#faq">常见问题</a>
+</nav>
+</div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+<h1>📖 使用教程</h1>
+<p>26.12.4 使用指南：MTK 联机流程调整、个人资料与后台同步</p>
+<div class="hero-badges">
+<span class="hero-badge">📱 OPPO / 一加 / 真我</span>
+<span class="hero-badge">🤖 全自动一键 Root</span>
+<span class="hero-badge">☁️ 云端 ROM 库</span>
+<span class="hero-badge">🔐 账号与会员</span>
+<span class="hero-badge">🎁 ROM 终身权益</span>
+<span class="hero-badge">🔧 Root 修补</span>
+<span class="hero-badge">⚡ Fastboot 线刷</span>
+<span class="hero-badge">📡 Qualcomm 9008</span>
+<span class="hero-badge">📲 MTK 线刷</span>
+<span class="hero-badge">🛡 Env Hide 环隐</span>
+<span class="hero-badge">📦 Payload 解包</span>
+<span class="hero-badge">📱 Scrcpy 投屏</span>
+<span class="hero-badge">🧩 Super 合成</span>
+<span class="hero-badge">🎨 超级调色盘</span>
+<span class="hero-badge">🔄 资源包更新</span>
+</div>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+<!-- Sidebar TOC -->
+<aside class="sidebar" id="sidebar">
+<div class="toc-title">目录导航</div>
+<nav class="toc">
+<a href="#quickstart"><span class="toc-icon">🚀</span>快速开始</a>
+<a href="changelog.html"><span class="toc-icon">🆕</span>更新日志</a>
+<a href="#account"><span class="toc-icon">🔐</span>账号与权益</a>
+<a href="#interface"><span class="toc-icon">🖥️</span>界面概览</a>
+<a href="#palette"><span class="toc-icon">🎨</span>超级调色盘</a>
+<a href="#palette-custom" style="padding-left:32px;font-size:12px">自选颜色与背景</a>
+<a href="#features"><span class="toc-icon">🧰</span>更多功能</a>
+<a href="#updates"><span class="toc-icon">🔄</span>客户端与资源包</a>
+<a href="#root"><span class="toc-icon">🔓</span>Root 修补</a>
+<a href="#root-auto" style="padding-left:32px;font-size:12px">全自动一键 Root</a>
+<a href="#root-overview" style="padding-left:32px;font-size:12px">流程总览</a>
+<a href="#root-scheme" style="padding-left:32px;font-size:12px">方案选择</a>
+<a href="#root-device" style="padding-left:32px;font-size:12px">设备信息面板</a>
+<a href="#root-quickops" style="padding-left:32px;font-size:12px">快捷操作栏</a>
+<a href="#root-deeptest" style="padding-left:32px;font-size:12px">申请深度测试</a>
+<a href="#root-bootloader" style="padding-left:32px;font-size:12px">进入 Bootloader</a>
+<a href="#root-unlock" style="padding-left:32px;font-size:12px">解锁 BL</a>
+<a href="#root-patch" style="padding-left:32px;font-size:12px">修补镜像</a>
+<a href="#root-flash" style="padding-left:32px;font-size:12px">刷入镜像</a>
+<a href="#root-manager" style="padding-left:32px;font-size:12px">安装管理器</a>
+<a href="#root-unroot" style="padding-left:32px;font-size:12px">一键卸载 Root</a>
+<a href="#root-relock" style="padding-left:32px;font-size:12px">回锁 BL</a>
+<a href="#root-troubleshoot" style="padding-left:32px;font-size:12px">失败排查</a>
+<a href="#fastboot"><span class="toc-icon">⚡</span>Fastboot 线刷</a>
+<a href="#fb-notes" style="padding-left:32px;font-size:12px">FB 线刷注意事项</a>
+<a href="#fb-upgrade" style="padding-left:32px;font-size:12px">全量包线刷</a>
+<a href="#fb-subpart" style="padding-left:32px;font-size:12px">售后散包线刷</a>
+<a href="#fb-super" style="padding-left:32px;font-size:12px">Super 合成线刷</a>
+<a href="#fb-downgrade" style="padding-left:32px;font-size:12px">熔断降级线刷</a>
+<a href="#fb-fastbootd" style="padding-left:32px;font-size:12px">纯 FastbootD 线刷</a>
+<a href="#edl"><span class="toc-icon">📡</span>EDL 9008 线刷</a>
+<a href="#mtk-inner" style="padding-left:32px;font-size:12px">MTK 线刷（内测）</a>
+<a href="#hide"><span class="toc-icon">🛡</span>环境隐藏</a>
+<a href="#scrcpy"><span class="toc-icon">📱</span>Scrcpy 投屏</a>
+<a href="#unpack"><span class="toc-icon">📦</span>Payload 解包</a>
+<a href="#supersyn"><span class="toc-icon">🧩</span>Super 分区合成</a>
+<a href="#toolbox"><span class="toc-icon">ℹ️</span>关于工具</a>
+<a href="#faq"><span class="toc-icon">❓</span>常见问题</a>
+</nav>
+</aside>
+
+<!-- Content -->
+<div class="content">
+
+<!-- ==================== 快速开始 ==================== -->
+<section class="section" id="quickstart">
+<div class="section-header">
+<div class="section-icon" style="background:#dbeafe;color:var(--primary)">🚀</div>
+<div>
+<div class="section-title">快速开始</div>
+<div class="section-desc">下载安装、登录验证、驱动安装、首次使用</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📥 下载与安装</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">下载客户端</div>
+<div class="step-content">从本页面、或用户后台「客户端获取」页面/群公告 下载完整安装包，解压到任意目录。
+<br><a href="https://pan.quark.cn/s/bcc6d55c74c2" target="_blank" style="display:inline-block;margin-top:8px;padding:6px 16px;background:var(--primary);color:#fff;border-radius:8px;font-size:13px;text-decoration:none">📥 下载客户端</a>
+</div>
+</div>
+<div class="step">
+<div class="step-title">登录验证</div>
+<div class="step-content">
+启动工具后会自动弹出登录窗口，输入你的 <strong>用户名</strong> 和 <strong>密码</strong> 进行云端验证，已设置谷歌验证码的用户需额外输入验证码。
+<ul>
+<li>普通用户：可使用大部分的基础功能（Root、投屏、环境隐藏、payload解包、super合成 等）</li>
+<li>VIP 用户：解锁全部高级功能（Fastboot 线刷、EDL 9008、固件获取 等）</li>
+<li>如需升级 VIP，请在后台「升级VIP」页面使用 OTP 卡密，或登录客户端后点击右上角用户头像，在会员弹窗中升级</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">安装驱动</div>
+<div class="step-content">
+首次使用需安装 OPPO综合 驱动。打开工具后点击<strong>顶栏右侧的「🔧 驱动」按钮</strong>即可安装，无需再进入工具箱查找。
+<ul>
+<li>OPPO官方驱动兼容性很强，涵盖9008/MTK/ADB/FB等多项驱动，适配多品牌设备</li>
+<li>如若你的设备在Fastboot状态下无法识别，请排查设备管理器中驱动是否正确响应，再排查数据线、接口，部分垃圾线无法正常识别Fastboot</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">连接设备</div>
+<div class="step-content">
+使用 USB 数据线连接手机与电脑，确保：
+<ul>
+<li>手机已开启 <strong>开发者选项</strong>（设置 → 关于手机 → 版本信息 → 连续点击版本号直至提示开发者打开）</li>
+<li>手机已开启 <strong>USB 调试</strong>（设置 → 开发者选项 → USB 调试）</li>
+<li>手机已选择 <strong>文件传输</strong> 模式</li>
+<li>手机屏幕上弹出的 USB 调试授权请点击「允许」</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div><strong>提示：</strong>工具支持同时检测 ADB（开机状态）和 Fastboot/FastbootD/EDL 9008（刷机模式）设备，左下角会实时显示连接状态。</div>
+</div>
+</section>
+
+<!-- ==================== 更新日志（入口） ==================== -->
+<section class="section" id="changelog">
+<div class="section-header">
+<div class="section-icon" style="background:#dbeafe;color:var(--primary)">🆕</div>
+<div>
+<div class="section-title">更新日志</div>
+<div class="section-desc">已独立成页，查看完整版本历史</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🆕 最新版本 26.12.4：MTK 联机调整、个人资料与后台同步</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li>选择 9400 / 9500 后直接点「读取分区表」，自动等待端口并联机</li>
+<li>MTK 设备配置入口合并，支持清空预设与「其他芯片」自选 DA</li>
+<li>DA、Auth、Preloader 与内核资源改为云端按需下载，本地仅保留占位文件</li>
+<li>新增自定义头像、个性签名、签名颜色和签名字体</li>
+<li>后台用户管理与超管后台同步头像、签名资料，UI 同步优化</li>
+</ul>
+<a href="changelog.html" style="display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px">查看完整更新日志 →</a>
+</div>
+</section>
+
+<!-- ==================== 账号与权益 ==================== -->
+<section class="section" id="account">
+<div class="section-header">
+<div class="section-icon" style="background:#ede9fe;color:var(--accent)">🔐</div>
+<div>
+<div class="section-title">账号与权益</div>
+<div class="section-desc">注册登录、VIP 会员、ROM 终身权益</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">👤 注册与登录</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">注册账号</div>
+<div class="step-content">启动工具后，在登录窗口切换到「注册」，填写用户名、密码与邮箱。<strong>目前仅支持 QQ 邮箱接收验证码</strong>，该邮箱也用于找回密码。</div>
+</div>
+<div class="step">
+<div class="step-title">登录</div>
+<div class="step-content">输入用户名与密码完成云端验证。已绑定谷歌验证器的账号，需要额外输入 6 位动态验证码。</div>
+</div>
+<div class="step">
+<div class="step-title">找回账号</div>
+<div class="step-content">登录窗口提供「找回密码」与「找回用户名」，按提示通过 QQ 邮箱验证码重置或查询。</div>
+</div>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div>登录状态会加密保存在本机，下次启动自动恢复；凭证过期或异地登录时会要求重新登录。</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🎫 会员权益对比</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>功能</th><th>普通用户</th><th>VIP 会员</th></tr></thead>
+<tbody>
+<tr><td>Root 修补、环境隐藏、Scrcpy 投屏</td><td><span class="tag tag-green">可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
+<tr><td>Payload 解包、Super 合成</td><td><span class="tag tag-green">可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
+<tr><td>文件管理、应用管理、分区管理、下载器、GitHub APK</td><td><span class="tag tag-green">可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
+<tr><td>Fastboot 线刷</td><td><span class="tag tag-red">不可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
+<tr><td>EDL 9008 线刷</td><td><span class="tag tag-red">不可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
+<tr><td>MTK 线刷</td><td><span class="tag tag-orange">内测中</span></td><td><span class="tag tag-orange">内测中</span></td></tr>
+<tr><td>Rom 固件</td><td><span class="tag tag-red">不可用</span></td><td><span class="tag tag-orange">需二次开通</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div>VIP 卡密可通过 <a href="https://oneplus.realmegt.eu.org/VIP" target="_blank">VIP 页面</a> 获取；登录后点击右上角用户头像即可查看会员状态。</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🎁 ROM 固件 · 终身权益</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 12px 18px;line-height:2">
+<li>ROM 固件是独立付费板块，需在<strong>有效 VIP</strong> 的基础上再次开通。</li>
+<li>开通后<strong>终身有效</strong>；但每次访问仍需保持 VIP 有效，VIP 到期时会暂时锁定。</li>
+<li>购买卡密：<a href="https://realme.gtrom.eu.org?cid=48&amp;mid=595" target="_blank">ROM 卡密购买页</a></li>
+<li>开通方式：进入「Rom 固件」页面，在弹窗中点击「卡密开通」并输入卡密。</li>
+<li>用户中心：<a href="https://oneplus.realmegt.eu.org/user" target="_blank">查看账号、会员、卡密与订单</a></li>
+</ul>
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div>VIP 功能在进入前会在线校验并申请一次性操作令牌，<strong>离线状态无法使用</strong>。如提示「需要联网验证」，请检查网络后重试。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== 界面概览 ==================== -->
+<section class="section" id="interface">
+<div class="section-header">
+<div class="section-icon" style="background:#ede9fe;color:var(--accent)">🖥️</div>
+<div>
+<div class="section-title">界面概览</div>
+<div class="section-desc">了解工具的主要功能区域</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🧭 功能导航</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">左侧导航栏包含 15 个功能模块，底部另设「超级调色盘」与「关于工具」入口；窄窗口下会自动收成图标栏，鼠标悬停可查看名称：</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>图标</th><th>名称</th><th>功能说明</th><th>权限</th></tr></thead>
+<tbody>
+<tr><td>🔧</td><td><strong>Root 修补</strong></td><td>BL 解锁 / 回锁、16 款管理器修补、一键刷入、一键卸载、设备信息查看</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>⚡</td><td><strong>Fastboot 线刷</strong></td><td>全量包 / 售后散包线刷、升降级 / 救砖、熔断降级、Super 合成线刷、纯 FastbootD 线刷等</td><td><span class="tag tag-orange">VIP</span></td></tr>
+<tr><td>📡</td><td><strong>EDL 线刷</strong></td><td>内置海量引导、9008 底层刷写、分区读写、槽位管理、OCDT 生成等</td><td><span class="tag tag-orange">VIP</span></td></tr>
+<tr><td>📲</td><td><strong>MTK 线刷</strong></td><td>DA / Preloader / Auth、读取分区表、整包刷写、全盘备份、目录刷写</td><td><span class="tag tag-orange">内测</span></td></tr>
+<tr><td>🛡</td><td><strong>Env 隐藏</strong></td><td>自动检测管理器、安装模块、导入配置、Zygisk / Znctl 隐藏方案</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>📱</td><td><strong>Scrcpy 投屏</strong></td><td>一键投射设备屏幕到电脑，多帧率、多码率、多分辨率自由调节</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>📦</td><td><strong>Payload 解包</strong></td><td>解包全量包提取分区镜像，支持分区表自由选择提取</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>🧩</td><td><strong>Super 合成</strong></td><td>售后散包子分区一键合成 <code>super.img</code></td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>🗂</td><td><strong>文件管理</strong></td><td>手机文件浏览、上传 / 拉取、新建、重命名、删除、搜索</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>📦</td><td><strong>应用管理</strong></td><td>安装 / 卸载、冻结 / 解冻、APK 提取、一键禁网 / 恢复</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>☁️</td><td><strong>Rom 固件</strong></td><td>在线解析固件站点，按品牌 / 地区 / 机型浏览并加入下载器</td><td><span class="tag tag-orange">VIP + 开通</span></td></tr>
+<tr><td>🐙</td><td><strong>GitHub APK</strong></td><td>读取任意仓库 Releases 的 APK，筛选正式 / 预发布 / 草稿</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>🧩</td><td><strong>分区管理</strong></td><td>分区表查看、镜像提取、批量格式化</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>⌨️</td><td><strong>自定义指令</strong></td><td>自定义 adb / fastboot 指令卡片，拖拽排序、批量执行</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>⬇️</td><td><strong>下载器</strong></td><td>自研多线程引擎、暂停 / 继续、断点续传、链接更新与任务管理</td><td><span class="tag tag-green">基础</span></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📋 顶栏快捷操作</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:10px">新版把常用入口集中在顶部工具栏，不再使用旧版底部菜单：</p>
+<div class="feature-grid">
+<div class="feature-item"><div class="feature-icon">👤</div><div class="feature-name">用户</div><div class="feature-desc">登录 / 注册、会员状态、账号信息与 VIP 升级</div></div>
+<div class="feature-item"><div class="feature-icon">🔧</div><div class="feature-name">驱动</div><div class="feature-desc">一键安装 OPPO综合驱动，涵盖 9008 / MTK / ADB / FB</div></div>
+<div class="feature-item"><div class="feature-icon">☰</div><div class="feature-name">更多工具</div><div class="feature-desc">platform-tools CMD、设备管理器、重启到系统 / Fastboot / FastbootD / Recovery / EDL、检查更新、重启工具</div></div>
+<div class="feature-item"><div class="feature-icon">📟</div><div class="feature-name">状态栏</div><div class="feature-desc">底部实时显示设备连接状态、序列号、电量与当前模式</div></div>
+</div>
+</div>
+</section>
+
+<!-- ==================== 超级调色盘 ==================== -->
+<section class="section" id="palette">
+<div class="section-header">
+<div class="section-icon" style="background:#fce7f3;color:#db2777">🎨</div>
+<div>
+<div class="section-title">超级调色盘</div>
+<div class="section-desc">自定义工具主色与页面背景，全站实时换色并本地保存</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🎨 功能入口与效果</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">登录后点击左侧导航底部的「🎨 超级调色盘」进入。调整后立即作用于侧栏选中态、按钮、标签、进度条、弹窗与登录页等全局元素，无需重启工具。</p>
+<div class="feature-grid">
+<div class="feature-item"><div class="feature-icon">👀</div><div class="feature-name">实时预览</div><div class="feature-desc">内置迷你界面预览，切换配色即可看到侧栏、按钮、标签与进度条的实际效果。</div></div>
+<div class="feature-item"><div class="feature-icon">🎨</div><div class="feature-name">12 套预设</div><div class="feature-desc">精品尝鲜（经典蓝、晴空青、薄荷绿、活力橙、樱雾粉、紫罗兰）、水墨国风（青瓷、黛蓝、朱砂）、神秘美学（极夜紫、星海蓝、玫瑰金）。</div></div>
+<div class="feature-item"><div class="feature-icon">🖌</div><div class="feature-name">自选颜色</div><div class="feature-desc">色相环 + 饱和度 / 明度面板，支持 HEX、RGB 输入、屏幕取色与最近使用记录。</div></div>
+<div class="feature-item"><div class="feature-icon">🖼</div><div class="feature-name">页面背景</div><div class="feature-desc">可跟随主色自动生成，也可选择冷白、纯白、暖白、浅灰、浅蓝或自定义背景色。</div></div>
+</div>
+</div>
+
+<div class="card" id="palette-custom">
+<div class="card-title">🛠 使用步骤</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">选择预设或自选主色</div>
+<div class="step-content">在「预设配色」中点击任意配色卡片即可立即应用；点击右上角「自选颜色」，拖动色相环与明度面板，或直接输入 HEX / RGB，也可用「屏幕取色」吸取屏幕上的颜色。</div>
+</div>
+<div class="step">
+<div class="step-title">设置页面背景</div>
+<div class="step-content">在「页面背景」中选择「跟随主色」会自动生成与主色协调的浅色背景，也可指定固定背景或点击「自定义」精确选色。</div>
+</div>
+<div class="step">
+<div class="step-title">确认与恢复</div>
+<div class="step-content">自选颜色弹窗中点击「应用」保存；如需恢复官方默认配色，点击右上角「恢复默认」。</div>
+</div>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">💾</span>
+<div>配色配置保存在本机（localStorage），重启工具后自动恢复；仅影响界面显示，不影响任何刷机、Root 与设备操作。Windows 10 下的闪烁修复逻辑不受调色影响。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== 更多功能 ==================== -->
+<section class="section" id="features">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🧰</div>
+<div>
+<div class="section-title">更多功能</div>
+<div class="section-desc">文件 / 应用 / 分区 / 指令 / 下载 / GitHub APK / Rom 固件 / MTK</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🧰 新增模块一览</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">以下模块在左侧导航中直接进入，除 Rom 固件与 MTK 外均为基础功能：</p>
+<div class="feature-grid">
+<div class="feature-item"><div class="feature-icon">🗂</div><div class="feature-name">文件管理</div><div class="feature-desc">浏览手机目录，支持上传、拉取、新建文件夹、重命名、删除、搜索，列表 / 网格视图切换。</div></div>
+<div class="feature-item"><div class="feature-icon">📦</div><div class="feature-name">应用管理</div><div class="feature-desc">安装 APK / APKS，卸载（失败自动回退 <code>--user 0</code>），冻结 / 解冻，提取 APK，一键禁网 / 恢复，复制包名。</div></div>
+<div class="feature-item"><div class="feature-icon">🧩</div><div class="feature-name">分区管理</div><div class="feature-desc">读取分区表，按 Super / VBMeta / Boot 筛选，提取镜像、批量格式化。</div></div>
+<div class="feature-item"><div class="feature-icon">⌨️</div><div class="feature-name">自定义指令</div><div class="feature-desc">新建「名称 + 完整命令」卡片，拖拽排序、批量执行，日志实时输出，适合固定工作流。</div></div>
+<div class="feature-item"><div class="feature-icon">⬇️</div><div class="feature-name">下载器</div><div class="feature-desc">基于自研 Rust 多连接引擎，支持直链、断点续传、暂停 / 继续、自定义 UA、链接更新、打开文件或目录。</div></div>
+<div class="feature-item"><div class="feature-icon">🐙</div><div class="feature-name">GitHub APK</div><div class="feature-desc">输入 <code>owner/repo</code> 或仓库地址加载 Releases，按正式 / 预发布 / 草稿筛选，可复制链接或加入下载器。</div></div>
+<div class="feature-item"><div class="feature-icon">☁️</div><div class="feature-name">Rom 固件</div><div class="feature-desc">按品牌 → 地区 → 机型浏览在线固件，查看 Android 版本与刷机类型，一键加入下载器。</div></div>
+<div class="feature-item"><div class="feature-icon">📲</div><div class="feature-name">MTK 线刷</div><div class="feature-desc">联发科 BROM / Preloader 模式刷写，支持读取分区表、整包刷写、全盘备份、目录刷写。<span class="tag tag-orange">内测</span></div></div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">☁️ Rom 固件与下载器</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">筛选机型</div>
+<div class="step-content">进入「Rom 固件」，依次选择品牌 → 地区 → 机型，也可直接搜索机型或固件版本。</div>
+</div>
+<div class="step">
+<div class="step-title">选择固件</div>
+<div class="step-content">在固件列表查看 Android 版本与刷机类型（线刷 / 卡刷），点击「下载」加入下载器，或复制直链。</div>
+</div>
+<div class="step">
+<div class="step-title">在下载器中开始</div>
+<div class="step-content">进入「下载器」，确认保存目录与线程数（建议 32–64）后开始下载；支持暂停 / 继续、断点续传、从云端重新解析或手动更新下载链接、打开所在目录。</div>
+</div>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">ℹ️</span>
+<div>Rom 固件为 VIP + 二次开通的终身权益板块，具体见「账号与权益」。</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">⬇️ 自研 Rust 下载引擎</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">26.11.29 起，下载器不再依赖外部 aria2c，改由应用内原生 Rust 多连接引擎驱动，连接数、断点续传、任务持久化与链接更新全部由客户端自主实现。</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>能力</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><strong>多连接</strong></td><td>支持 1–128 个连接，按文件大小自动规划分段；默认 64，可在添加任务时调整</td></tr>
+<tr><td><strong>动态调度</strong></td><td>按「连接数 ×4」切分小段并由连接动态领取，慢连接结束后其它连接自动接管剩余分段，速度更稳定</td></tr>
+<tr><td><strong>断点续传</strong></td><td>每 2 秒记录分段进度到 <code>.xsdl</code> 状态文件；续传前校验总大小与 ETag / Last-Modified</td></tr>
+<tr><td><strong>暂停 / 继续</strong></td><td>暂停保留全部分片；继续时从断点恢复。重启客户端后未完成任务自动变为「已暂停」</td></tr>
+<tr><td><strong>链接更新</strong></td><td>「从云端重新解析」自动从 ROM 库获取新直链；「更新下载链接」可手动粘贴新地址，按已有分片继续下载</td></tr>
+<tr><td><strong>高级选项</strong></td><td>自定义 Referer 与 User-Agent；留空时按站点自动匹配（OPPO / 一加 / 真我 CDN 自动使用兼容 UA）</td></tr>
+<tr><td><strong>兼容降级</strong></td><td>服务器不支持 Range 时自动切换单流下载；支持未知大小文件</td></tr>
+</tbody>
+</table>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div>连接数并非越高越好：普通宽带建议 32–64；若服务器限速较严，可尝试 64–128。遇到 403 时可先尝试自定义 User-Agent 或 Referer。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== 客户端与资源包更新 ==================== -->
+<section class="section" id="updates">
+<div class="section-header">
+<div class="section-icon" style="background:#e0f2fe;color:#0284c7">🔄</div>
+<div>
+<div class="section-title">客户端与资源包更新</div>
+<div class="section-desc">本体与运行时资源的区别、更新方式与失败处理</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📦 三块内容的区别</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>项目</th><th>包含内容</th><th>更新方式</th></tr></thead>
+<tbody>
+<tr><td><strong>客户端本体</strong></td><td>界面、功能与命令逻辑，当前版本 26.12.4</td><td>启动后自动检查；发现新版本可一键下载、校验并自动替换重启</td></tr>
+<tr><td><strong>运行时资源包（bin）</strong></td><td>ADB、Fastboot、驱动、EDL / MTK 工具链等基础工具</td><td>启动时自动检查版本与 SHA256，支持文件级增量，仅下载变化文件；完整包分卷兜底</td></tr>
+<tr><td><strong>在线依赖</strong></td><td>EDL 引导、Root 管理器 APK、yc 隐藏资源、深度测试 APK</td><td>首次使用对应功能时按需下载并缓存，之后离线可用</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🔄 客户端自动更新</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">自动检查</div>
+<div class="step-content">工具启动约 3 秒后自动检查新版本，也可以点击顶栏 <strong>☰ → 检查更新</strong> 手动检查。</div>
+</div>
+<div class="step">
+<div class="step-title">下载并校验</div>
+<div class="step-content">发现新版本后显示版本号与体积，点击「下载并更新」，下载完成后自动校验 SHA256。</div>
+</div>
+<div class="step">
+<div class="step-title">自动替换重启</div>
+<div class="step-content">校验通过后工具会自动退出，替换为新版本 exe 并重新启动，无需手动解压或覆盖。</div>
+</div>
+<div class="step">
+<div class="step-title">失败兜底</div>
+<div class="step-content">若自动替换失败，会提示并自动打开下载页，可手动下载完整安装包覆盖。</div>
+</div>
+</div>
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div>自动更新要求工具所在目录<strong>可写</strong>（不要放在 Program Files 等受保护目录）。更新期间请勿关闭工具或断网。</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">☁️ 在线依赖按需下载</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">为了减小安装包体积，以下资源不再随包内置，首次使用对应功能时自动下载并缓存：</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>资源</th><th>触发时机</th><th>下载内容</th></tr></thead>
+<tbody>
+<tr><td>云端引导</td><td>选择某个芯片引导时（进入 Firehose 前会再次校验）</td><td>该芯片对应的 Devprg / Digest / Sign 等引导文件，选择表与搭配逻辑保持不变</td></tr>
+<tr><td>Root 管理器 APK</td><td>选择修补方案 / 切换管理器 / 一键 Root / 安装管理器时</td><td>仅下载当前选择的管理器 APK，不同分支互不影响</td></tr>
+<tr><td>yc 隐藏资源</td><td>点击「开始一键隐藏」后先下载资源，再执行隐藏流程</td><td>完整 yc 资源包</td></tr>
+<tr><td>深度测试 APK</td><td>点击安装某个品牌 / 版本的深度测试时</td><td>仅下载对应的深度测试安装包</td></tr>
+</tbody>
+</table>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div>下载完成后会缓存到 <code>%LOCALAPPDATA%\com.xiaoshuai.tools\runtime\bin</code>，同一资源只需下载一次；首次使用某功能时需要联网。</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🧯 更新失败与安全提示</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 12px 18px;line-height:2">
+<li><strong>进度卡住或失败：</strong>检查网络与磁盘空间，关闭全局代理后重试。</li>
+<li><strong>反复失败：</strong>重新下载官方完整安装包，内置基础 bin 可直接启动。</li>
+<li><strong>不要手动替换 bin 内的 exe：</strong>客户端仅检查资源文件是否存在，不校验 bin 内容哈希，第三方替换存在安全风险。</li>
+<li><strong>旧版资源包不通用：</strong>旧版 <code>Tools.7z</code> 与新版分卷资源包格式不同，请勿混用。</li>
+</ul>
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div>从旧版迁移：直接下载新版完整包，将旧版工作目录中的 <code>rom</code>、<code>images</code> 等文件夹复制到新版目录即可继续使用。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== Root 修补 ==================== -->
+<section class="section" id="root">
+<div class="section-header">
+<div class="section-icon" style="background:#dcfce7;color:var(--success)">🔓</div>
+<div>
+<div class="section-title">Root 修补（全品牌支持）</div>
+<div class="section-desc">全自动一键 Root → BL 解锁 → 云端镜像 → 自动修补刷入 → 管理器安装</div>
+</div>
+</div>
+
+<!-- 全自动一键 Root -->
+<div class="card section" id="root-auto">
+<div class="card-title">🤖 全自动一键 Root（推荐）</div>
+<div class="alert alert-info">
+<span class="alert-icon">✨</span>
+<div>已解锁 BL 的设备，不需要自己找固件、解包或挑分区。工具会自动识别<strong>品牌、机型、系统版本、内核版本（KMI）与 boot/init_boot</strong>，从云端 ROM 库匹配镜像并完成后续全部步骤。</div>
+</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">连接设备</div>
+<div class="step-content">手机开机并开启 USB 调试，连接电脑，底部状态栏显示「ADB」。</div>
+</div>
+<div class="step">
+<div class="step-title">确认已解锁 BL</div>
+<div class="step-content">未解锁的设备请先阅读下方「解锁 BL」；已解锁可直接继续。</div>
+</div>
+<div class="step">
+<div class="step-title">选择管理器</div>
+<div class="step-content">进入「Root 修补」，在修补方式中选择 Magisk、KernelSU、APatch 等方案；KMI 与分区由工具自动判断，无需手填。</div>
+</div>
+<div class="step">
+<div class="step-title">勾选「自动获取修补镜像」</div>
+<div class="step-content">勾选后，工具会自动读取设备信息，从云端 ROM 库匹配对应系统版本的 boot / init_boot，并自动提取镜像。</div>
+</div>
+<div class="step">
+<div class="step-title">点击「一键 Root」</div>
+<div class="step-content">工具会自动完成：下载 / 提取镜像 → 修补 → 安装管理器 APK → 重启到 FastbootD → 刷入修补镜像 → 重启系统。全程无需手动选择镜像或分区。</div>
+</div>
+<div class="step">
+<div class="step-title">验证</div>
+<div class="step-content">重启后打开对应管理器 APP，显示已安装 Root 即完成。</div>
+</div>
+</div>
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div>云端 ROM 库暂未收录的机型会提示无法匹配，此时取消勾选「自动获取修补镜像」，按下方手动流程选择本地镜像即可。云端镜像体积较大，建议在 Wi-Fi 下操作；工具只下载并提取所需分区，不会保存整包。</div>
+</div>
+</div>
+
+<!-- Root 流程总览 -->
+<div class="card section" id="root-overview">
+<div class="card-title">🗺 Root 流程总览</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">一次完整的 Root 通常分为 6 个阶段，本工具负责第 3～6 步；其中第 3～6 步可通过「全自动一键 Root」一次完成：</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>阶段</th><th>要做的事</th><th>工具入口</th><th>是否必须</th></tr></thead>
+<tbody>
+<tr><td>① 申请深度测试</td><td>OPPO / 真我新机获取进入 Fastboot 的资格</td><td>深度测试 APK（见下文）</td><td><span class="tag tag-orange">部分机型</span></td></tr>
+<tr><td>② 解锁 BL</td><td>清除数据并开放非官方镜像刷写</td><td>Root 修补 → 🔓 解锁 BL</td><td><span class="tag tag-red">必须</span></td></tr>
+<tr><td>③ 修补镜像</td><td>自动匹配云端镜像并修补，或手动选择本地镜像</td><td>一键 Root（自动）/ 修补配置（手动）</td><td><span class="tag tag-red">必须</span></td></tr>
+<tr><td>④ 刷入镜像</td><td>把修补后的镜像写回对应分区</td><td>一键 Root 自动刷入 / 一键刷入</td><td><span class="tag tag-red">必须</span></td></tr>
+<tr><td>⑤ 安装管理器</td><td>安装与修补方案对应的管理器 APP</td><td>一键 Root 自动安装 / 应用管理</td><td><span class="tag tag-red">必须</span></td></tr>
+<tr><td>⑥ 验证 Root</td><td>确认管理器工作正常</td><td>管理器 APP 首页</td><td><span class="tag tag-red">必须</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div>首次 Root 请按顺序阅读下文；已经解锁过 BL 的设备，可直接从「步骤四：修补镜像」开始。</div>
+</div>
+</div>
+
+<!-- Root 方案选择 -->
+<div class="card section" id="root-scheme">
+<div class="card-title">🧭 Root 方案选择</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">工具已同步上游 16 款 Root 管理器及分支。常见方案对比如下，按设备内核与使用习惯选择即可：</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>方案</th><th>修补位置</th><th>KMI</th><th>适用内核</th><th>特点</th></tr></thead>
+<tbody>
+<tr><td><strong>Magisk / Magisk Alpha / KitsuneMask</strong></td><td>设备端</td><td>不需要</td><td>全内核</td><td>兼容性最好，模块生态最全</td></tr>
+<tr><td><strong>KernelSU</strong></td><td>设备端</td><td>需要</td><td>5.10 / 5.15 / 6.1 / 6.6 / 6.12 / 6.18</td><td>内核级方案，需 GKI 内核</td></tr>
+<tr><td><strong>KernelSU Next / SukiSU Ultra / BakaSU</strong></td><td>设备端</td><td>需要</td><td>同上</td><td>KernelSU 分支，功能与兼容性各有侧重</td></tr>
+<tr><td><strong>APatch</strong></td><td>设备端</td><td>不需要</td><td>全内核</td><td>需 SuperKey，工具可自动生成并校验</td></tr>
+<tr><td><strong>FolkPatch</strong></td><td>设备端</td><td>不需要</td><td>全内核</td><td>轻量方案，适合部分新机</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="card-subtitle">boot 还是 init_boot？</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 12px 18px">
+<li>内核版本 ≤ 5.10：<strong>boot 机型</strong>，修补并刷入 <code>boot</code>，镜像必须与当前系统<strong>小版本</strong>一致。</li>
+<li>内核版本 ≥ 5.15：<strong>init_boot 机型</strong>，修补并刷入 <code>init_boot</code>，欧加真系设备同 ColorOS / RealmeUI 大版本下任意小版本通用。</li>
+<li>其他品牌：通常仍需保持镜像与系统版本一致。</li>
+</ul>
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div>不确定内核版本时，连接设备后直接查看「设备信息」卡片；KMI 也会由工具自动读取，无需手动查询。</div>
+</div>
+</div>
+
+<!-- 前置准备 -->
+<div class="card section" id="root-device">
+<div class="card-title">📊 设备信息面板</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">「Root 修补」页面左栏实时显示当前连接设备的详细信息，方便确认设备状态：</p>
+<div class="feature-grid">
+<div class="feature-item"><div class="feature-name">品牌 &amp; 系统</div><div class="feature-desc">设备品牌标识、当前系统版本号</div></div>
+<div class="feature-item"><div class="feature-name">内核版本</div><div class="feature-desc">Linux 内核版本，用于判断工具兼容性（ksu及分支支持 5.10/5.15/6.1/6.6/6.12/6.18 magisk及分支支持全内核版本）</div></div>
+<div class="feature-item"><div class="feature-name">解锁状态</div><div class="feature-desc">Bootloader 是否已解锁（✅ 已解锁 / ❌ 未解锁）</div></div>
+<div class="feature-item"><div class="feature-name">分辨率 &amp; 密度</div><div class="feature-desc">屏幕分辨率和像素密度</div></div>
+<div class="feature-item"><div class="feature-name">CPU &amp; 架构</div><div class="feature-desc">处理器型号、指令集架构（arm64 等）</div></div>
+<div class="feature-item"><div class="feature-name">平台 &amp; 槽位</div><div class="feature-desc">芯片平台（MTK/QCOM）和 A/B 分区槽位</div></div>
+</div>
+</div>
+
+<!-- 回锁 BL -->
+<div class="card section" id="root-quickops">
+<div class="card-title">⚡ 快捷操作栏</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">「Root 修补」页面顶部提供常用快捷按钮，无需切换页面即可操作：</p>
+<div class="quick-ref">
+<div class="quick-ref-item"><div class="quick-ref-icon">🔄</div><div class="quick-ref-label">操作</div><div class="quick-ref-value">重启设备</div></div>
+<div class="quick-ref-item"><div class="quick-ref-icon">📦</div><div class="quick-ref-label">操作</div><div class="quick-ref-value">安装 APP</div></div>
+<div class="quick-ref-item"><div class="quick-ref-icon">🔓</div><div class="quick-ref-label">操作</div><div class="quick-ref-value">解锁 BL</div></div>
+<div class="quick-ref-item"><div class="quick-ref-icon">🔒</div><div class="quick-ref-label">操作</div><div class="quick-ref-value">回锁 BL</div></div>
+<div class="quick-ref-item"><div class="quick-ref-icon">📱</div><div class="quick-ref-label">操作</div><div class="quick-ref-value">畅速投屏</div></div>
+</div>
+</div>
+
+<!-- 前置准备 -->
+<div class="card section" id="root-prepare">
+<div class="card-title">📋 前置准备</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">在开始 Root 之前，请确保以下条件已满足：</p>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-icon">🔌</div>
+<div class="feature-name">USB 调试</div>
+<div class="feature-desc">手机进入 <strong>设置 → 关于手机</strong>，连续点击「版本号」7 次开启开发者选项。然后进入 <strong>设置 → 开发者选项</strong>，开启「USB 调试」和「文件传输」模式。</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">🔋</div>
+<div class="feature-name">电量充足</div>
+<div class="feature-desc">确保手机电量 <strong>≥ 20%</strong>，避免刷写过程中因电量不足导致变砖。</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">💾</div>
+<div class="feature-name">备份数据</div>
+<div class="feature-desc">解锁 BL 会<strong>清除所有用户数据</strong>，请务必提前备份重要资料（照片、通讯录、聊天记录、小视频等）。</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">📱</div>
+<div class="feature-name">数据线</div>
+<div class="feature-desc">使用原装或优质 USB 数据线，确保连接稳定，部分垃圾线材极易无法识别FB。优先使用主板直出的 USB 口，避免使用 HUB。</div>
+</div>
+</div>
+</div>
+
+<!-- 步骤一：申请深度测试 -->
+<div class="card section" id="root-deeptest">
+<div class="card-title">📝 步骤一：申请深度测试</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">深度测试（Deep Testing）是 OPPO/真我设备解锁 Bootloader 的官方申请通道。部分设备无需此步骤。</p>
+
+<div class="alert alert-info">
+<span class="alert-icon">ℹ️</span>
+<div>
+<strong>无需申请深度测试的设备：</strong><br>
+• 老款一加设备（如一加 3/5/6/7/8/9/10/11/13 等等系列，出厂非ColorOS16设备）——BL 出厂即开放，可直接解锁<br>
+• 部分支持强解的设备（不一一列举，有相关需求可以咨询站长小帅或者自己查找相关教程）<br>
+• 已通过深度测试审核的设备——直接在深度测试界面点击「开始深度测试」即可
+</div>
+</div>
+
+<div class="steps">
+<div class="step">
+<div class="step-title">安装深度测试 APK</div>
+<div class="step-content">
+推荐直接在「Root 修补 → 深度测试」中点击安装：工具会按品牌与系统版本<strong>按需下载对应的深度测试 APK</strong>（首次使用需联网），再安装到手机。也可从官方渠道获取最新 APK，不要使用来源不明的旧版深度测试，否则可能通过后仍无法进入 Fastboot。
+<br><a href="https://pan.quark.cn/s/c44a85260c72" target="_blank" style="display:inline-block;margin-top:8px;padding:6px 16px;background:var(--primary);color:#fff;border-radius:8px;font-size:13px;text-decoration:none">📥 下载深度测试 APK</a>
+</div>
+</div>
+<div class="step">
+<div class="step-title">提交申请</div>
+<div class="step-content">
+在深度测试应用中点击「申请」，按照页面相关提示完成进一步操作，最后提交后等待审核。<br>
+<strong>审核周期：</strong>通常 1-7 个工作日，等待期间不要升降级系统大版本，更换账户，更换深度测试版本，否则需要更换账户重新等待。<br><br>
+<strong>📌 深度测试规则参考：</strong><br>
+<a href="https://www.coolapk.com/feed/72918138?s=M2RlYjc3NTY1YjFjMzBnNmE3MmU1ZmN6a1651" target="_blank" style="color:var(--primary)">• 一加深度测试新/旧规则</a><br>
+<a href="https://www.coolapk.com/feed/61527736?s=OWQyOGFlYTQ1YjFjMzBnNmE3MmU1ZWN6a1651" target="_blank" style="color:var(--primary)">• 真我深度测试新规则</a><br><br>
+<strong>⚠️ 降级提示：</strong>部分机型需要先降级到出厂 ColorOS / RealmeUI 版本，才能申请深度测试。<br>
+<a href="https://realme.gtrom.eu.org/xiaoshuai/pass.html" target="_blank" style="display:inline-block;margin-top:6px;padding:6px 16px;background:var(--warning);color:#fff;border-radius:8px;font-size:13px;text-decoration:none">📥 回退包下载</a>
+</div>
+</div>
+<div class="step">
+<div class="step-title">开始深度测试</div>
+<div class="step-content">
+审核通过后，打开深度测试应用，点击 <strong>「开始深度测试」</strong>。设备会自动重启并进入 <strong>Bootloader 模式</strong>
+</div>
+</div>
+</div>
+
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div><strong>注意：</strong>深度测试申请通过后，执行完成解锁命令，设备会清除数据，重要数据请提前备份。</div>
+</div>
+</div>
+
+<!-- 步骤二：进入 Bootloader -->
+<div class="card section" id="root-bootloader">
+<div class="card-title">⚡ 步骤二：进入 Bootloader 模式</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">设备需要处于 Bootloader（Fastboot）模式才能执行解锁和刷入操作。</p>
+
+<div class="card-subtitle">进入方式</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>方式</th><th>操作步骤</th><th>适用场景</th></tr></thead>
+<tbody>
+<tr>
+<td><span class="tag tag-blue">深度测试</span></td>
+<td>深度测试应用中点击「开始深度测试」，设备自动重启进入</td>
+<td>OPPO/一加/真我设备（已通过审核）</td>
+</tr>
+<tr>
+<td><span class="tag tag-green">工具重启</span></td>
+<td>顶栏 <strong>☰ → 重启到 Fastboot</strong></td>
+<td>已经使用深度测试激活Fastboot或无需深度的设备，注意开启USB调试、文件传输</td>
+</tr>
+<tr>
+<td><span class="tag tag-purple">手动按键</span></td>
+<td>关机状态下，长按 <strong>电源键 + 音量减</strong>，直到屏幕显示 原生 Bootloader界面</td>
+<td>已经使用深度测试激活Fastboot或无需深度的设备</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div><strong>验证：</strong>进入 Bootloader 后，工具左下角设备状态应显示「Fastboot」。如未识别，请检查数据线连接或安装驱动。</div>
+</div>
+</div>
+
+<!-- 步骤三：解锁 BL -->
+<div class="card section" id="root-unlock">
+<div class="card-title">🔓 步骤三：解锁 Bootloader</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">解锁 BL 是 Root 和线刷的必要前提。解锁后设备方可接受非官方镜像的刷入。</p>
+
+<div class="alert alert-danger">
+<span class="alert-icon">🔥</span>
+<div><strong>风险提示：</strong>解锁 BL 将<strong>永久清除设备所有数据</strong>（恢复出厂设置），且部分设备解锁后可能触发安全机制（如Tee受损、OTA 更新受限）。请确认已了解风险并已备份数据。</div>
+</div>
+
+<div class="steps">
+<div class="step">
+<div class="step-title">确认设备已进入 Bootloader</div>
+<div class="step-content">工具左下角应显示 Fastboot 设备已连接。</div>
+</div>
+<div class="step">
+<div class="step-title">选择芯片类型</div>
+<div class="step-content">
+在「Root 修补」页面的快捷操作栏中，点击 <strong>「🔓 解锁 BL」</strong>。<br>
+工具会弹出芯片类型选择窗口，请根据你的设备处理器选择：
+<ul>
+<li><strong>MTK (联发科)</strong> — 适用于联发科、天玑系列芯片</li>
+<li><strong>SDM (高通)</strong> — 适用于骁龙系列芯片</li>
+</ul>
+不确定芯片型号？可在「Root 修补」页面左栏设备信息的「平台」字段查看。
+</div>
+</div>
+<div class="step">
+<div class="step-title">在手机上确认解锁</div>
+<div class="step-content">
+<strong>联发科 (MTK) 与高通 (QCOM) 的确认方式不同：</strong>
+</div>
+</div>
+</div>
+
+<!-- MTK vs QCOM 对比 -->
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0">
+<div style="background:#fef3c7;border:1px solid #fde68a;border-radius:10px;padding:16px">
+<div style="font-size:15px;font-weight:700;color:#92400e;margin-bottom:10px">🔶 联发科 (MTK / 天玑)</div>
+<ol style="font-size:13px;color:#78350f;margin:0;padding-left:18px;line-height:2">
+<li>执行解锁命令后，手机进入英文选择界面</li><li>出现两个选项，<strong>限时 3 秒</strong>内操作</li>
+<li>按 <strong>音量 + 键</strong> 选择 <strong>「YES」</strong></li>
+<li>确认后手机跳转到 fastboot mode 页面</li>
+<li>长按 <strong>电源键 + 音量 + 键</strong> 重启，或使用工具命令重启</li>
+<li>手机自动双清（恢复出厂设置）</li>
+<li>自动重启进入语言选项界面，解锁成功</li>
+</ol>
+<div style="margin-top:10px;padding:8px 10px;background:rgba(255,255,255,.6);border-radius:6px;font-size:12px;color:#b45309">
+⚠️ <strong>超时处理：</strong>若 3 秒内未操作，需同时长按电源+音量加强制重启，或使用工具命令重启，重新通过深度测试进入 Bootloader，再次执行解锁。
+</div>
+</div>
+<div style="background:#dbeafe;border:1px solid #93c5fd;border-radius:10px;padding:16px">
+<div style="font-size:15px;font-weight:700;color:#1e40af;margin-bottom:10px">🔵 高通 (QCOM / 骁龙)</div>
+<ol style="font-size:13px;color:#1e3a5f;margin:0;padding-left:18px;line-height:2">
+<li>执行解锁命令后，手机进入英文选择界面</li>
+<li>按 <strong>音量 - 键</strong> 选择 <strong>「UNLOCK THE BOOTLOADER」</strong></li>
+<li>按 <strong>电源键</strong> 确认解锁</li>
+<li>手机自动双清（恢复出厂设置）</li>
+<li>自动重启进入语言选项界面，解锁成功</li>
+</ol>
+<div style="margin-top:10px;padding:8px 10px;background:rgba(255,255,255,.6);border-radius:6px;font-size:12px;color:#1e40af">
+💡 高通机型无时间限制，操作更从容。
+</div>
+</div>
+</div>
+
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div><strong>提示：</strong>联发科处理器机型与较新系统版本的高通处理器机型，在解锁后每次开机时会显示几行英文文字，属于正常现象，不影响使用。</div>
+</div>
+</div>
+
+<!-- 步骤四：修补镜像 -->
+<div class="card section" id="root-patch">
+<div class="card-title">🔧 步骤四：选择管理器与修补配置（手动流程）</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">在「Root 修补」页面，配置修补参数并执行镜像修补。</p>
+
+<div class="card-subtitle">配置项说明</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>配置项</th><th>说明</th><th>建议</th></tr></thead>
+<tbody>
+<tr>
+<td><strong>管理器选择</strong></td>
+<td>选择 Root 管理方案。KernelSU 及其分支和Magisk 及其分支 等 为当前主流方案。</td>
+<td>选择 <strong>Magisk及其分支</strong> 时，无需额外选择 KMI</td>
+</tr>
+<tr>
+<td><strong>KMI 选择</strong></td>
+<td>Kernel Module Interface，KernelSU 及其分支类修补 需要指定。</td>
+<td>使用 Magisk 及其分支时<strong>无需选择</strong>，保持默认即可</td>
+</tr>
+<tr>
+<td><strong>修补方式</strong></td>
+<td>选择修补的方式<code>boot/init_boot镜像</code>（已经有提取好的官方镜像）或 <code>本地/云端直链全量包</code>（工具会自动从你提供的本地/云端全量包中提取相关镜像进行修补）。</td>
+<td>欧加真系设备：boot机型（内核版本为5.10及更低的设备），需要修补的镜像为boot而非init_boot，且boot/全量包需要对应你设备当前具体的小版本号提供，否则成砖。init_boot机型（内核版本在5.15及更高），则只需提供ColorOS/RealmeUI同大版本下任意小版本的全量包或镜像，通用。其他品牌机器，通常必须遵守小版本一致性。</td>
+</tr>
+<tr>
+<td><strong>固件包</strong></td>
+<td>修补所需的原始固件镜像（boot.img 或 init_boot.img）。可从用户后台下载对应版本的固件包，从固件包中提取。</td>
+<td>确保固件版本与当前系统版本<strong>一致</strong>，具体要求上述已述</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="card-subtitle">修补流程</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">配置修补参数</div>
+<div class="step-content">
+选择管理器（Ksu/Magisk或其他分支）；KMI 仅 KernelSU 系列需要，选择设备对应的内核版本（工具会自动读取，也可在「设备信息」卡片或「关于手机 → 版本信息」中查看）。
+</div>
+</div>
+<div class="step">
+<div class="step-title">准备固件镜像（或交给云端）</div>
+<div class="step-content">
+最简单的方式：勾选「自动获取修补镜像」，工具会自动从云端 ROM 库匹配当前设备与系统版本的镜像，无需手动准备。<br>也可以手动提供本地全量包 / 云端直链全量包，工具会自动提取并修补；或自行解包，取出与设备<strong>当前系统版本一致</strong>的 <code>boot.img</code> / <code>init_boot.img</code>。
+</div>
+</div>
+<div class="step">
+<div class="step-title">选择修补方式</div>
+<div class="step-content">
+在「修补配置」卡片 方式：中，选择修补方式 <code>boot/init_boot</code> 或 <code>选择本地全量包/全量包直链</code> 
+</div>
+</div>
+<div class="step">
+<div class="step-title">选择镜像/全量包</div>
+<div class="step-content">
+在「修补配置」卡片 输入：中，点击输入栏后面的选择按钮，选择提取好的 <code>boot/init_boot镜像</code> 或 <code>选择本地全量包/复制粘贴全量包直链</code> 
+</div>
+</div>
+<div class="step">
+<div class="step-title">执行一键修补</div>
+<div class="step-content">
+确认相关配置内容、提供的镜像/全量资源 无误后点击 <strong>「开始修补」</strong>。<br>
+修补过程通常只需几秒钟，修补完成后会生成 <code>ksu/magisk_patched-xxxx.img</code> 文件。
+</div>
+</div>
+</div>
+
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div><strong>版本一致性：</strong>欧加真系设备：boot机型修补用的固件镜像必须与设备当前运行的系统小版本完全一致。版本不匹配可能导致刷入后无法开机。init_boot机型则只需提供同ColorOS/RealmeUI大版本下任意小版本的全量包或镜像，是通用的。具体区分上面已有说明，不再重复。其他品牌机器，通常必须遵守小版本一致性。</div>
+</div>
+</div>
+
+<!-- 步骤五：刷入修补镜像 -->
+<div class="card section" id="root-flash">
+<div class="card-title">⚡ 步骤五：一键刷入修补镜像</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">将修补好的镜像刷入设备，完成 Root 的核心步骤。</p>
+
+<div class="steps">
+<div class="step">
+<div class="step-title">选择修补后的镜像</div>
+<div class="step-content">
+在「一键刷入」卡片内，点击 浏览 按钮（工具有 方便化设计 往往会自动跳转到你刚刚生成的镜像目录），选择刚刚修补生成的 <code>ksu/magisk_patched-xxxx.img</code> 文件。
+</div>
+</div>
+<div class="step">
+<div class="step-title">选择分区</div>
+<div class="step-content">
+在「一键刷入」卡片，分区：处选择待刷写的分区 init_boot或boot，内核版本小于等于5.10的设备选择boot，内核版本大于等于5.15的设备选择init_boot（如若你需要刷写自己提供的gki内核，那么就得选择boot）。
+</div>
+</div>
+<div class="step">
+<div class="step-title">选择设备模式</div>
+<div class="step-content">
+根据设备当前状态选择对应的模式：
+<ul>
+<li><strong>fastboot 模式：</strong>设备已处于 Bootloader 界面，直接刷入</li>
+<li><strong>adb-bootloader 模式：</strong>设备处于开机状态，并已经正确配置USB调试，工具会自动重启到 Bootloader模式 再刷入</li>
+<li><strong>adb-fastboot 模式（用于已经丢失 Bootloader 模式的设备）：</strong>设备处于开机状态，并已经正确配置 USB 调试，工具会自动重启到 FastbootD 模式再刷入</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">执行刷入</div>
+<div class="step-content">
+点击 <strong>「一键刷入」</strong>，工具会自动完成以下操作：<br>
+① 将修补镜像刷入对应的 boot/init_boot 分区<br>
+② 重启设备
+</div>
+</div>
+<div class="step">
+<div class="step-title">等待设备开机</div>
+<div class="step-content">
+刷入完成后设备会自动重启。如果设备一直卡在开机页面，那么请检查你提供的镜像来源或选择的分区是否有误。
+</div>
+</div>
+</div>
+</div>
+
+<!-- 步骤六：安装管理器 -->
+<div class="card section" id="root-manager">
+<div class="card-title">📱 步骤六：安装 Root 管理器 APP</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">设备开机后，安装对应的 Root 管理器应用，即可正常使用 Root 权限。</p>
+
+<div class="steps">
+<div class="step">
+<div class="step-title">安装 Ksu、Magisk 及其分支APP</div>
+<div class="step-content">
+可通过工具的「安装APP」功能推送安装，或手动传输安装。刷入的什么就安装什么管理器。
+</div>
+</div>
+<div class="step">
+<div class="step-title">验证 Root 状态</div>
+<div class="step-content">
+Magisk类 APP，首页应显示 Magisk 版本号和「已安装」状态。<br>
+Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
+</div>
+</div>
+<div class="step">
+<div class="step-title">安装模块（可选）</div>
+<div class="step-content">
+在 Ksu / Magisk APP 的「模块」页面，可以安装各种功能模块（如 LSPosed、Zygisk-Next 等）来扩展功能。
+</div>
+</div>
+</div>
+
+<div class="alert alert-success">
+<span class="alert-icon">✅</span>
+<div><strong>恭喜！</strong>Root 已完成。你现在拥有设备的最高权限，可以进行系统级修改、卸载预装应用、使用 LSP/Magisk 模块等高级操作。</div>
+</div>
+</div>
+
+<!-- 设备信息 -->
+<div class="card section" id="root-relock">
+<div class="card-title">🔒 恢复官方状态：回锁 BL</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">如需恢复官方状态（如送修、出售设备），可以回锁 Bootloader。</p>
+<div class="steps">
+<div class="step">
+<div class="step-title">刷回官方镜像</div>
+<div class="step-content">回锁前建议先完整线刷官方完整包（可以使用本工具直接完成完整线刷：FB线刷/9008线刷），否则回锁后可能无法开机。</div>
+</div>
+<div class="step">
+<div class="step-title">执行回锁</div>
+<div class="step-content">
+在「Root 修补」页面快捷操作栏中，点击 <strong>「🔒 回锁 BL」</strong>，选择芯片类型后执行。<br>
+<strong>联发科 (MTK)：</strong>三秒选项期内按 <strong>音量 + 键</strong> 选择「YES」确认回锁，完成后长按电源+音量+重启。<br>
+<strong>高通 (QCOM)：</strong>按音量键选择「Lock」开头的选项，按电源键确认，设备自动双清后重启。
+</div>
+</div>
+</div>
+
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div><strong>注意：</strong>回锁 BL 后将<strong>无法使用</strong>第三方内核、Root 权限和自定义 Recovery。回锁后会触发恢复出厂设置。</div>
+</div>
+</div>
+
+<!-- 一键卸载 Root -->
+<div class="card section" id="root-unroot">
+<div class="card-title">🧹 一键卸载 Root（恢复官方镜像）</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">需要 OTA、送修、出售设备或排查 Root 引起的问题时，可直接用工具刷回官方 boot / init_boot，无需手动寻找镜像。</p>
+<div class="steps">
+<div class="step">
+<div class="step-title">准备官方镜像或全量包</div>
+<div class="step-content">使用与设备当前系统一致的官方 boot / init_boot 镜像；也可以直接选择同版本的本地全量包或云端直链，由工具自动提取。</div>
+</div>
+<div class="step">
+<div class="step-title">打开「Root 修补 → 一键卸载 Root」</div>
+<div class="step-content">按提示选择官方镜像 / 全量包与目标分区（boot 或 init_boot，判断规则同上）。</div>
+</div>
+<div class="step">
+<div class="step-title">执行并等待重启</div>
+<div class="step-content">工具会自动刷回官方镜像；若 Fastboot 刷入失败，会自动切换 FastbootD 重试。完成后设备自动重启，Root 即被移除。</div>
+</div>
+<div class="step">
+<div class="step-title">后续处理</div>
+<div class="step-content">管理器 APP 可按需保留或卸载；已安装的模块会随 Root 失效。若要彻底恢复官方状态，请继续执行「回锁 BL」。</div>
+</div>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div>OTA 前建议先卸载 Root 并刷回官方镜像，否则系统更新可能因分区校验失败而中断。</div>
+</div>
+</div>
+
+<!-- Root 常见失败排查 -->
+<div class="card section" id="root-troubleshoot">
+<div class="card-title">🩺 Root 常见失败排查</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>现象</th><th>常见原因</th><th>处理办法</th></tr></thead>
+<tbody>
+<tr><td>修补失败 / 提示镜像不合法</td><td>选择的不是 boot / init_boot、文件损坏、磁盘空间不足</td><td>改用官方镜像或同版本全量包；清理磁盘后重试</td></tr>
+<tr><td>刷入后卡开机 / 无限重启</td><td>分区选错、镜像与系统小版本不一致</td><td>用 Fastboot 刷回官方 boot / init_boot，再按正确分区重新修补</td></tr>
+<tr><td>管理器显示未安装 Root</td><td>未刷入成功，或安装的管理器与修补方案不一致</td><td>重新执行一键刷入，并安装对应方案的 APP</td></tr>
+<tr><td>Fastboot 无法识别设备</td><td>驱动异常、数据线或接口问题</td><td>安装「必备驱动」，换原装线、换主板直出 USB 口</td></tr>
+<tr><td>OTA 更新失败</td><td>Root 修改了 boot / init_boot 等分区</td><td>先卸载 Root 并刷回官方镜像，再执行 OTA</td></tr>
+<tr><td>深度测试后仍进不去 Fastboot</td><td>使用了旧版深度测试，或账户 / 版本不匹配</td><td>换用最新深度测试 APK，保持同一欢太账号等待审核</td></tr>
+</tbody>
+</table>
+</div>
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div>任何刷写前请确认电量 ≥ 20%、使用稳定数据线，并已备份重要数据。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== Fastboot 线刷 ==================== -->
+<section class="section" id="fastboot">
+<div class="section-header">
+<div class="section-icon" style="background:#fef3c7;color:var(--warning)">⚡</div>
+<div>
+<div class="section-title">Fastboot 线刷</div>
+<div class="section-desc">欧加真与小米两套独立流程：小米官方线刷在上方，欧加真方案一至方案五紧随其后</div>
+</div>
+</div>
+
+<div class="alert alert-warning" style="background:linear-gradient(135deg,#FFFBEB,#FEF3C7);border-color:#FDE68A">
+<span class="alert-icon">🎫</span>
+<div><strong>此功能为 VIP 专属。</strong>如需使用，请先获取 VIP 卡密激活权限：<a href="/VIP" target="_blank" style="font-weight:700;color:#D97706">前往获取 VIP 卡密 →</a></div>
+</div>
+
+<!-- ==================== 小米官方 Fastboot 线刷 ==================== -->
+<div class="card section" id="fb-xiaomi">
+<div class="card-title">📱 小米官方 Fastboot 线刷</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">点击侧边栏「Fastboot 线刷」并完成会员验证后，会弹出「欧加真 Fastboot 线刷 / 小米 Fastboot 线刷」选择，选择小米即可进入小米官方线刷页。</p>
+
+<div class="card-subtitle">📦 支持的刷机模式</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>模式</th><th>执行脚本</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>清除数据刷机</td><td><code>flash_all.bat</code></td><td>清除用户数据后刷入，适合跨版本升级、救砖</td></tr>
+<tr><td>保留数据刷机</td><td><code>flash_all_except_storage.bat</code></td><td>保留内部存储数据，适合同版本升降级</td></tr>
+<tr><td>清除数据并回锁 BL</td><td><code>flash_all_lock.bat</code></td><td>刷机完成后重新锁定 Bootloader，请确认镜像为官方原版</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="card-subtitle">🔧 使用步骤</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">选择刷机包目录</div>
+<div class="step-content">解压小米官方线刷包，选择包含 <code>flash_all.bat</code> 等脚本的目录。</div>
+</div>
+<div class="step">
+<div class="step-title">选择模式并开始</div>
+<div class="step-content">选择清除数据、保留数据或回锁 BL 模式，点击「开始线刷」，页面会显示实时进度与日志，可随时停止。</div>
+</div>
+<div class="step">
+<div class="step-title">等待自动重启</div>
+<div class="step-content">刷写完成后设备会自动重启，首次开机时间较长属于正常现象。</div>
+</div>
+</div>
+
+<div class="card-subtitle">🔐 强开小米 USB 安全设置</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:8px">在线刷卡片底部提供「一键强开」：设备需已 Root，工具会开启 USB 安装与 Fastboot 相关开关、关闭安装拦截并重启安全中心组件，重启设备后生效。</p>
+
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div>线刷前请确认 Bootloader 已解锁，并使用对应机型的官方线刷包；回锁 BL 前务必确认镜像未修改，否则可能导致无法开机。</div>
+</div>
+</div>
+
+<!-- ==================== 欧加真 Fastboot 线刷 ==================== -->
+<div class="card section" id="fb-notes">
+<div class="card-title">📱 欧加真设备线刷注意事项</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">以下方案一至方案五<strong>仅适用于 OPPO / 一加 / 真我（欧加真）设备</strong>；小米设备请使用上方「小米官方 Fastboot 线刷」，不要套用下面的方案。</p>
+
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div><strong>欧加真重要前提：</strong>设备必须已解锁 Bootloader（BL）。未解锁的设备无法使用任何 Fastboot 线刷功能。内核版本需为 5.4 / 5.10 / 5.15 / 6.1 / 6.6 / 6.12 / 6.18 或后续更高版本。</div>
+</div>
+
+<div class="card-subtitle">📋 设备兼容性</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li>仅适配内核版本 <strong>5.4 / 5.10 / 5.15 / 6.1 / 6.6 / 6.12 / 6.18</strong> 的 OPPO、一加、真我（欧加真）已解锁 BL 设备</li>
+<li>其他品牌（含小米）或其他内核版本请勿使用；小米官方线刷包不受上述内核版本限制</li>
+</ul>
+
+<div class="card-subtitle">🔄 刷写方案选择</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>场景</th><th>推荐方案</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>正常升降级</td><td><span class="tag tag-blue">升降级线刷</span></td><td>最常用方式，可选补齐双广分区</td></tr>
+<tr><td>救砖（能进 Fastboot）</td><td><span class="tag tag-blue">救砖线刷</span></td><td>需使用同大版本的完整包和补齐双广分区</td></tr>
+<tr><td>动态分区大量报错</td><td><span class="tag tag-red">Super 合成写入</span></td><td>最强救砖方案，动态分区损坏的修复严父</td></tr>
+<tr><td>熔断设备想降级</td><td><span class="tag tag-red">熔断降级</span></td><td>支持已熔断设备降级线刷，安全跳过熔断分区</td></tr>
+<tr><td>Fastboot 丢失</td><td><span class="tag tag-purple">纯 FastbootD</span></td><td>仅 VAB 设备，强解、格机丢失Fatsboot模式的设备也能用</td></tr>
+<tr><td>FastbootD 也进不去</td><td><span class="tag tag-orange">先修复 FastbootD</span></td><td>使用工具「修复 FastbootD」需使用同大版本的完整包</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="card-subtitle">📂 双广分区说明</div>
+<div class="alert alert-warning">
+<span class="alert-icon">📁</span>
+<div>
+<strong>双广分区</strong>指 <code>my_company.img</code> 和 <code>my_preload.img</code>，救砖线刷必须补齐。<br>
+<strong>补齐方法：</strong>在「Fastboot 线刷」页面使用「补齐双广」，或手动将售后包中的对应镜像重命名后放入 <code>images</code> 目录。
+</div>
+</div>
+
+<div class="card-subtitle">🔥 熔断设备降级</div>
+<div class="alert alert-danger">
+<span class="alert-icon">⚠️</span>
+<div>已熔断（防回滚）的设备降级到未熔断版本时，需使用熔断降级功能，使用其他线刷功能将黑砖。未熔断设备不要使用这个功能。</div>
+</div>
+</div>
+
+<!-- ==================== Fastboot 线刷方案 ==================== -->
+<div class="card section" id="fb-upgrade">
+<div class="card-title">📦 方案一：全量包线刷（升降级 / 救砖）</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">最常用的线刷方式，适用于系统升降级和大部分救砖场景。</p>
+<div class="steps">
+<div class="step">
+<div class="step-title">获取全量包</div>
+<div class="step-content">下载与你设备对应的官方系统全量包（通常为 .zip 格式），用户后台有提供 固件获取 入口。切勿使用三方卡刷包、线刷包。</div>
+</div>
+<div class="step">
+<div class="step-title">解包全量包</div>
+<div class="step-content">
+点击「解包全量包」功能键，在弹出的文件选择窗口中选择下载好的全量包 <code>.zip</code>，或包内的 <code>payload.bin</code>。工具会自动将分区镜像提取到 <code>images</code> 目录，无需手动复制到 <code>rom</code> 目录。
+<ul>
+<li>解包速率取决于磁盘效率</li>
+<li>解包使用 32 线程，速度极快</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">进入 Fastboot 模式</div>
+<div class="step-content">
+<ul>
+<li><strong>方法一：</strong>关机状态下，长按 <strong>电源键 + 音量减</strong></li>
+<li><strong>方法二：</strong>使用快捷键「重启到 Fastboot」，需要配置好USB调试和切换文件传输</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">选择刷写模式</div>
+<div class="step-content">
+进入「Fastboot 线刷」页面，选择刷写模式：
+<ul>
+<li><strong>升降级线刷：</strong>常规刷写，支持升级/降级，可选是否补齐双广分区</li>
+<li><strong>救砖线刷：</strong>强力救砖修复，需使用同ColorOS/RealmeUI大版本的全量包，需补齐双广分区（my_company.img + my_preload.img）</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">开始刷写</div>
+<div class="step-content">点击「开始线刷」，等待进度条完成。刷写过程中请勿断开数据线。</div>
+</div>
+<div class="step">
+<div class="step-title">刷后处理（线刷完成后会有弹窗提示是否清除/保留数据）</div>
+<div class="step-content">
+<ul>
+<li><strong>正常升级或想尝试保数据救砖：</strong>刷完弹窗选择 保数据重启，尝试保留数据</li>
+<li><strong>降级 / 三方转官方 / 国行转海外：</strong>需格式化用户数据，刷完弹窗选择 清除数据并重启 或 手动使用工具「清除数据」或手动进入 Recovery 格式化</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 售后散包子分区 -->
+<div class="card section" id="fb-subpart">
+<div class="card-title">🔧 方案二：售后散包 — 子分区写入</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">使用官方售后散包，无需等待解包，无需补齐分区，可合成super，解压即用，救砖优选。</p>
+<div class="steps">
+<div class="step">
+<div class="step-title">获取售后散包</div>
+<div class="step-content">在用户后台 固件站 中下载对应设备的售后线刷包，解压到任意目录。</div>
+</div>
+<div class="step">
+<div class="step-title">进入 Fastboot 模式</div>
+<div class="step-content">关机状态下长按 <strong>电源键 + 音量减</strong>，或使用工具快捷键「重启到 Fastboot」，需要配置好USB调试和切换文件传输。</div>
+</div>
+<div class="step">
+<div class="step-title">选择 散包子分区</div>
+<div class="step-content">在「Fastboot 线刷」页面，选择「售后散包线刷 → 散包子分区」，然后选择解压好的散包目录。工具会自动开始刷写任务，等待完成。</div>
+</div>
+<div class="step">
+<div class="step-title">刷后处理（线刷完成后会有弹窗提示是否清除/保留数据）</div>
+<div class="step-content">
+<ul>
+<li><strong>正常升级或想尝试保数据救砖：</strong>刷完弹窗选择 保数据重启，尝试保留数据</li>
+<li><strong>降级 / 三方转官方 / 国行转海外：</strong>需格式化用户数据，刷完弹窗选择 清除数据并重启 或 手动使用工具「清除数据」或手动进入 Recovery 格式化</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Super 合成写入 -->
+<div class="card section" id="fb-super">
+<div class="card-title">🧩 方案三：售后散包 — Super 合成写入（最强救砖）</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">先合成 Super 分区镜像，再硬写入设备。能稳定修复动态分区损坏和 Super 分区受损问题。此方案需设备具备Fastboot模式，不适用于格机或强解丢失Fastboot的设备。</p>
+<div class="alert alert-danger">
+<span class="alert-icon">🔥</span>
+<div><strong>最强方案：</strong>当升降级/救砖线刷均失败，大量动态分区报错时可用，此方案是 Fastboot 模式下的终极修复手段。</div>
+</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">获取售后散包并解压</div>
+<div class="step-content">下载售后散包，解压到任意目录。</div>
+</div>
+<div class="step">
+<div class="step-title">进入 Fastboot 模式</div>
+<div class="step-content">关机状态下长按 <strong>电源键 + 音量减</strong>，或使用工具快捷键「重启到 Fastboot」，需要配置好USB调试和切换文件传输。</div>
+</div>
+<div class="step">
+<div class="step-title">选择 散包Super</div>
+<div class="step-content">在「Fastboot 线刷」页面，选择「售后散包线刷 → 散包Super」，选择解压好的售后散包目录。</div>
+</div>
+<div class="step">
+<div class="step-title">等待合成与刷写</div>
+<div class="step-content">工具会先合成 Super 分区镜像，完成后自动完成刷写任务。等待刷写完成。</div>
+</div>
+<div class="step">
+<div class="step-title">刷后处理（线刷完成后会有弹窗提示是否清除/保留数据）</div>
+<div class="step-content">
+<ul>
+<li><strong>正常升级或想尝试保数据救砖：</strong>刷完弹窗选择 保数据重启，尝试保留数据</li>
+<li><strong>降级 / 三方转官方 / 国行转海外：</strong>需格式化用户数据，刷完弹窗选择 清除数据并重启 或 手动使用工具「清除数据」或手动进入 Recovery 格式化</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 纯 FastbootD -->
+<!-- 熔断降级 -->
+<div class="card section" id="fb-downgrade">
+<div class="card-title">🔥 方案四：熔断降级线刷</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">适用于已熔断（防回滚）设备降级到未熔断版本。注意：降级成功后也不会改变熔断本质。</p>
+<div class="alert alert-danger">
+<span class="alert-icon">⚠️</span>
+<div><strong>重要警告：</strong>未熔断设备请勿使用此功能！仅当设备已触发防回滚熔断、且需要降级到更低版本时才可使用。使用其他线刷方式对已熔断设备降级将导致黑砖。</div>
+</div>
+<div class="card-subtitle">🔍 什么是熔断？</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">OPPO / 一加 设备的 Bootloader 具有防回滚机制（Anti-Rollback），真我目前直至16.09最新版本，依旧还未加入，可随意降级。当设备升级到某个版本后，Bootloader 中的熔断计数器会被置位，阻止回退到更旧的版本。这就是「防回滚熔断」。</p>
+<div class="card-subtitle">📋 适用条件</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
+<li>设备已解锁 Bootloader（BL）</li>
+<li>设备已触发防回滚熔断</li>
+<li>内核版本需为 5.4 / 5.10 / 5.15 / 6.1 / 6.6 / 6.12</li>
+</ul>
+<div class="steps">
+<div class="step">
+<div class="step-title">获取降级固件</div>
+<div class="step-content">
+<ul>
+<li><strong>全量包：</strong>下载目标版本的官方全量包，点击「解包全量包」选择该 zip 或 payload.bin，解包后补齐双广分区</li>
+<li><strong>售后散包：</strong>下载目标版本的售后散包，解压到任意目录，无需补齐双广分区</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">进入 Fastboot 模式</div>
+<div class="step-content">
+<ul>
+<li><strong>方法一：</strong>关机状态下，长按 <strong>电源键 + 音量减</strong></li>
+<li><strong>方法二：</strong>使用工具快捷键「重启到 Fastboot」，需要配置好USB调试和切换文件传输</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">选择熔断降级</div>
+<div class="step-content">在「Fastboot 线刷」页面，选择「熔断降级 → 全量模式 / 散包模式」，散包模式需选择解压好的散包目录，全量模式则将直接线刷写入工具解包好的镜像目录images。工具会智能跳过熔断分区完成刷写，安全降级。</div>
+</div>
+<div class="step">
+<div class="step-title">等待刷写完成</div>
+<div class="step-content">等待进度条完成。刷写过程中请勿断开数据线，熔断降级耗时可能比普通线刷更快。</div>
+</div>
+<div class="step">
+<div class="step-title">刷后处理</div>
+<div class="step-content">
+<ul>
+<li>熔断降级完成后，<strong>必须清除数据</strong>，刷完弹窗选择「清除数据并重启」或手动进入 Recovery 格式化</li>
+<li>降级后首次开机可能较慢，请耐心等待</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="alert alert-warning">
+<span class="alert-icon">💡</span>
+<div><strong>小贴士：</strong>
+<ul style="margin:6px 0 0 18px">
+<li>熔断降级仅跳过受熔断保护的分区（如 abl、xbl 等十几项分区），其他分区正常刷写</li>
+<li>如果不确定设备是否已熔断，可先酷安或其他地方查阅设备熔断版本</li>
+<li>降级后如需重新 Root，请使用对应版本的镜像，使用工具修补刷入</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="card section" id="fb-fastbootd">
+<div class="card-title">📡 方案五：纯 FastbootD 线刷</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">适用于 Fastboot 模式丢失、仅能进入 FastbootD 模式的设备。仅支持 VAB 双分区设备。</p>
+<div class="alert alert-info">
+<span class="alert-icon">ℹ️</span>
+<div><strong>适用场景：</strong>强解、格机或其他原因导致 Fastboot 模式丢失，只能进入 FastbootD 的情况。</div>
+</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">准备刷机包</div>
+<div class="step-content">
+<ul>
+<li><strong>全量包：</strong>点击「解包全量包」选择全量包或 payload.bin，先执行解包，再补齐双广分区</li>
+<li><strong>售后散包：</strong>解压到任意目录即可，无需补齐双广分区</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">进入 FastbootD 模式</div>
+<div class="step-content">
+<ul>
+<li>开机状态：先在开发者选项开启 USB 调试，切换文件传输，使用工具快捷键 重启到 FastbootD</li>
+<li>Fastboot 状态：使用工具直接重启到 FastbootD</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">选择刷写方式</div>
+<div class="step-content">在「Fastboot 线刷」页面，「纯 FastbootD 线刷」栏，选择「全量模式」或「散包模式」。工具会自动开始刷写任务，等待完成。</div>
+</div>
+<div class="step">
+<div class="step-title">刷后处理（线刷完成后会有弹窗提示是否清除/保留数据）</div>
+<div class="step-content">
+<ul>
+<li><strong>正常升级或想尝试保数据救砖：</strong>刷完弹窗选择 保数据重启，尝试保留数据</li>
+<li><strong>降级 / 三方转官方 / 国行转海外：</strong>需格式化用户数据，刷完弹窗选择 清除数据并重启 或 手动使用工具「清除数据」或手动进入 Recovery 格式化</li>
+</ul></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== EDL 9008 ==================== -->
+<section class="section" id="edl">
+<div class="section-header">
+<div class="section-icon" style="background:#ede9fe;color:var(--accent)">📡</div>
+<div>
+<div class="section-title">Qualcomm 9008 (EDL) 模式</div>
+<div class="section-desc">底层 Emergency Download 模式，适用于深度救砖，修复字库、基带等底层问题</div>
+</div>
+</div>
+
+<div class="alert alert-warning" style="background:linear-gradient(135deg,#FFFBEB,#FEF3C7);border-color:#FDE68A">
+<span class="alert-icon">🎫</span>
+<div><strong>此功能为 VIP 专属。</strong>如需使用，请先获取 VIP 卡密激活权限：<a href="/VIP" target="_blank" style="font-weight:700;color:#D97706">前往获取 VIP 卡密 →</a></div>
+</div>
+
+<div class="card">
+<div class="card-title">📡 什么是 EDL 9008 模式？</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">EDL（Emergency Download）是高通芯片的底层刷机模式，通过 Firehose 引导程序直接与存储芯片通信，可以读写任意分区。适用于 Fastboot 也无法救砖的极端情况。</p>
+
+<div class="card-subtitle">🔧 使用步骤</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">准备 Firehose 引导</div>
+<div class="step-content">
+进入「Qualcomm 9008」页面，加载设备对应的 Firehose 引导文件（.mbn / .bin / .elf）。工具内置了现阶段大部分机型能有的全部免授权引导，也可自己手动指定外部引导文件。
+</div>
+</div>
+<div class="step">
+<div class="step-title">进入 EDL（9008） 模式</div>
+<div class="step-content">
+<ul>
+<li>使用工具「重启到 EDL」功能（需要先配置好USB调试和切换文件传输）</li>
+<li>或手动：关机状态下长按 <strong>音量加 和 音量减</strong> 并同时马上插入数据线</li>
+<li>设备管理器中应显示 <strong>Qualcomm HS-USB QDLoader 9008</strong>，同时工具右上角以及底部状态栏会有端口连接显示</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">进入 Firehose 模式</div>
+<div class="step-content">点击「进入 Firehose」，工具会与设备建立通信。</div>
+</div>
+<div class="step">
+<div class="step-title">执行刷写操作</div>
+<div class="step-content">通信握手成功会有相关日志输出，完成握手后支持分区读取、写入、擦除等底层操作。可配合售后散包、字库进行完整刷写。</div>
+</div>
+</div>
+
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div><strong>提示：</strong>EDL 模式需要设备支持且未被厂商封堵（也就是9008熔断）。部分新机型可能需要授权账号才能通信刷写。</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🧭 设备信息与强开 OEM</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 4px 18px">
+<li><strong>设备信息：</strong>握手成功后点击「设备信息」，可查看机型、版本、存储与分区等底层信息，便于刷写前确认设备状态</li>
+<li><strong>强开 OEM：</strong>部分机型 OEM 解锁开关被隐藏或置灰，可在 Firehose 模式下执行「强开 OEM」，执行后重启设备再到开发者选项确认</li>
+</ul>
+</div>
+</section>
+
+<!-- ==================== MTK 线刷 ==================== -->
+<section class="section" id="mtk-inner">
+<div class="section-header">
+<div class="section-icon" style="background:#fef3c7;color:var(--warning)">📲</div>
+<div>
+<div class="section-title">MTK 线刷（内测）</div>
+<div class="section-desc">联发科 BROM / Preloader 模式整包刷写、分区读写与底层修复</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📲 使用前提</div>
+<div class="alert alert-warning">
+<span class="alert-icon">🧪</span>
+<div>该模块当前处于<strong>内测阶段</strong>，进入页面后需要输入作者发放的内测密码，验证通过后即可使用。</div>
+</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">连接设备</div>
+<div class="step-content">工具已内置 MTK 所需驱动，无需额外安装。关机后按机型对应按键组合连接 USB，确保设备管理器能看到 MediaTek VCOM / BROM 端口。</div>
+</div>
+<div class="step">
+<div class="step-title">配置 DA</div>
+<div class="step-content">可直接选择「欧加真」天玑 9400（MT6991）或天玑 9500（MT6993）一键预置，自动匹配 DA / Auth / Preloader；也支持手动选择 DA1 与 DA2，选择 DA2 后会自动生成兼容 DA 包。选择芯片后会自动从云端下载 DA / Auth / Preloader，首次使用需保持联网。</div>
+</div>
+<div class="step">
+<div class="step-title">读取分区表</div>
+<div class="step-content">点击「读取分区表」确认通信正常，随后可对单个或多个分区执行读取、写入、擦除、备份。</div>
+</div>
+<div class="step">
+<div class="step-title">整包刷写或修复</div>
+<div class="step-content">选择 scatter 文件后可「开始整包刷写」或「全盘备份」；页面同时提供 GPT 读取/写入/修复、OCDT 修复、槽位切换、NV / RPMB 操作、清除 FRP、修复 Dm-Verity、OPLK 修补、存储信息与崩溃到 BROM 等功能。</div>
+</div>
+<div class="step">
+<div class="step-title">等待完成</div>
+<div class="step-content">刷写过程中保持连接稳定，完成后设备会自动重启。</div>
+</div>
+</div>
+<div class="alert alert-danger">
+<span class="alert-icon">⚠️</span>
+<div>MTK 刷写对引导文件与 scatter 版本匹配要求较高，选错文件可能导致无法开机，操作前请务必备份并确认机型。部分操作（如重置欢太账号、RPMB 擦除）会影响设备数据或校准信息，请谨慎使用。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== 环境隐藏 ==================== -->
+<section class="section" id="hide">
+<div class="section-header">
+<div class="section-icon" style="background:#fef3c7;color:#d97706">🛡</div>
+<div>
+<div class="section-title">环境隐藏</div>
+<div class="section-desc">一键配置隐藏环境，自动检测管理器、安装模块、导入配置</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🛡 什么是环境隐藏？</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">环境隐藏是一套自动化流程，用于在已 Root 设备上配置隐藏方案。工具会自动检测 Root 管理器类型（Magisk / KernelSU / APatch或分支），安装对应的隐藏模块，导入 LSPosed 配置、隐藏应用列表配置、密钥和包名，最终配置 Zygisk/Znctl 黑名单方案，使设备通过各类 检测软件 / SafetyNet / Play Integrity 检测。</p>
+
+<div class="card-subtitle">🔧 支持的管理器</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>管理器</th><th>模块</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><strong>Magisk</strong></td><td>4个 + magisk.db</td><td>支持 V29.0+和旧版，自动区分</td></tr>
+<tr><td><strong>KernelSU</strong></td><td>5个</td><td>全程自动直接安装，无需额外操作</td></tr>
+<tr><td><strong>APatch</strong></td><td>5个 + KPM 内核模块</td><td>需手动在 APP 中安装 KPM 内核模块后再继续</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">⚠️ 使用前准备</div>
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div>
+<strong>执行前请确认：</strong>
+<ul style="margin:8px 0 0 16px;font-size:13px">
+<li>设备已安装 Magisk / KernelSU / APatch 或其分支 其中之一</li>
+<li>已开启 USB 调试（开发者选项中）</li>
+<li>USB 连接已切换为「文件传输」模式</li>
+<li>已在管理器中授权 Shell Root 权限（Magisk 会自动弹窗，KSU/APatch和其分支 需手动授权）</li>
+<li>执行过程中保持设备亮屏解锁，每次重启后需手动解锁</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📋 完整执行流程</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">点击「一键执行隐藏」后，工具按以下顺序自动执行。期间仅需在重启后手动亮屏解锁，全程无脑流程。</p>
+
+<div class="steps">
+<div class="step">
+<div class="step-title">① 检查连接</div>
+<div class="step-content">检查 ADB 连接状态。自动检测 sdcard 挂载情况。提醒用户亮屏解锁、开启 USB 调试、切换文件传输模式。</div>
+</div>
+<div class="step">
+<div class="step-title">② 推送文件</div>
+<div class="step-content">将 <code>yc</code> 目录下的模块、配置文件、密钥等全部推送到设备 <code>/sdcard/yc/</code>。</div>
+</div>
+<div class="step">
+<div class="step-title">③ 检测管理器</div>
+<div class="step-content">自动检测 Root 管理器类型。自动判定 Magisk V29.0+ 、Magisk旧版、KernelSU、APatch。</div>
+</div>
+<div class="step">
+<div class="step-title">④ 安装检测工具 APK</div>
+<div class="step-content">静默安装隐藏列表等检测工具应用。</div>
+</div>
+<div class="step">
+<div class="step-title">⑤ 安装隐藏模块</div>
+<div class="step-content">
+<ul>
+<li><strong>Magisk</strong>：安装 4个模块，导入 magisk.db 数据库</li>
+<li><strong>KernelSU</strong>：安装 5个模块</li>
+<li><strong>APatch</strong>：先提醒用户在 APP 中手动安装 2 个 KPM 内核模块，重启后继续安装 5个模块</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">⑥ 重启 → 导入 LSPosed 配置</div>
+<div class="step-content">模块安装完成后重启设备。等待用户亮屏解锁后，自动恢复配置文件并导入 LSPosed <code>modules_config.db-wal</code>。</div>
+</div>
+<div class="step">
+<div class="step-title">⑦ 重启 → 导入隐藏配置</div>
+<div class="step-content">再次重启后，打开隐藏应用列表 APP，导入 <code>config.json</code> 配置。如 APP 未自动启动，会弹窗提醒用户手动打开。随后导入 <code>keybox.xml</code> 密钥和 <code>target.txt</code> 包名。</div>
+</div>
+<div class="step">
+<div class="step-title">⑧ 清理 → 重启 → 配置隐藏方案</div>
+<div class="step-content">清理临时文件后重启。等待用户亮屏解锁后，执行最终配置：
+<ul>
+<li><strong>Magisk</strong>：通过 <code>/data/adb/modules/zygisksu/bin/zygiskd</code> 打开黑名单、匿名内存、挂载</li>
+<li><strong>KernelSU / APatch</strong>：通过 <code>znctl</code> 命令打开黑名单、匿名内存、挂载</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">⑨ 最终重启 → 完成</div>
+<div class="step-content">最后一次重启，等待设备启动完成后弹窗提示隐藏成功。</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== Scrcpy 投屏 ==================== -->
+<section class="section" id="scrcpy">
+<div class="section-header">
+<div class="section-icon" style="background:#e0f2fe;color:#0284c7">📱</div>
+<div>
+<div class="section-title">Scrcpy 投屏</div>
+<div class="section-desc">将手机屏幕实时投射到电脑，支持多帧率</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📱 投屏功能</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">基于开源 Scrcpy 引擎，支持将手机屏幕实时投射到电脑窗口，可用鼠标和键盘操作手机。</p>
+
+<div class="card-subtitle">⚙️ 可配置参数</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>参数</th><th>可选值</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><strong>帧率</strong></td><td>30 / 60 / 90 / 120 FPS</td><td>高帧率更流畅，但占用更多 CPU性能</td></tr>
+<tr><td><strong>分辨率</strong></td><td>默认 / 1080 / 720 / 480</td><td>降低分辨率可提升性能</td></tr>
+<tr><td><strong>比特率</strong></td><td>默认 / 2M / 4M / 8M / 12M</td><td>影响画质和带宽</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="steps">
+<div class="step">
+<div class="step-title">连接设备</div>
+<div class="step-content">确保手机已通过 USB 连接并开启 USB 调试，切换文件传输。</div>
+</div>
+<div class="step">
+<div class="step-title">调整设置</div>
+<div class="step-content">在「Scrcpy 投屏」页面选择合适的帧率、分辨率和比特率。</div>
+</div>
+<div class="step">
+<div class="step-title">开始投屏</div>
+<div class="step-content">点击「开始投屏」，手机画面会显示在新窗口中。支持鼠标点击、键盘输入、文件拖拽。</div>
+</div>
+</div>
+
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div><strong>快捷入口：</strong>在「Root 修补」和「Fastboot 线刷」页面的快捷操作栏中也有投屏按钮，默认 30FPS，效率更高。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== Payload 解包 ==================== -->
+<section class="section" id="unpack">
+<div class="section-header">
+<div class="section-icon" style="background:#dbeafe;color:var(--primary)">📦</div>
+<div>
+<div class="section-title">Payload 解包</div>
+<div class="section-desc">从全量包中提取分区镜像文件</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📦 解包全量包</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">全量包内部包含 payload.bin（或类似格式），需要解包才能获取各个分区镜像。工具支持列出分区表，自由提取所需分区镜像；不含 payload.bin 的线刷包会自动切换为 ZIP 模式。</p>
+
+<div class="steps">
+<div class="step">
+<div class="step-title">选择全量包</div>
+<div class="step-content">
+进入「Payload 解包」页面，选择全量包文件：
+<ul>
+<li><strong>本地文件：</strong>点击「浏览」直接选择本地的全量包 .zip / .ozip / .ofp / payload.bin 文件，无需先复制到 rom 目录</li>
+<li><strong>云端直链：</strong>粘贴下载链接，工具会自动分析分区表并提取所选分区</li>
+</ul>
+</div>
+</div>
+<div class="step">
+<div class="step-title">开始解包</div>
+<div class="step-content">点击「列出分区」，工具会列出分区表，可按照所需分区进行多选、单选、全选。选择好以后点击「开始解包」，工具将使用 32 线程并行解包，速度极快。</div>
+</div>
+<div class="step">
+<div class="step-title">获取镜像</div>
+<div class="step-content">解包完成后，分区镜像会保存在工具的 <code>images</code> 目录下。可点击「浏览」查看已提取的镜像文件。</div>
+</div>
+<div class="step">
+<div class="step-title">线刷包 ZIP 模式</div>
+<div class="step-content">欧加真等官方线刷包没有 payload.bin，工具会自动按 ZIP 模式列出包内文件（如 <code>IMAGES/boot.img</code>），勾选后直接提取；云端链接通过 Range 按需读取，只下载所选文件，不会下载完整压缩包。</div>
+</div>
+</div>
+
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div><strong>提示：</strong>解包速率实际取决于电脑设备的硬盘性能、CPU性能，云端直链则同时关乎网络速率。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== Super 分区合成 ==================== -->
+<section class="section" id="supersyn">
+<div class="section-header">
+<div class="section-icon" style="background:#fef3c7;color:var(--warning)">🧩</div>
+<div>
+<div class="section-title">Super 分区合成</div>
+<div class="section-desc">将售后散包中的子分区合成为完整的 super.img</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🧩 Meta Super 合成</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">
+售后散包中包含多个子分区镜像（system、vendor、product 等），需要合成为完整的 super.img 才能写入设备的 Super 分区。
+</p>
+
+<div class="steps">
+<div class="step">
+<div class="step-title">选择散包目录</div>
+<div class="step-content">进入「Meta Super」页面，点击「选择目录并合成」，选择售后散包的解压目录。</div>
+</div>
+<div class="step">
+<div class="step-title">自动检测与合成</div>
+<div class="step-content">
+工具会自动检测目录中的 <code>super_def.json</code> 分区表，识别 MTK / QCOM 平台，然后开始合成。
+</div>
+</div>
+<div class="step">
+<div class="step-title">查看日志</div>
+<div class="step-content">合成过程中会实时输出日志，包括分区信息、镜像格式、压缩进度等。</div>
+</div>
+</div>
+
+<div class="alert alert-info">
+<span class="alert-icon">ℹ️</span>
+<div><strong>独立功能：</strong>此页面仅执行 Super 合成，不会进行线刷。如需合成+线刷，请直接使用「Fastboot 线刷 → 售后散包 → Super 合成写入」。</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== 工具箱 ==================== -->
+<section class="section" id="toolbox">
+<div class="section-header">
+<div class="section-icon" style="background:#f1f5f9;color:var(--text2)">🛠️</div>
+<div>
+<div class="section-title">关于工具</div>
+<div class="section-desc">驱动与连接、官方入口、鸣谢与版本信息</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">🛠️ 驱动与连接</div>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-icon">🔧</div>
+<div class="feature-name">安装 USB 驱动</div>
+<div class="feature-desc">优先使用顶栏右侧「🔧 驱动」按钮；「关于工具」页也保留了同一入口</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">🖥</div>
+<div class="feature-name">设备管理器</div>
+<div class="feature-desc">打开 Windows 设备管理器，查看端口与驱动状态</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">⌨️</div>
+<div class="feature-name">打开 CMD</div>
+<div class="feature-desc">在工具目录打开命令行，执行自定义 adb / fastboot 命令</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">📂</div>
+<div class="feature-name">目录快捷入口</div>
+<div class="feature-desc">一键打开日志目录与镜像目录，便于排查和放包</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">👥</div>
+<div class="feature-name">官方 Q 群</div>
+<div class="feature-desc">群号 1040912380，获取更新通知与使用帮助</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">📖</div>
+<div class="feature-name">操作手册</div>
+<div class="feature-desc">打开本教程站，查看 Root 教程与使用说明</div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">⚡ 一键重启</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">顶栏 <strong>☰</strong> 菜单提供一键重启到各种模式：</p>
+<div class="quick-ref">
+<div class="quick-ref-item"><div class="quick-ref-icon">📱</div><div class="quick-ref-label">重启到</div><div class="quick-ref-value">系统</div></div>
+<div class="quick-ref-item"><div class="quick-ref-icon">⚡</div><div class="quick-ref-label">重启到</div><div class="quick-ref-value">Fastboot</div></div>
+<div class="quick-ref-item"><div class="quick-ref-icon">📡</div><div class="quick-ref-label">重启到</div><div class="quick-ref-value">FastbootD</div></div>
+<div class="quick-ref-item"><div class="quick-ref-icon">🔧</div><div class="quick-ref-label">重启到</div><div class="quick-ref-value">Recovery</div></div>
+<div class="quick-ref-item"><div class="quick-ref-icon">📡</div><div class="quick-ref-label">重启到</div><div class="quick-ref-value">EDL (9008)</div></div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📂 文件管理</div>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-icon">📂</div>
+<div class="feature-name">工作目录</div>
+<div class="feature-desc">工具运行的根目录，包含 rom、images 等子目录</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">📁</div>
+<div class="feature-name">rom 目录</div>
+<div class="feature-desc">存放全量包文件，解包时从此目录读取</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">🖼️</div>
+<div class="feature-name">images 目录</div>
+<div class="feature-desc">存放解包后的分区镜像，线刷时从此目录读取</div>
+</div>
+<div class="feature-item">
+<div class="feature-icon">📋</div>
+<div class="feature-name">日志目录</div>
+<div class="feature-desc">工具运行日志，可用于排查问题</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ==================== 常见问题 ==================== -->
+<section class="section" id="faq">
+<div class="section-header">
+<div class="section-icon" style="background:#fef2f2;color:var(--danger)">❓</div>
+<div>
+<div class="section-title">常见问题</div>
+<div class="section-desc">遇到问题？在这里找答案</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">❓ 常见问题解答</div>
+
+<div class="card-subtitle">Q: 工具提示「未检测到设备」怎么办？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<ul style="margin:0 0 0 18px">
+<li>检查数据线是否支持数据传输（非纯充电线、垃圾线材）</li>
+<li>尝试更换 USB 端口（优先使用主板直出的 USB 口）</li>
+<li>确认手机已开启 USB 调试、文件传输并同意授权调试</li>
+<li>安装驱动：点击顶栏右侧「🔧 驱动」按钮</li>
+</ul>
+</div>
+
+<div class="card-subtitle">Q: Fastboot 模式下线刷失败？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<ul style="margin:0 0 0 18px">
+<li>确认 BL 已解锁</li>
+<li>确认使用了正确的刷机包（对应机型和版本）</li>
+<li>尝试切换刷写模式：升降级 → 救砖 → Super 合成</li>
+<li>检查是否需要补齐双广分区</li>
+</ul>
+</div>
+
+<div class="card-subtitle">Q: 什么是「双广分区」？为什么需要补齐？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>双广分区指 <code>my_company.img</code>（厂商定制）和 <code>my_preload.img</code>（预装应用）。普通全量包不包含这两个分区，但救砖线刷需要它们。补齐方法：在「Fastboot 线刷」页面使用「补齐双广」功能。</p>
+</div>
+
+<div class="card-subtitle">Q: 降级后无法开机？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>降级或从三方系统转官方后，通常需要格式化用户数据。使用工具「清除数据」，或点击顶栏 <strong>☰ → 重启到 Recovery</strong>，然后手动选择「清除数据 → 格式化数据分区」。另外已经熔断（防回滚）的设备，不能直接使用常规线刷手段降级，需使用「熔断降级」，使用常规线刷则可能成砖。</p>
+</div>
+
+<div class="card-subtitle">Q: FastbootD 模式进不去怎么办？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>使用工具的「修复 FastbootD」功能。需要准备一个与设备当前系统相同大版本的刷机包（例如 ColorOS 16 就用 ColorOS 16 的包，RealmeUI 7.0 就用 RealmeUI 7.0 的包）。</p>
+</div>
+
+<div class="card-subtitle">Q: 提示「该功能仅对 VIP 用户开放」？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>Fastboot 线刷、EDL 9008 为 VIP 专属功能。可在 <a href="https://oneplus.realmegt.eu.org/VIP" target="_blank">VIP 页面</a> 获取卡密，登录后在客户端升级，或联系作者小帅。</p>
+</div>
+
+<div class="card-subtitle">Q: Rom 固件提示「需二次开通」？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>ROM 固件是独立付费板块，需在<strong>有效 VIP</strong> 基础上再次开通，开通后终身有效。购买卡密后，在「Rom 固件」页面弹窗中点击「卡密开通」并输入即可；VIP 到期时该板块会暂时锁定。</p>
+</div>
+
+<div class="card-subtitle">Q: 资源包下载失败或进度卡住？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<ul style="margin:0 0 0 18px">
+<li>保持网络畅通，关闭全局代理或加速器后重试</li>
+<li>检查系统盘剩余空间，清理后重新启动客户端</li>
+<li>安全软件拦截下载 / 解压时，请添加信任或临时关闭</li>
+<li>反复失败可重新下载官方完整安装包，内置 bin 可兜底启动</li>
+</ul>
+</div>
+
+<div class="card-subtitle">Q: 自动更新失败 / 如何手动更新？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>自动更新需要工具目录可写。若替换失败，工具会自动打开下载页；也可以点击顶栏 <strong>☰ → 检查更新</strong> 重试，或手动下载完整安装包覆盖原 exe（保留同目录下的 rom、images 等文件夹）。</p>
+</div>
+
+<div class="card-subtitle">Q: 全自动一键 Root 提示匹配不到镜像？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>说明云端 ROM 库暂未收录该机型或系统版本。取消勾选「自动获取修补镜像」，改用手动方式选择本地全量包或 boot / init_boot 镜像即可，其余修补与刷入流程不变。</p>
+</div>
+
+<div class="card-subtitle">Q: 首次使用 EDL / 管理器 APK / 环境隐藏提示需要联网？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>这些资源已改为按需下载：选择对应芯片、管理器或执行隐藏时才会下载并缓存，首次使用需要联网。下载完成后同一资源不会重复下载，之后可离线使用。</p>
+</div>
+
+<div class="card-subtitle">Q: MTK 线刷显示「内测中」？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<p>MTK 线刷仍在内测，入口暂以占位页展示。开放后会通过更新日志与群公告通知，请勿使用来源不明的 scatter 文件提前尝试。</p>
+</div>
+
+<div class="card-subtitle">Q: 刷写过程中断开连接怎么办？</div>
+<div style="font-size:13px;color:var(--text2);margin-bottom:16px">
+<ul style="margin:0 0 0 18px">
+<li>不要慌张，不要拔线</li>
+<li>重新进入 Fastboot 模式（长按电源+音量减）</li>
+<li>重新执行线刷操作</li>
+<li>如果 Fastboot 也进不去，尝试 EDL 9008 模式救砖</li>
+<li>再不济，可用蓝绿修改器召唤 神之小帅 使用 神之一手 拯救你的爱坤</li>
+</ul>
+</div>
+
+<div class="card-subtitle">Q: 如何联系作者获取技术支持？</div>
+<div style="font-size:13px;color:var(--text2)">
+<ul style="margin:0 0 0 18px">
+<li>QQ: 2268338159 / 2495750257</li>
+<li>酷安: @小帅当然帅</li>
+<li>QQ 群: 1040912380</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+<p>小帅全能 TOOL — OPPO / 一加 / 真我 通用刷机工具</p>
+<p style="margin-top:4px">© 2026 R+B玩机乐园工作室 · 小帅</p>
+<p style="margin-top:8px;font-size:12px;opacity:.7">教程更新：2026-12-03 · 客户端版本 26.12.4</p>
+<p style="margin-top:4px;font-size:12px;opacity:.7">本工具仅供学习交流使用，请勿用于商业用途</p>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top show" id="backTop" onclick="window.scrollTo({top:0,behavior:&#39;smooth&#39;})">↑</button>
+
+<script>
+// Back to top button
+window.addEventListener('scroll',()=>{
+const btn=document.getElementById('backTop');
+if(btn)btn.classList.toggle('show',window.scrollY>400);
+});
+
+// Active TOC tracking
+const sections=document.querySelectorAll('.section');
+const tocLinks=document.querySelectorAll('.toc a');
+const navLinks=document.querySelectorAll('.header-nav a');
+const hashOf=l=>{const h=l.getAttribute('href')||'';const i=h.indexOf('#');return i>=0?h.slice(i+1):'';};
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(e=>{
+if(e.isIntersecting){
+const id=e.target.id;
+tocLinks.forEach(l=>l.classList.toggle('active',hashOf(l)===id));
+navLinks.forEach(l=>{
+const match=hashOf(l);
+const active=match===id||(match==='fastboot'&&id.startsWith('fb-'))||(match==='root'&&id.startsWith('root-'));
+l.classList.toggle('active',active);
+});
+}
+});
+},{rootMargin:'-80px 0px -60% 0px',threshold:0});
+sections.forEach(s=>observer.observe(s));
+
+// Smooth scroll + auto-close mobile nav
+document.querySelectorAll('a[href*="#"]').forEach(a=>{
+a.addEventListener('click',e=>{
+const href=a.getAttribute('href');
+const hash=href.includes('#')?href.split('#')[1]:'';
+if(!hash)return;
+const target=document.getElementById(hash);
+if(target){
+e.preventDefault();
+// Close mobile nav first
+document.getElementById('sidebar').classList.remove('show');
+document.querySelector('.header-nav').classList.remove('show');
+// Scroll after a small delay to let nav close
+setTimeout(()=>{
+var header=document.querySelector('.header');
+var offset=header?header.offsetHeight+16:72;
+var top=target.getBoundingClientRect().top+window.pageYOffset-offset;
+window.scrollTo({top:top,behavior:'smooth'});
+history.replaceState(null,'','#'+hash);
+},100);
+}
+});
+});
+// F12检测和快捷键禁用（参考超管后台）
+(function(){
+  document.addEventListener("keydown",function(e){
+    if(e.keyCode===123){e.preventDefault();return false}
+    if(e.ctrlKey&&e.shiftKey&&[73,74,67].includes(e.keyCode)){e.preventDefault();return false}
+    if(e.ctrlKey&&e.keyCode===85){e.preventDefault();return false}
+    if(e.ctrlKey&&e.keyCode===83){e.preventDefault();return false}
+    if(e.ctrlKey&&e.keyCode===80){e.preventDefault();return false}
+  },false);
+  var isMobile=/Android|iPhone|iPad|iPod|Mobile|webOS|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+  if(isMobile)return;
+  var dt=false;
+  function check(){
+    var w=window.outerWidth-window.innerWidth>200;
+    var h=window.outerHeight-window.innerHeight>200;
+    if((w||h)&&!dt){
+      dt=true;
+      document.open();
+      document.write('<html><body style="display:flex;align-items:center;justify-content:center;height:100vh;background:#f0f2f5;font-family:sans-serif;margin:0"><div style="text-align:center"><h1 style="font-size:48px;margin-bottom:16px">⚠️</h1><h2 style="color:#333;margin-bottom:8px">检测到开发者工具</h2><p style="color:#999">请关闭后刷新页面</p></div></body></html>');
+      document.close();
+      window.stop();
+    }
+    if(!(w||h)&&dt){dt=false;window.location.reload()}
+  }
+  setInterval(check,1000);
+})();
+</script>
+
+</body></html>
