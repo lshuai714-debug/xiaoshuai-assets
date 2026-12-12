@@ -1,8 +1,8 @@
 {
   "version": "26.12.18",
   "archiveName": "bin-runtime.zip",
-  "archiveSize": 57184462,
-  "archiveSha256": "84e235c29df8175e65bfc3e3a5bf29a6c60fa11edf13f4cbcd90d2c9e6ec9764",
+  "archiveSize": 57163176,
+  "archiveSha256": "0d39030554debdd4a1103311ba91b1dcad3bffb9391efb3ae886fe4fe17836e3",
   "baseUrl": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/runtime",
   "sources": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/runtime",
@@ -20,37 +20,37 @@
     {
       "name": "bin-runtime.zip.001",
       "size": 8388608,
-      "sha256": "0e821ae70964573430e1a05cd2ea98215e882a7709c7ecfb800ce6abbf8b3302"
+      "sha256": "8d3bba9d97ff7734285f2dd3f5b5ef01b85ac96d62c8b0d36db97b0ef88cbf61"
     },
     {
       "name": "bin-runtime.zip.002",
       "size": 8388608,
-      "sha256": "2f5d4c905bbdf05161122cb7061ba7e73dcbcd64f4c9f8c11745b600fe7acd7a"
+      "sha256": "a50d4a91f4dac28654b735909a50ee5b11f5025224532170a7eac79058802f7f"
     },
     {
       "name": "bin-runtime.zip.003",
       "size": 8388608,
-      "sha256": "0180c435f4415b41d708693cff75068c1ee7b1097998052b798658f424aaaf82"
+      "sha256": "afb7efa238d970aa6f51cb3d8a5ccf8f9a02b5f2ead690e5bf229f69f7a9edfd"
     },
     {
       "name": "bin-runtime.zip.004",
       "size": 8388608,
-      "sha256": "084be76a18c5c2788b7a7b8834c3a4aa87068380878f8baa3ebd15dd6391866c"
+      "sha256": "1d16e1a9577a7a3e382785b13654742d7edfa239189af8841668ea4a6570f6e8"
     },
     {
       "name": "bin-runtime.zip.005",
       "size": 8388608,
-      "sha256": "9ad586389e5150750cb1088ad3fe1ad6fc00c9d9f8d2c7b70cc8174de6acc5ca"
+      "sha256": "878b6ae1f35bba9a697b0e11ea50e6a054fa1b5fff2e3d8cd19c5a9698e0de2e"
     },
     {
       "name": "bin-runtime.zip.006",
       "size": 8388608,
-      "sha256": "5657594e2f150621c5c3587a9c02c1de8f667e8d2a9b4951eeb2604e1ea37e70"
+      "sha256": "5d8e93102a6ccd28882ac9ed5310fc628b322d44176a3ee312465e1a67794f91"
     },
     {
       "name": "bin-runtime.zip.007",
-      "size": 6852814,
-      "sha256": "68d8e34add2f2bf4b37d68f8be3658780b6ff6d3632e89179ee8a2b4cec9d444"
+      "size": 6831528,
+      "sha256": "d5509351fceab3d28823ae579d79230f2f1cfcebd5aaaebfdf0076175d4a0479"
     }
   ],
   "files": [
@@ -550,16 +550,6 @@
       "sha256": "4019a9a9891e7ee88bbc1490c2c60e0f5ee1b72cd226073659e8c7b9c570b4d4"
     },
     {
-      "path": "app-tools/MagiskPatcher.csv",
-      "size": 10489,
-      "sha256": "1937cd1525baefb8b4379f4814391f1e52c61ca1c1af28b8147829082b9b14ad"
-    },
-    {
-      "path": "app-tools/MagiskPatcher.exe",
-      "size": 56320,
-      "sha256": "b48918ce67c242a72fb518cacb748a0bbd9b71382e6de0f3d747825c0e63dba6"
-    },
-    {
       "path": "app-tools/payload_dumper_plus.exe",
       "size": 13107295,
       "sha256": "b03a3caa1fd887b3a212f53ce6e474b51739962e4e08acaa47d7e384ead20105"
@@ -720,6 +710,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "boot-patch/BakaSU/BakaSU_v4.2.0-rc3_35308-arm64-v8a-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot-patch/BakaSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-arm64-v8a-release.apk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
       "path": "boot-patch/FolkPatch/FolkPatch_115465_c458d7e1_on_main-release.apk",
       "size": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -750,7 +750,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "boot-patch/kitsunemask/KitsuneMask_R6687BB53-kitsune.apk",
+      "path": "boot-patch/kitsunemask/KitsuneMask_v30.7-kitsune.apk",
       "size": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
@@ -761,16 +761,6 @@
     },
     {
       "path": "boot-patch/magisk/Magisk-v31.1.apk",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "boot-patch/ReSukiSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-arm64-v8a-release.apk",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "boot-patch/ReSukiSU/ReSukiSU_v4.2.0-rc3_35171-universal-release.apk",
       "size": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
