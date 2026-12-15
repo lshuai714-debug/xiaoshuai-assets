@@ -165,7 +165,7 @@ pre code{background:none;color:inherit;padding:0}
 <!-- Hero -->
 <div class="hero">
 <h1>📖 使用手册</h1>
-<p>26.12.18 使用指南：管理器更新、Magisk 修补升级与解包修复</p>
+<p>26.12.19 使用指南：EDL 刷写 / 回读优化、关闭 VB 验证与快捷槽位查询</p>
 <div class="hero-badges">
 <span class="hero-badge">📱 OPPO / 一加 / 真我</span>
 <span class="hero-badge">🤖 全自动一键 Root</span>
@@ -308,12 +308,11 @@ pre code{background:none;color:inherit;padding:0}
 </div>
 
 <div class="card">
-<div class="card-title">🆕 最新版本 26.12.18：管理器更新与 Magisk 修补升级</div>
+<div class="card-title">🆕 最新版本 26.12.19：EDL 优化与关闭 VB 验证</div>
 <ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
-<li>更新 Root 管理器：APatch、FolkPatch、KernelSU、BakaSU（原 ReSukiSU 更名）、SukiSU_Ultra，KitsuneMask 升级至 v30.7</li>
-<li>Magisk / Magisk_Alpha / KitsuneMask 修补方案升级为手机端执行，兼容新旧布局，适配性提高</li>
-<li>修复部分电脑缺少 vcruntime140 运行库导致全量包解包不可用的问题</li>
-<li>用户后台更新 ROM 库网页端，官网 ROM 库页面同步更新</li>
+<li>EDL 优化：分区表直读速度提升，大分区刷写 / 回读输出更清晰，BackupGPT 与 GPT 校验处理更稳</li>
+<li>Fastboot 线刷页新增关闭 VB 验证选项，刷写 vbmeta 时可直接关闭校验</li>
+<li>三横菜单新增快捷全局槽位查询入口，支持 ADB 与 Fastboot 设备</li>
 </ul>
 <a href="changelog.html" style="display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px">查看完整更新日志 →</a>
 </div>
