@@ -1,19 +1,31 @@
 {
-  "version": "26.12.17",
-  "dateVersion": "20261212010000",
-  "date": "2026-12-12",
+  "version": "26.12.19",
+  "dateVersion": "20261215000000",
+  "date": "2026-12-15",
   "notes": [
-    "修复部分机型内核版本识别错误的问题",
-    "修复下载器部分源链，文件名解析错误的问题"
+    "EDL 优化：分区表直读速度提升，大分区刷写/回读输出更清晰，BackupGPT 与 GPT 校验处理更稳",
+    "Fastboot 线刷页新增关闭 VB 验证选项，刷写 vbmeta 时可直接关闭校验",
+    "三横菜单新增快捷全局槽位查询入口，支持 ADB 与 Fastboot 设备"
   ],
   "url": "https://gitee.com/xiaowan12/toolkit-tauri-app/tree/master/releases",
   "changelog": [
     {
-      "version": "26.12.17",
-      "date": "2026-12-12",
+      "version": "26.12.19",
+      "date": "2026-12-15",
       "notes": [
-        "修复部分机型内核版本识别错误的问题",
-        "修复下载器部分源链，文件名解析错误的问题"
+        "EDL 优化：分区表直读速度提升，大分区刷写/回读输出更清晰，BackupGPT 与 GPT 校验处理更稳",
+        "Fastboot 线刷页新增关闭 VB 验证选项，刷写 vbmeta 时可直接关闭校验",
+        "三横菜单新增快捷全局槽位查询入口，支持 ADB 与 Fastboot 设备"
+      ]
+    },
+    {
+      "version": "26.12.18",
+      "date": "2026-12-13",
+      "notes": [
+        "更新 Root 管理器：APatch、FolkPatch、KernelSU、BakaSU（原 ReSukiSU 更名）、SukiSU_Ultra，KitsuneMask 升级至 v30.7",
+        "Magisk / Magisk_Alpha / KitsuneMask 修补方案升级：改为推送资源到手机端修补后拉回刷入，兼容新旧 Magisk 布局，适配性提高，移除电脑端 MagiskPatcher",
+        "修复部分电脑缺少 vcruntime140 运行库导致全量包解包不可用的问题",
+        "用户后台更新 ROM 库网页端，官网 ROM 库页面同步更新"
       ]
     },
     {
