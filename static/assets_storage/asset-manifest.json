@@ -1,5 +1,5 @@
 {
-  "version": "26.12.12",
+  "version": "26.12.20",
   "baseUrl": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/assets",
   "sources": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/assets",
@@ -8,7 +8,7 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://oneplus.realmegt.eu.org/static/assets_storage"
   ],
-  "generatedAt": "2026-12-07T22:09:31.260Z",
+  "generatedAt": "2026-12-18T18:04:58.000Z",
   "groups": {
     "edl:SDM450": [
       {
@@ -482,9 +482,9 @@
     ],
     "boot-patch:APatch": [
       {
-        "path": "boot-patch/APatch/APatch_11282_e8e4651_HEAD-release-signed.apk",
-        "size": 6716426,
-        "sha256": "d6bf0dbcab95fb9a3aa111c35efd945267bcce3a41377c3297c3c1a9eab421a5"
+        "path": "boot-patch/APatch/APatch_11307_6ccd02f_HEAD-release-signed.apk",
+        "size": 7415690,
+        "sha256": "ebe74d0c404d438bae4a3195708463ec70e9e4e54450b51a991cc9e735e57be5"
       },
       {
         "path": "boot-patch/APatch/APatch_vivo_11288_f814326_HEAD-release-signed.apk",
@@ -492,11 +492,23 @@
         "sha256": "db8b153d6cf51b45c38e68580bb556eb63e566c34c689752aa671b642d546bca"
       }
     ],
+    "boot-patch:BakaSU": [
+      {
+        "path": "boot-patch/BakaSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-arm64-v8a-release.apk",
+        "size": 11579720,
+        "sha256": "81fe01ec9982d2c5571f8840daf3964b4ec803c5bab481368f8777bb2463727f"
+      },
+      {
+        "path": "boot-patch/BakaSU/BakaSU_v4.2.0-rc3_35308-arm64-v8a-release.apk",
+        "size": 10473853,
+        "sha256": "8ec6570e0e0f802a8def0dad3ea50691564d575b810d167eee81aad91ef893d6"
+      }
+    ],
     "boot-patch:FolkPatch": [
       {
-        "path": "boot-patch/FolkPatch/FolkPatch_115404_0f3f42ba_on_main-release.apk",
-        "size": 17378611,
-        "sha256": "1d29c147443ce0986e3d9f5241f9d377dc1e9c7a60ea51c165737748c5302d2f"
+        "path": "boot-patch/FolkPatch/FolkPatch_115465_c458d7e1_on_main-release.apk",
+        "size": 18826498,
+        "sha256": "7e9ed128ba9617b6cb50498832d15733cb87df3023eab6b6919830307e7be259"
       },
       {
         "path": "boot-patch/FolkPatch/FolkPatch_vivo_115414_20d92c84_on_HEAD-release.apk",
@@ -511,9 +523,9 @@
         "sha256": "85e62ca6e58e7863cb9b60a7aea626344fd7360a9125f40729735667fd441c27"
       },
       {
-        "path": "boot-patch/KernelSU/KernelSU_v3.3.1_32680-release.apk",
-        "size": 13637206,
-        "sha256": "b4a059ace71de2fa65cc7f12b1c58d55fc23ab25e057ee4230ce779742abe450"
+        "path": "boot-patch/KernelSU/KernelSU_v3.3.2_32767-release.apk",
+        "size": 14877611,
+        "sha256": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790"
       }
     ],
     "boot-patch:KernelSU_Next": [
@@ -530,9 +542,9 @@
     ],
     "boot-patch:kitsunemask": [
       {
-        "path": "boot-patch/kitsunemask/KitsuneMask_R6687BB53-kitsune.apk",
-        "size": 12880326,
-        "sha256": "5a3e77d28d4ead274e39b83fa7a4c60d201c43b2d665b30955685179c77d53e7"
+        "path": "boot-patch/kitsunemask/KitsuneMask_v30.7-kitsune.apk",
+        "size": 21029893,
+        "sha256": "18a0f7b96a930bcc26ba705073ab0436df7c4e26ec4b01a678655435f9776a9f"
       }
     ],
     "boot-patch:magisk": [
@@ -549,28 +561,16 @@
         "sha256": "fb613e30f4889d03a88c7352a23a520f94753ed75c3e2b36498e074424691a24"
       }
     ],
-    "boot-patch:ReSukiSU": [
-      {
-        "path": "boot-patch/ReSukiSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-universal-release.apk",
-        "size": 23803180,
-        "sha256": "1dd9f63314d22218848df48966687c0a5b74d803bd62e33abb75b59ace7ccf00"
-      },
-      {
-        "path": "boot-patch/ReSukiSU/ReSukiSU_v4.2.0-rc3_35171-universal-release.apk",
-        "size": 15679795,
-        "sha256": "38a7d56a9c133f5ec4d9d9fbbe8bdc38a12b4d098f6f55884c26019ed4ed56d2"
-      }
-    ],
     "boot-patch:SukiSU_Ultra": [
       {
-        "path": "boot-patch/SukiSU_Ultra/SukiSU_Nova_v-manager-ci_vivo_30011-release.apk",
-        "size": 24202719,
-        "sha256": "d08b90dd824da71d5f4a8660674bd322e9e17e23c70c3c3fc567ba8d204dd72e"
+        "path": "boot-patch/SukiSU_Ultra/SukiSU_Nova_v3.0.0-r1_35189-arm64-v8a-release.apk",
+        "size": 13621955,
+        "sha256": "e26438d255996ea14bcf79bf544a73ff78d61546b73b8fc8569039e8c31a929a"
       },
       {
-        "path": "boot-patch/SukiSU_Ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
-        "size": 12016450,
-        "sha256": "1202adb835a64d8b3df703da7884a2966f8728c131cffb29fb5f48d31d81ac85"
+        "path": "boot-patch/SukiSU_Ultra/SukiSU_Nova_v4.2.1-r2-27-g96ceb4a4_vivo_35018-release.apk",
+        "size": 24202719,
+        "sha256": "168162fb1c8cab6d1db6858368120104ea84707693f40b0f0a11367dbef1c4b7"
       }
     ],
     "yc": [
@@ -799,6 +799,55 @@
         "path": "app-tools/twoad/my_preload.img",
         "size": 2150400,
         "sha256": "a720c55e6a3708f0d47296948c0d6086c87972ee29c19edd4bc436ea5d399b08"
+      }
+    ],
+    "unlock:8e": [
+      {
+        "path": "unlock/8e/8E_abl_ubl.img",
+        "size": 1048576,
+        "sha256": "2ecda4c71c893b27863aade8c74d273720a94ef0b89188dc9cb4d313ccf20a72"
+      },
+      {
+        "path": "unlock/8e/Shark_2.6.35.apk",
+        "size": 26549242,
+        "sha256": "78ab80d704bd1caafce0af38e87877f3c83b010e9d9c4385b024ba1313cb2d7c"
+      }
+    ],
+    "unlock:gen5": [
+      {
+        "path": "unlock/gen5/8E_Gen5_abl.img",
+        "size": 278528,
+        "sha256": "0d8aa124c40348362108109890cdc25a4f3cd8f7351c1007e15d6fdbb6ed7c5f"
+      },
+      {
+        "path": "unlock/gen5/8Gen5_abl.img",
+        "size": 278528,
+        "sha256": "01c6f792f51a19583b65e895b789bf4a66892fe56b27babb4da2bcdee94a122b"
+      },
+      {
+        "path": "unlock/gen5/8EG5_8G5_efisp.img",
+        "size": 3145728,
+        "sha256": "519ae9b162823723ed374976ad56523125dcf58939f3ba64f23d25ccdf5adcd5"
+      },
+      {
+        "path": "unlock/gen5/Stellar_1.1.apk",
+        "size": 4828744,
+        "sha256": "47276b8b9296553cde1e29bd67f925d993b33a4e52bc8e6c78f283691f670856"
+      },
+      {
+        "path": "unlock/gen5/GhostLock1.0_(42).apk",
+        "size": 1895512,
+        "sha256": "a39cb920415b95be1b39a4a355d9c0e653041bd99154a5994bd1cc176b19bbe2"
+      },
+      {
+        "path": "unlock/gen5/KMRoot_0.8.65(145).apk",
+        "size": 25010129,
+        "sha256": "f7158318e8de38bcf616c72ccaf392855fef31d32b36dbf7ca5bd8a0ec4bac43"
+      },
+      {
+        "path": "unlock/gen5/offsets-6.12.38-android16-5-g844001fb8721-ab14552068-4k.json",
+        "size": 1552,
+        "sha256": "fc6e861d009d1deb1d407a2b980da2a8927b799845ff6d7f075ea26be68836a1"
       }
     ]
   },
@@ -1223,20 +1272,30 @@
       "size": 4096,
       "sha256": "e0ca7caa23ae93302b5fc0fef06a5ecd31a619f192637573ab1b2dbed840f127"
     },
-    "boot-patch/APatch/APatch_11282_e8e4651_HEAD-release-signed.apk": {
+    "boot-patch/APatch/APatch_11307_6ccd02f_HEAD-release-signed.apk": {
       "group": "boot-patch:APatch",
-      "size": 6716426,
-      "sha256": "d6bf0dbcab95fb9a3aa111c35efd945267bcce3a41377c3297c3c1a9eab421a5"
+      "size": 7415690,
+      "sha256": "ebe74d0c404d438bae4a3195708463ec70e9e4e54450b51a991cc9e735e57be5"
     },
     "boot-patch/APatch/APatch_vivo_11288_f814326_HEAD-release-signed.apk": {
       "group": "boot-patch:APatch",
       "size": 6720522,
       "sha256": "db8b153d6cf51b45c38e68580bb556eb63e566c34c689752aa671b642d546bca"
     },
-    "boot-patch/FolkPatch/FolkPatch_115404_0f3f42ba_on_main-release.apk": {
+    "boot-patch/BakaSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-arm64-v8a-release.apk": {
+      "group": "boot-patch:BakaSU",
+      "size": 11579720,
+      "sha256": "81fe01ec9982d2c5571f8840daf3964b4ec803c5bab481368f8777bb2463727f"
+    },
+    "boot-patch/BakaSU/BakaSU_v4.2.0-rc3_35308-arm64-v8a-release.apk": {
+      "group": "boot-patch:BakaSU",
+      "size": 10473853,
+      "sha256": "8ec6570e0e0f802a8def0dad3ea50691564d575b810d167eee81aad91ef893d6"
+    },
+    "boot-patch/FolkPatch/FolkPatch_115465_c458d7e1_on_main-release.apk": {
       "group": "boot-patch:FolkPatch",
-      "size": 17378611,
-      "sha256": "1d29c147443ce0986e3d9f5241f9d377dc1e9c7a60ea51c165737748c5302d2f"
+      "size": 18826498,
+      "sha256": "7e9ed128ba9617b6cb50498832d15733cb87df3023eab6b6919830307e7be259"
     },
     "boot-patch/FolkPatch/FolkPatch_vivo_115414_20d92c84_on_HEAD-release.apk": {
       "group": "boot-patch:FolkPatch",
@@ -1248,10 +1307,10 @@
       "size": 15341214,
       "sha256": "85e62ca6e58e7863cb9b60a7aea626344fd7360a9125f40729735667fd441c27"
     },
-    "boot-patch/KernelSU/KernelSU_v3.3.1_32680-release.apk": {
+    "boot-patch/KernelSU/KernelSU_v3.3.2_32767-release.apk": {
       "group": "boot-patch:KernelSU",
-      "size": 13637206,
-      "sha256": "b4a059ace71de2fa65cc7f12b1c58d55fc23ab25e057ee4230ce779742abe450"
+      "size": 14877611,
+      "sha256": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790"
     },
     "boot-patch/KernelSU_Next/KernelSU_Next_v3.4.2-198-g7ccf6147_vivo_33571-release.apk": {
       "group": "boot-patch:KernelSU_Next",
@@ -1263,10 +1322,10 @@
       "size": 16682167,
       "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58"
     },
-    "boot-patch/kitsunemask/KitsuneMask_R6687BB53-kitsune.apk": {
+    "boot-patch/kitsunemask/KitsuneMask_v30.7-kitsune.apk": {
       "group": "boot-patch:kitsunemask",
-      "size": 12880326,
-      "sha256": "5a3e77d28d4ead274e39b83fa7a4c60d201c43b2d665b30955685179c77d53e7"
+      "size": 21029893,
+      "sha256": "18a0f7b96a930bcc26ba705073ab0436df7c4e26ec4b01a678655435f9776a9f"
     },
     "boot-patch/magisk/Magisk-v31.1.apk": {
       "group": "boot-patch:magisk",
@@ -1278,25 +1337,15 @@
       "size": 10683186,
       "sha256": "fb613e30f4889d03a88c7352a23a520f94753ed75c3e2b36498e074424691a24"
     },
-    "boot-patch/ReSukiSU/BakaSU_v4.2.0-rc3-91-g7b65bde0_vivo_35274-universal-release.apk": {
-      "group": "boot-patch:ReSukiSU",
-      "size": 23803180,
-      "sha256": "1dd9f63314d22218848df48966687c0a5b74d803bd62e33abb75b59ace7ccf00"
+    "boot-patch/SukiSU_Ultra/SukiSU_Nova_v3.0.0-r1_35189-arm64-v8a-release.apk": {
+      "group": "boot-patch:SukiSU_Ultra",
+      "size": 13621955,
+      "sha256": "e26438d255996ea14bcf79bf544a73ff78d61546b73b8fc8569039e8c31a929a"
     },
-    "boot-patch/ReSukiSU/ReSukiSU_v4.2.0-rc3_35171-universal-release.apk": {
-      "group": "boot-patch:ReSukiSU",
-      "size": 15679795,
-      "sha256": "38a7d56a9c133f5ec4d9d9fbbe8bdc38a12b4d098f6f55884c26019ed4ed56d2"
-    },
-    "boot-patch/SukiSU_Ultra/SukiSU_Nova_v-manager-ci_vivo_30011-release.apk": {
+    "boot-patch/SukiSU_Ultra/SukiSU_Nova_v4.2.1-r2-27-g96ceb4a4_vivo_35018-release.apk": {
       "group": "boot-patch:SukiSU_Ultra",
       "size": 24202719,
-      "sha256": "d08b90dd824da71d5f4a8660674bd322e9e17e23c70c3c3fc567ba8d204dd72e"
-    },
-    "boot-patch/SukiSU_Ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk": {
-      "group": "boot-patch:SukiSU_Ultra",
-      "size": 12016450,
-      "sha256": "1202adb835a64d8b3df703da7884a2966f8728c131cffb29fb5f48d31d81ac85"
+      "sha256": "168162fb1c8cab6d1db6858368120104ea84707693f40b0f0a11367dbef1c4b7"
     },
     "app-tools/yc/apps/1.apk": {
       "group": "yc",
@@ -1507,6 +1556,51 @@
       "group": "twoad",
       "size": 2150400,
       "sha256": "a720c55e6a3708f0d47296948c0d6086c87972ee29c19edd4bc436ea5d399b08"
+    },
+    "unlock/8e/8E_abl_ubl.img": {
+      "group": "unlock:8e",
+      "size": 1048576,
+      "sha256": "2ecda4c71c893b27863aade8c74d273720a94ef0b89188dc9cb4d313ccf20a72"
+    },
+    "unlock/8e/Shark_2.6.35.apk": {
+      "group": "unlock:8e",
+      "size": 26549242,
+      "sha256": "78ab80d704bd1caafce0af38e87877f3c83b010e9d9c4385b024ba1313cb2d7c"
+    },
+    "unlock/gen5/8E_Gen5_abl.img": {
+      "group": "unlock:gen5",
+      "size": 278528,
+      "sha256": "0d8aa124c40348362108109890cdc25a4f3cd8f7351c1007e15d6fdbb6ed7c5f"
+    },
+    "unlock/gen5/8Gen5_abl.img": {
+      "group": "unlock:gen5",
+      "size": 278528,
+      "sha256": "01c6f792f51a19583b65e895b789bf4a66892fe56b27babb4da2bcdee94a122b"
+    },
+    "unlock/gen5/8EG5_8G5_efisp.img": {
+      "group": "unlock:gen5",
+      "size": 3145728,
+      "sha256": "519ae9b162823723ed374976ad56523125dcf58939f3ba64f23d25ccdf5adcd5"
+    },
+    "unlock/gen5/Stellar_1.1.apk": {
+      "group": "unlock:gen5",
+      "size": 4828744,
+      "sha256": "47276b8b9296553cde1e29bd67f925d993b33a4e52bc8e6c78f283691f670856"
+    },
+    "unlock/gen5/GhostLock1.0_(42).apk": {
+      "group": "unlock:gen5",
+      "size": 1895512,
+      "sha256": "a39cb920415b95be1b39a4a355d9c0e653041bd99154a5994bd1cc176b19bbe2"
+    },
+    "unlock/gen5/KMRoot_0.8.65(145).apk": {
+      "group": "unlock:gen5",
+      "size": 25010129,
+      "sha256": "f7158318e8de38bcf616c72ccaf392855fef31d32b36dbf7ca5bd8a0ec4bac43"
+    },
+    "unlock/gen5/offsets-6.12.38-android16-5-g844001fb8721-ab14552068-4k.json": {
+      "group": "unlock:gen5",
+      "size": 1552,
+      "sha256": "fc6e861d009d1deb1d407a2b980da2a8927b799845ff6d7f075ea26be68836a1"
     }
   }
 }
