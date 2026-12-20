@@ -8,7 +8,7 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://oneplus.realmegt.eu.org/static/assets_storage"
   ],
-  "generatedAt": "2026-12-18T18:04:58.000Z",
+  "generatedAt": "2026-12-20T09:43:16.000Z",
   "groups": {
     "edl:SDM450": [
       {
@@ -806,11 +806,6 @@
         "path": "unlock/8e/8E_abl_ubl.img",
         "size": 1048576,
         "sha256": "2ecda4c71c893b27863aade8c74d273720a94ef0b89188dc9cb4d313ccf20a72"
-      },
-      {
-        "path": "unlock/8e/Shark_2.6.35.apk",
-        "size": 26549242,
-        "sha256": "78ab80d704bd1caafce0af38e87877f3c83b010e9d9c4385b024ba1313cb2d7c"
       }
     ],
     "unlock:gen5": [
@@ -828,26 +823,18 @@
         "path": "unlock/gen5/8EG5_8G5_efisp.img",
         "size": 3145728,
         "sha256": "519ae9b162823723ed374976ad56523125dcf58939f3ba64f23d25ccdf5adcd5"
+      }
+    ],
+    "unlock:common": [
+      {
+        "path": "unlock/common/Shark_2.6.35.apk",
+        "size": 26549242,
+        "sha256": "78ab80d704bd1caafce0af38e87877f3c83b010e9d9c4385b024ba1313cb2d7c"
       },
       {
-        "path": "unlock/gen5/Stellar_1.1.apk",
-        "size": 4828744,
-        "sha256": "47276b8b9296553cde1e29bd67f925d993b33a4e52bc8e6c78f283691f670856"
-      },
-      {
-        "path": "unlock/gen5/GhostLock1.0_(42).apk",
-        "size": 1895512,
-        "sha256": "a39cb920415b95be1b39a4a355d9c0e653041bd99154a5994bd1cc176b19bbe2"
-      },
-      {
-        "path": "unlock/gen5/KMRoot_0.8.65(145).apk",
-        "size": 25010129,
-        "sha256": "f7158318e8de38bcf616c72ccaf392855fef31d32b36dbf7ca5bd8a0ec4bac43"
-      },
-      {
-        "path": "unlock/gen5/offsets-6.12.38-android16-5-g844001fb8721-ab14552068-4k.json",
-        "size": 1552,
-        "sha256": "fc6e861d009d1deb1d407a2b980da2a8927b799845ff6d7f075ea26be68836a1"
+        "path": "unlock/common/YH_v1.7.6.apk",
+        "size": 15688968,
+        "sha256": "7894878e44e2a082704bb70351402044041aee0afea06c62ebd22ccd15c55936"
       }
     ]
   },
@@ -1562,11 +1549,6 @@
       "size": 1048576,
       "sha256": "2ecda4c71c893b27863aade8c74d273720a94ef0b89188dc9cb4d313ccf20a72"
     },
-    "unlock/8e/Shark_2.6.35.apk": {
-      "group": "unlock:8e",
-      "size": 26549242,
-      "sha256": "78ab80d704bd1caafce0af38e87877f3c83b010e9d9c4385b024ba1313cb2d7c"
-    },
     "unlock/gen5/8E_Gen5_abl.img": {
       "group": "unlock:gen5",
       "size": 278528,
@@ -1582,25 +1564,15 @@
       "size": 3145728,
       "sha256": "519ae9b162823723ed374976ad56523125dcf58939f3ba64f23d25ccdf5adcd5"
     },
-    "unlock/gen5/Stellar_1.1.apk": {
-      "group": "unlock:gen5",
-      "size": 4828744,
-      "sha256": "47276b8b9296553cde1e29bd67f925d993b33a4e52bc8e6c78f283691f670856"
+    "unlock/common/Shark_2.6.35.apk": {
+      "group": "unlock:common",
+      "size": 26549242,
+      "sha256": "78ab80d704bd1caafce0af38e87877f3c83b010e9d9c4385b024ba1313cb2d7c"
     },
-    "unlock/gen5/GhostLock1.0_(42).apk": {
-      "group": "unlock:gen5",
-      "size": 1895512,
-      "sha256": "a39cb920415b95be1b39a4a355d9c0e653041bd99154a5994bd1cc176b19bbe2"
-    },
-    "unlock/gen5/KMRoot_0.8.65(145).apk": {
-      "group": "unlock:gen5",
-      "size": 25010129,
-      "sha256": "f7158318e8de38bcf616c72ccaf392855fef31d32b36dbf7ca5bd8a0ec4bac43"
-    },
-    "unlock/gen5/offsets-6.12.38-android16-5-g844001fb8721-ab14552068-4k.json": {
-      "group": "unlock:gen5",
-      "size": 1552,
-      "sha256": "fc6e861d009d1deb1d407a2b980da2a8927b799845ff6d7f075ea26be68836a1"
+    "unlock/common/YH_v1.7.6.apk": {
+      "group": "unlock:common",
+      "size": 15688968,
+      "sha256": "7894878e44e2a082704bb70351402044041aee0afea06c62ebd22ccd15c55936"
     }
   }
 }
