@@ -9,7 +9,7 @@
     "一键强解：新增「一键强解」页面，支持 8E、8Gen5 / 8EGen5 与 8EE Gen6 系列一键解锁 Bootloader，自动识别机型与 ColorOS 版本匹配方案，内置提权软件安装、分区备份与刷写引导",
     "导航栏滑轨优化：左侧导航栏滚动条改为细滑轨样式，悬停显示，拖动更顺手，界面更清爽"
   ],
-  "download_url": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
+  "download_url": "https://oneplus.realmegt.eu.org/api/apps/download-current",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
@@ -17,5 +17,5 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.23/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "kKhDxM3a2rgMd3XOvYys4ls6ReKus7n5KehinHkNQeV8YUSwY0MclVUM/Pm6S/E6gKhlp3ZFS3/mDw9uML1UDg=="
+  "sig": "ja2eyLXjn5ob0JbTRzc87Jiw7I9Wm6PBGZYAE9x5RN5GgV0gnoGHyU/O16Y2Bbs+ddu/7zM6imnGDFtzH0I4BA=="
 }
