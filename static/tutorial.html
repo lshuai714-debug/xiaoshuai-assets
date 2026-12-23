@@ -3,7 +3,7 @@
 <html lang="zh-CN"><head><base href="/learn/"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>小帅全能 TOOL - 使用手册（26.12.17）</title>
+<title>小帅全能 TOOL - 使用手册（26.12.23）</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--primary:#3b82f6;--primary-dark:#2563eb;--accent:#8b5cf6;--success:#10b981;--warning:#f59e0b;--danger:#ef4444;--bg:#f8fafc;--card:#fff;--border:#e2e8f0;--text:#1e293b;--text2:#64748b;--text3:#94a3b8;--radius:12px;--shadow:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--shadow-lg:0 10px 25px rgba(0,0,0,.08)}
@@ -152,6 +152,7 @@ pre code{background:none;color:inherit;padding:0}
 <a href="#account">账号权益</a>
 <a href="#palette">超级调色盘</a>
 <a href="#root">Root 修补</a>
+<a href="#unlock">一键强解</a>
 <a href="#fastboot">Fastboot 线刷</a>
 <a href="#edl">EDL 9008</a>
 <a href="#mtk-inner">MTK 线刷</a>
@@ -165,13 +166,14 @@ pre code{background:none;color:inherit;padding:0}
 <!-- Hero -->
 <div class="hero">
 <h1>📖 使用手册</h1>
-<p>26.12.19 使用指南：EDL 刷写 / 回读优化、关闭 VB 验证与快捷槽位查询</p>
+<p>26.12.23 使用指南：一键强解与导航栏滑轨优化</p>
 <div class="hero-badges">
 <span class="hero-badge">📱 OPPO / 一加 / 真我</span>
 <span class="hero-badge">🤖 全自动一键 Root</span>
 <span class="hero-badge">☁️ 云端 ROM 库</span>
 <span class="hero-badge">🔐 账号与会员</span>
 <span class="hero-badge">🎁 ROM 终身权益</span>
+<span class="hero-badge">🔓 一键强解</span>
 <span class="hero-badge">🔧 Root 修补</span>
 <span class="hero-badge">⚡ Fastboot 线刷</span>
 <span class="hero-badge">📡 Qualcomm 9008</span>
@@ -200,7 +202,11 @@ pre code{background:none;color:inherit;padding:0}
 <a href="#palette-custom" style="padding-left:32px;font-size:12px">自选颜色与背景</a>
 <a href="#features"><span class="toc-icon">🧰</span>更多功能</a>
 <a href="#updates"><span class="toc-icon">🔄</span>客户端与资源包</a>
-<a href="#root"><span class="toc-icon">🔓</span>Root 修补</a>
+<a href="#root"><span class="toc-icon">🔧</span>Root 修补</a>
+<a href="#unlock"><span class="toc-icon">🔓</span>一键强解</a>
+<a href="#unlock-plans" style="padding-left:32px;font-size:12px">解锁方案</a>
+<a href="#unlock-steps" style="padding-left:32px;font-size:12px">操作流程</a>
+<a href="#unlock-notes" style="padding-left:32px;font-size:12px">注意事项</a>
 <a href="#root-auto" style="padding-left:32px;font-size:12px">全自动一键 Root</a>
 <a href="#root-overview" style="padding-left:32px;font-size:12px">流程总览</a>
 <a href="#root-scheme" style="padding-left:32px;font-size:12px">方案选择</a>
@@ -308,11 +314,10 @@ pre code{background:none;color:inherit;padding:0}
 </div>
 
 <div class="card">
-<div class="card-title">🆕 最新版本 26.12.19：EDL 优化与关闭 VB 验证</div>
+<div class="card-title">🆕 最新版本 26.12.23：一键强解与导航栏滑轨优化</div>
 <ul style="font-size:13px;color:var(--text2);margin:0 0 14px 18px">
-<li>EDL 优化：分区表直读速度提升，大分区刷写 / 回读输出更清晰，BackupGPT 与 GPT 校验处理更稳</li>
-<li>Fastboot 线刷页新增关闭 VB 验证选项，刷写 vbmeta 时可直接关闭校验</li>
-<li>三横菜单新增快捷全局槽位查询入口，支持 ADB 与 Fastboot 设备</li>
+<li>一键强解：新增「一键强解」页面，支持 8E、8Gen5 / 8EGen5 与 8EE Gen6 系列一键解锁 Bootloader，自动识别机型与 ColorOS 版本匹配方案，内置提权软件安装、分区备份与刷写引导</li>
+<li>导航栏滑轨优化：左侧导航栏滚动条改为细滑轨样式，悬停显示，拖动更顺手，界面更清爽</li>
 </ul>
 <a href="changelog.html" style="display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px">查看完整更新日志 →</a>
 </div>
@@ -377,7 +382,7 @@ pre code{background:none;color:inherit;padding:0}
 <ul style="font-size:13px;color:var(--text2);margin:0 0 12px 18px;line-height:2">
 <li>ROM 固件是独立付费板块，需在<strong>有效 VIP</strong> 的基础上再次开通。</li>
 <li>开通后<strong>终身有效</strong>；但每次访问仍需保持 VIP 有效，VIP 到期时会暂时锁定。</li>
-<li>购买卡密：<a href="https://realme.gtrom.eu.org?cid=48&amp;mid=595" target="_blank">ROM 卡密购买页</a></li>
+<li>购买卡密：<a href="https://xiao.shuai.pw/item/595" target="_blank">ROM 卡密购买页</a></li>
 <li>开通方式：进入「Rom 固件」页面，在弹窗中点击「卡密开通」并输入卡密。</li>
 <li>用户中心：<a href="https://oneplus.xiaoshuai.skin/user" target="_blank">查看账号、会员、卡密与订单</a></li>
 </ul>
@@ -400,12 +405,13 @@ pre code{background:none;color:inherit;padding:0}
 
 <div class="card">
 <div class="card-title">🧭 功能导航</div>
-<p style="font-size:13px;color:var(--text2);margin-bottom:14px">左侧导航栏包含 15 个功能模块，底部另设「超级调色盘」与「关于工具」入口；窄窗口下会自动收成图标栏，鼠标悬停可查看名称：</p>
+<p style="font-size:13px;color:var(--text2);margin-bottom:14px">左侧导航栏包含 16 个功能模块，底部另设「超级调色盘」与「关于工具」入口；窄窗口下会自动收成图标栏，鼠标悬停可查看名称：</p>
 <div class="table-wrap">
 <table>
 <thead><tr><th>图标</th><th>名称</th><th>功能说明</th><th>权限</th></tr></thead>
 <tbody>
 <tr><td>🔧</td><td><strong>Root 修补</strong></td><td>BL 解锁 / 回锁、16 款管理器修补、一键刷入、一键卸载、设备信息查看</td><td><span class="tag tag-green">基础</span></td></tr>
+<tr><td>🔓</td><td><strong>一键强解</strong></td><td>8E / 8Gen5 / 8EE Gen6 系列一键解锁 Bootloader，自动匹配机型与方案，内置提权与分区备份</td><td><span class="tag tag-green">基础</span></td></tr>
 <tr><td>⚡</td><td><strong>Fastboot 线刷</strong></td><td>全量包 / 售后散包线刷、升降级 / 救砖、熔断降级、Super 合成线刷、纯 FastbootD 线刷等</td><td><span class="tag tag-orange">VIP</span></td></tr>
 <tr><td>📡</td><td><strong>EDL 线刷</strong></td><td>内置海量引导、9008 底层刷写、分区读写、槽位管理、OCDT 生成等</td><td><span class="tag tag-orange">VIP</span></td></tr>
 <tr><td>📲</td><td><strong>MTK 线刷</strong></td><td>DA / Preloader / Auth、读取分区表、整包刷写、全盘备份、目录刷写</td><td><span class="tag tag-orange">内测</span></td></tr>
@@ -487,7 +493,7 @@ pre code{background:none;color:inherit;padding:0}
 <div class="section-icon" style="background:#dcfce7;color:var(--success)">🧰</div>
 <div>
 <div class="section-title">更多功能</div>
-<div class="section-desc">文件 / 应用 / 分区 / 指令 / 下载 / GitHub APK / Rom 固件 / MTK</div>
+<div class="section-desc">一键强解 / 文件 / 应用 / 分区 / 指令 / 下载 / GitHub APK / Rom 固件 / MTK</div>
 </div>
 </div>
 
@@ -495,6 +501,7 @@ pre code{background:none;color:inherit;padding:0}
 <div class="card-title">🧰 新增模块一览</div>
 <p style="font-size:13px;color:var(--text2);margin-bottom:14px">以下模块在左侧导航中直接进入，除 Rom 固件与 MTK 外均为基础功能：</p>
 <div class="feature-grid">
+<div class="feature-item"><div class="feature-icon">🔓</div><div class="feature-name">一键强解</div><div class="feature-desc">8E / 8Gen5 / 8EE Gen6 系列一键解锁 Bootloader，自动匹配机型与方案，内置提权、分区备份与刷写引导。</div></div>
 <div class="feature-item"><div class="feature-icon">🗂</div><div class="feature-name">文件管理</div><div class="feature-desc">浏览手机目录，支持上传、拉取、新建文件夹、重命名、删除、搜索，列表 / 网格视图切换。</div></div>
 <div class="feature-item"><div class="feature-icon">📦</div><div class="feature-name">应用管理</div><div class="feature-desc">安装 APK / APKS，卸载（失败自动回退 <code>--user 0</code>），冻结 / 解冻，提取 APK，一键禁网 / 恢复，复制包名。</div></div>
 <div class="feature-item"><div class="feature-icon">🧩</div><div class="feature-name">分区管理</div><div class="feature-desc">读取分区表，按 Super / VBMeta / Boot 筛选，提取镜像、批量格式化。</div></div>
@@ -568,7 +575,7 @@ pre code{background:none;color:inherit;padding:0}
 <table>
 <thead><tr><th>项目</th><th>包含内容</th><th>更新方式</th></tr></thead>
 <tbody>
-<tr><td><strong>客户端本体</strong></td><td>界面、功能与命令逻辑，当前版本 26.12.17</td><td>启动后自动检查；发现新版本可一键下载、校验并自动替换重启</td></tr>
+<tr><td><strong>客户端本体</strong></td><td>界面、功能与命令逻辑，当前版本 26.12.23</td><td>启动后自动检查；发现新版本可一键下载、校验并自动替换重启</td></tr>
 <tr><td><strong>运行时资源包（bin）</strong></td><td>ADB、Fastboot、驱动、EDL / MTK 工具链等基础工具</td><td>启动时自动检查版本与 SHA256，支持文件级增量，仅下载变化文件；完整包分卷兜底</td></tr>
 <tr><td><strong>在线依赖</strong></td><td>EDL 引导、Root 管理器 APK、yc 隐藏资源、深度测试 APK</td><td>首次使用对应功能时按需下载并缓存，之后离线可用</td></tr>
 </tbody>
@@ -613,6 +620,7 @@ pre code{background:none;color:inherit;padding:0}
 <tr><td>Root 管理器 APK</td><td>选择修补方案 / 切换管理器 / 一键 Root / 安装管理器时</td><td>仅下载当前选择的管理器 APK，不同分支互不影响</td></tr>
 <tr><td>yc 隐藏资源</td><td>点击「开始一键隐藏」后先下载资源，再执行隐藏流程</td><td>完整 yc 资源包</td></tr>
 <tr><td>深度测试 APK</td><td>点击安装某个品牌 / 版本的深度测试时</td><td>仅下载对应的深度测试安装包</td></tr>
+<tr><td>一键强解资源</td><td>进入一键强解点击「检查资源」或开始强解时</td><td>abl / efisp 镜像与提权软件（Shark / 月虹提权助手 / KernelSU）等解锁资源</td></tr>
 </tbody>
 </table>
 </div>
@@ -825,7 +833,7 @@ pre code{background:none;color:inherit;padding:0}
 <a href="https://www.coolapk.com/feed/72918138?s=M2RlYjc3NTY1YjFjMzBnNmE3MmU1ZmN6a1651" target="_blank" style="color:var(--primary)">• 一加深度测试新/旧规则</a><br>
 <a href="https://www.coolapk.com/feed/61527736?s=OWQyOGFlYTQ1YjFjMzBnNmE3MmU1ZWN6a1651" target="_blank" style="color:var(--primary)">• 真我深度测试新规则</a><br><br>
 <strong>⚠️ 降级提示：</strong>部分机型需要先降级到出厂 ColorOS / RealmeUI 版本，才能申请深度测试。<br>
-<a href="https://realme.gtrom.eu.org/xiaoshuai/pass.html" target="_blank" style="display:inline-block;margin-top:6px;padding:6px 16px;background:var(--warning);color:#fff;border-radius:8px;font-size:13px;text-decoration:none">📥 回退包下载</a>
+<a href="https://xiao.shuai.pw/xiaoshuai/pass.html" target="_blank" style="display:inline-block;margin-top:6px;padding:6px 16px;background:var(--warning);color:#fff;border-radius:8px;font-size:13px;text-decoration:none">📥 回退包下载</a>
 </div>
 </div>
 <div class="step">
@@ -1179,6 +1187,101 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 </div>
 </section>
 
+<!-- ==================== 一键强解 ==================== -->
+<section class="section" id="unlock">
+<div class="section-header">
+<div class="section-icon" style="background:#fee2e2;color:#dc2626">🔓</div>
+<div>
+<div class="section-title">一键强解</div>
+<div class="section-desc">8E / 8Gen5 / 8EE Gen6 系列一键解锁 Bootloader，自动识别机型并匹配方案</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-title">📱 功能说明</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:12px">「一键强解」面向未解锁 Bootloader 的欧加真机型，连接设备后自动读取机型代号、ColorOS 版本与当前槽位，按白名单匹配解锁方案，并完成提权、分区备份、镜像刷写与 Fastboot 解锁引导。未适配机型会提示「该机型暂未适配一键强解，有强解需求可以咨询小帅或者群内沟通」。</p>
+<div class="feature-grid">
+<div class="feature-item"><div class="feature-icon">📱</div><div class="feature-name">设备信息</div><div class="feature-desc">显示机型、系统版本、ColorOS 版本、当前槽位、解锁状态与匹配到的解锁方案 / 标识。</div></div>
+<div class="feature-item"><div class="feature-icon">🚀</div><div class="feature-name">快捷操作</div><div class="feature-desc">一键投屏、重启设备、打开备份目录、检查并下载强解所需资源。</div></div>
+<div class="feature-item"><div class="feature-icon">🧭</div><div class="feature-name">解锁方案</div><div class="feature-desc">按机型选择对应方案，程序会在执行前再次校验；展示适配机型、写入内容、提权软件与执行流程。</div></div>
+<div class="feature-item"><div class="feature-icon">📝</div><div class="feature-name">强解日志</div><div class="feature-desc">实时输出每个阶段的执行日志，支持保存日志，便于排查问题。</div></div>
+</div>
+<div class="alert alert-warning">
+<span class="alert-icon">⚠️</span>
+<div><strong>解锁会清空手机全部数据。</strong>操作前请开启「开发者选项 → USB 调试」与「OEM 解锁」，确保电量充足、数据线稳定，并提前备份重要数据。</div>
+</div>
+</div>
+
+<div class="card section" id="unlock-plans">
+<div class="card-title">🧩 解锁方案</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>方案</th><th>适配系列</th><th>写入内容</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td><strong>8E 系列</strong></td><td>一加 13 / 13T / 13s / Ace 5 Pro / Ace 6、realme GT7 Pro / GT8、OPPO Find N5 / X8 Ultra、OPPO Pad 4 Pro 等</td><td><code>8E_abl_ubl.img</code>（<code>abl_a</code> / <code>abl_b</code>）</td><td>仅刷入解锁 abl，无需 efisp，不区分紫标 / 金标；ColorOS 16 安装月虹提权助手，ColorOS 17 安装 Shark，并安装 KernelSU</td></tr>
+<tr><td><strong>8Gen5 / 8EGen5 系列</strong></td><td>一加 15 / 15T / Ace 6T / Ace 7 系列、realme GT8 Pro / Neo8、OPPO Find X9 Ultra / Find N6、OPPO Pad 5 Pro 等</td><td><code>8E_Gen5_abl.img</code> / <code>8Gen5_abl.img</code> + <code>8EG5_8G5_efisp.img</code></td><td>按 ColorOS 版本区分紫标 / 金标（金标线 16.0.7.206）：紫标只刷 efisp，金标先刷 abl 再刷 efisp；默认伪回锁，不需要伪回锁可进 Fastboot 擦除 efisp</td></tr>
+<tr><td><strong>8EE Gen6 系列</strong></td><td>一加 16（PYB110）</td><td>修补后的 <code>keymaster_a</code> / <code>keymaster_b</code></td><td>检测并安装 Shark + KernelSU 提权，备份当前槽位 keymaster 后按 keymaster-patcher 方案修补并写入，重启到 FastbootD 检测解锁状态，解锁成功后需手动格式化数据分区</td></tr>
+</tbody>
+</table>
+</div>
+<div class="alert alert-info">
+<span class="alert-icon">💡</span>
+<div>提权软件：ColorOS 16 使用月虹提权助手（YH），ColorOS 17 与 8EE Gen6 使用 Shark，均需配合 KernelSU 并在手机上给「Shell」授予 root 权限。安装提权软件时需在手机屏幕点击「继续安装」。</div>
+</div>
+</div>
+
+<div class="card section" id="unlock-steps">
+<div class="card-title">🧭 操作流程</div>
+<div class="steps">
+<div class="step">
+<div class="step-title">连接设备</div>
+<div class="step-content">开启「开发者选项 → USB 调试」，首次连接请在手机上允许调试授权；解锁前请开启「OEM 解锁」。</div>
+</div>
+<div class="step">
+<div class="step-title">查看设备信息</div>
+<div class="step-content">进入左侧「一键强解」，工具自动读取机型代号、ColorOS 版本、当前槽位与解锁状态，并匹配对应解锁方案。</div>
+</div>
+<div class="step">
+<div class="step-title">检查资源</div>
+<div class="step-content">点击快捷操作中的「检查资源」，按需下载 abl / efisp 镜像与提权软件等强解资源。</div>
+</div>
+<div class="step">
+<div class="step-title">选择解锁方案</div>
+<div class="step-content">默认匹配当前设备的方案，也可手动选择；页面会展示适配机型、写入内容、提权软件与执行步骤，开始前程序会再次校验。</div>
+</div>
+<div class="step">
+<div class="step-title">提权与备份刷写</div>
+<div class="step-content">按提示在手机上完成提权，并在 KernelSU 中给「Shell」授予 root 权限；随后工具自动 dd 备份目标分区到本地，再刷入对应镜像并回读校验。</div>
+</div>
+<div class="step">
+<div class="step-title">完成解锁</div>
+<div class="step-content">按方案提示进入 Fastboot / SuperFastboot / FastbootD，执行 <code>fastboot flashing unlock</code>，在手机上用音量键选择 UNLOCK 并按电源键确认。</div>
+</div>
+<div class="step">
+<div class="step-title">解锁后处理</div>
+<div class="step-content">
+<ul>
+<li><strong>8E 系列：</strong>若解锁后卡重启无法开机，可手动进入 Fastboot，用工具重启到 FastbootD 后在分区管理还原 <code>abl_a</code> / <code>abl_b</code>。</li>
+<li><strong>8Gen5 / 8EGen5：</strong>默认伪回锁，仅 Fastboot / SuperFastboot 可检测解锁；不需要伪回锁可进 Fastboot 擦除 efisp。</li>
+<li><strong>8EE Gen6：</strong>解锁成功后手动格式化数据分区，完成后手动重启设备。</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<div class="card section" id="unlock-notes">
+<div class="card-title">⚠️ 注意事项</div>
+<ul style="font-size:13px;color:var(--text2);margin:0 0 12px 18px;line-height:2">
+<li>解锁会清空手机全部数据，请提前备份；操作前建议电量 ≥ 30% 并使用稳定的数据线。</li>
+<li>仅支持列表内的适配机型，未适配机型请勿强行操作，可咨询小帅或群内沟通。</li>
+<li>提权软件安装时需在手机屏幕点击「继续安装」，并在 KernelSU 中给「Shell」授予 root 权限。</li>
+<li>刷写前工具会自动备份目标分区，请保留备份文件，便于异常时还原。</li>
+<li>不同 ColorOS 版本对应不同方案与提权软件，请以页面实际匹配结果为准。</li>
+</ul>
+</div>
+</section>
+
 <!-- ==================== Fastboot 线刷 ==================== -->
 <section class="section" id="fastboot">
 <div class="section-header">
@@ -1290,7 +1393,7 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 <div class="steps">
 <div class="step">
 <div class="step-title">获取全量包</div>
-<div class="step-content">下载与你设备对应的官方系统全量包（通常为 .zip 格式），用户后台有提供 固件获取 入口。切勿使用三方卡刷包、线刷包。</div>
+<div class="step-content">下载与你设备对应的官方系统全量包（通常为 .zip 格式）。除用户后台「固件获取」入口外，也可在客户端「Rom 固件」中直接下载全量包与售后线刷包。切勿使用三方卡刷包、线刷包。</div>
 </div>
 <div class="step">
 <div class="step-title">解包全量包</div>
@@ -1344,7 +1447,7 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 <div class="steps">
 <div class="step">
 <div class="step-title">获取售后散包</div>
-<div class="step-content">在用户后台 固件站 中下载对应设备的售后线刷包，解压到任意目录。</div>
+<div class="step-content">在用户后台「固件站」或客户端「Rom 固件」中直接下载对应设备的售后线刷包，解压到任意目录。</div>
 </div>
 <div class="step">
 <div class="step-title">进入 Fastboot 模式</div>
@@ -2054,7 +2157,7 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 <footer class="footer">
 <p>小帅全能 TOOL — OPPO / 一加 / 真我 通用刷机工具</p>
 <p style="margin-top:4px">© 2026 R+B玩机乐园工作室 · 小帅</p>
-<p style="margin-top:8px;font-size:12px;opacity:.7">教程更新：2026-12-12 · 客户端版本 26.12.17</p>
+<p style="margin-top:8px;font-size:12px;opacity:.7">教程更新：2026-12-23 · 客户端版本 26.12.23</p>
 <p style="margin-top:4px;font-size:12px;opacity:.7">本工具仅供学习交流使用，请勿用于商业用途</p>
 </footer>
 
