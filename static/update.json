@@ -1,21 +1,19 @@
 {
-  "version": "26.12.19",
-  "dateVersion": "20261215000000",
-  "date": "2026-12-15",
+  "version": "26.12.23",
+  "dateVersion": "20261223000000",
+  "date": "2026-12-23",
   "notes": [
-    "EDL 优化：分区表直读速度提升，大分区刷写/回读输出更清晰，BackupGPT 与 GPT 校验处理更稳",
-    "Fastboot 线刷页新增关闭 VB 验证选项，刷写 vbmeta 时可直接关闭校验",
-    "三横菜单新增快捷全局槽位查询入口，支持 ADB 与 Fastboot 设备"
+    "一键强解：新增「一键强解」页面，支持 8E、8Gen5 / 8EGen5 与 8EE Gen6 系列一键解锁 Bootloader，自动识别机型与 ColorOS 版本匹配方案，内置提权软件安装、分区备份与刷写引导",
+    "导航栏滑轨优化：左侧导航栏滚动条改为细滑轨样式，悬停显示，拖动更顺手，界面更清爽"
   ],
   "url": "https://gitee.com/xiaowan12/toolkit-tauri-app/tree/master/releases",
   "changelog": [
     {
-      "version": "26.12.19",
-      "date": "2026-12-15",
+      "version": "26.12.23",
+      "date": "2026-12-23",
       "notes": [
-        "EDL 优化：分区表直读速度提升，大分区刷写/回读输出更清晰，BackupGPT 与 GPT 校验处理更稳",
-        "Fastboot 线刷页新增关闭 VB 验证选项，刷写 vbmeta 时可直接关闭校验",
-        "三横菜单新增快捷全局槽位查询入口，支持 ADB 与 Fastboot 设备"
+        "一键强解：新增「一键强解」页面，支持 8E、8Gen5 / 8EGen5 与 8EE Gen6 系列一键解锁 Bootloader，自动识别机型与 ColorOS 版本匹配方案，内置提权软件安装、分区备份与刷写引导",
+        "导航栏滑轨优化：左侧导航栏滚动条改为细滑轨样式，悬停显示，拖动更顺手，界面更清爽"
       ]
     },
     {
