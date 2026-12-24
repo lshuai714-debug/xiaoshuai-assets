@@ -1,5 +1,5 @@
 {
-  "version": "26.12.24",
+  "version": "26.12.25",
   "baseUrl": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/assets",
   "sources": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/assets",
@@ -8,7 +8,7 @@
     "https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/assets_storage",
     "https://oneplus.realmegt.eu.org/static/assets_storage"
   ],
-  "generatedAt": "2026-12-24T09:40:00.999Z",
+  "generatedAt": "2026-12-24T17:46:53.000Z",
   "groups": {
     "edl:SDM450": [
       {
