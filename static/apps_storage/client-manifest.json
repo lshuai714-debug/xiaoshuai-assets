@@ -1,26 +1,24 @@
 {
-  "version": "26.12.24",
-  "dateVersion": "20261224000000",
-  "date": "2026-12-24",
+  "version": "26.12.25",
+  "dateVersion": "20261225000000",
+  "date": "2026-12-25",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20559872,
-  "sha256": "44ffc287cb4919edf4df56b71ca84383c212c31cdca86ecce271f32be43b3548",
+  "size": 20602368,
+  "sha256": "df1546f080da82450cb365af94c671e9826439bc7ef5e8d77c80ed12626275ae",
   "notes": [
-    "三横新增「快捷payload解包」悬浮入口：支持便携提取、解包所需镜像文件，不打断当前页面任务与端口联机状态，可缩小为悬浮球（默认右下角、可拖动、可关闭）",
-    "三横新增「快捷下载器」悬浮入口：与解包悬浮球竖排联动，拖动任意一个两个球一起移动；关闭悬浮窗不影响后台下载任务",
-    "三横新增「网页ROM库」入口：点击直接跳转网页",
-    "三横新增「一键投屏」入口：投屏方式与 Root 修补页一致，默认参数 1080 / 2M / 30 FPS",
-    "驱动下载支持关闭/取消：右上角驱动下载中可随时关闭；下载卡住超过 10 秒自动切换下一源",
-    "Root 管理器同步上游更新（公版）：BakaSU v1.0.0_35341、FolkPatch 115478、KernelSU v3.3.2-10-ga142d896_32777、SukiSU_Nova v3.0.1_35203",
-    "小米 Fastboot 线刷页面快捷操作栏新增 EDL 重启按钮"
+    "一键强解：KernelSU 改为自动使用在线资源中的最新公版，后续 KSU 更新无需重新发布客户端",
+    "一键强解：确认框展示 shell root 状态；检测到无 shell root 时，点击继续后自动推送安装对应提权软件（月虹 / Shark）+ 最新公版 KernelSU",
+    "一键强解：推送安装后提示手动完成提权并在 KernelSU 中给 Shell 授权，点击继续重新检测 shell root；未检测到则继续确认复检直至成功",
+    "一键强解：APK 安装支持 adb install 失败后自动推送至设备并用 pm install 回退安装，安装与授权日志更清晰",
+    "一键强解：清理旧版 KernelSU 兼容别名产生的空白占位文件，不再残留 KernelSU_v3.3.2_32767-release.apk 空文件"
   ],
-  "download_url": "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
+  "download_url": "https://oneplus.realmegt.eu.org/api/apps/download-current",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
     "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.24/XiaoshuaiTools.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.25/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "wBT4ifZzo8SSPWpMHF4JlmrbrkHtsEvbJTcf8d2NubIA9sQDiPPxQis8hDF/VumwFuF7N6sbPfnBcVSr9LidBg=="
+  "sig": "Q7+NWieKGKbLEp2kFicse87zzbY616jEknfKy/mbvYkM2qc4sA2CUHZanF7SvDLNn/gihaskrBI4fzJRMzjxBg=="
 }
