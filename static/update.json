@@ -1,16 +1,21 @@
 {
-  "version": "26.12.25",
-  "dateVersion": "20261225000000",
-  "date": "2026-12-25",
+  "version": "26.12.28",
+  "dateVersion": "20261228000000",
+  "date": "2026-12-28",
   "notes": [
-    "一键强解：KernelSU 改为自动使用在线资源中的最新公版，后续 KSU 更新无需重新发布客户端",
-    "一键强解：确认框展示 shell root 状态；检测到无 shell root 时，点击继续后自动推送安装对应提权软件（月虹 / Shark）+ 最新公版 KernelSU",
-    "一键强解：推送安装后提示手动完成提权并在 KernelSU 中给 Shell 授权，点击继续重新检测 shell root；未检测到则继续确认复检直至成功",
-    "一键强解：APK 安装支持 adb install 失败后自动推送至设备并用 pm install 回退安装，安装与授权日志更清晰",
-    "一键强解：清理旧版 KernelSU 兼容别名产生的空白占位文件，不再残留 KernelSU_v3.3.2_32767-release.apk 空文件"
+    "ROM 库：对接 XQTeam ROM 数据 API v2.0，包类型更新为 线刷包 / 全量包 / 回退包 / 增量包（原卡刷包并入全量包、原 OTA 包更名回退包），固件列表新增系统版本（如 ColorOS 16）与「尝鲜」通道标记",
+    "Root 修补：云端自动匹配修补镜像增加失败重试并排除回退包，ROM 库连接异常时提示真实原因，优先选用正式版固件"
   ],
   "url": "https://gitee.com/xiaowan12/toolkit-tauri-app/tree/master/releases",
   "changelog": [
+    {
+      "version": "26.12.28",
+      "date": "2026-12-28",
+      "notes": [
+        "ROM 库：对接 XQTeam ROM 数据 API v2.0，包类型更新为 线刷包 / 全量包 / 回退包 / 增量包（原卡刷包并入全量包、原 OTA 包更名回退包），固件列表新增系统版本（如 ColorOS 16）与「尝鲜」通道标记",
+        "Root 修补：云端自动匹配修补镜像增加失败重试并排除回退包，ROM 库连接异常时提示真实原因，优先选用正式版固件"
+      ]
+    },
     {
       "version": "26.12.25",
       "date": "2026-12-25",
