@@ -3,8 +3,8 @@
   "dateVersion": "20261229000000",
   "date": "2026-12-29",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20617728,
-  "sha256": "481850bd079779e206506770350c0b19882a0af6b0a6b13f8a524f044e19f83f",
+  "size": 20630016,
+  "sha256": "543ba65fd932bb42d9ded213b020fd4583469c5110232c5959074b40e3ce5ab1",
   "notes": [
     "ROM 固件库：新增固件分类筛选，可按 全量包 / 线刷包 / 回退包 / 增量包 / 尝鲜包 筛选",
     "ROM 固件库：搜索匹配升级，机型与版本搜索支持无空格匹配（如「真我GT」「GT8」）"
@@ -17,5 +17,5 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.29/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "ELDKs0oYyRVjLv/GtZpp18/GggRbULmmwlpGdp1UuZNCRD3cJ0xApTG3JtddQHtoKDIojY2Ow42UBY1edkmUDg=="
+  "sig": "7phtC/7c7RnTPQgavNPadYeNWr2iz1FgyLIkqf4pjYn26LIKpdRn376L7GciSE257qxmlMvMnPGCb+UFJJOwBw=="
 }
