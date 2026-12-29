@@ -1,21 +1,21 @@
 {
-  "version": "26.12.28",
-  "dateVersion": "20261228000000",
-  "date": "2026-12-28",
+  "version": "26.12.29",
+  "dateVersion": "20261229000000",
+  "date": "2026-12-29",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20618240,
-  "sha256": "4716ac1614627eab268a323dde5b1ffe989b88c79dbd8a3ef695ee6d7b92d93e",
+  "size": 20617728,
+  "sha256": "481850bd079779e206506770350c0b19882a0af6b0a6b13f8a524f044e19f83f",
   "notes": [
-    "ROM 库：对接 XQTeam ROM 数据 API v2.0，包类型更新为 线刷包 / 全量包 / 回退包 / 增量包（原卡刷包并入全量包、原 OTA 包更名回退包），固件列表新增系统版本（如 ColorOS 16）与「尝鲜」通道标记",
-    "Root 修补：云端自动匹配修补镜像增加失败重试并排除回退包，ROM 库连接异常时提示真实原因，优先选用正式版固件"
+    "ROM 固件库：新增固件分类筛选，可按 全量包 / 线刷包 / 回退包 / 增量包 / 尝鲜包 筛选",
+    "ROM 固件库：搜索匹配升级，机型与版本搜索支持无空格匹配（如「真我GT」「GT8」）"
   ],
   "download_url": "https://oneplus.realmegt.eu.org/api/apps/download-current",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
     "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.28/XiaoshuaiTools.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.29/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "njWRulkkjaNuPs6Scl4SC6hiwynhNqbwe0UUwgcoRGB69Ih5ZShujQZ8WmEXfxkxqB7b1phFPMwDRGLjPgy5DQ=="
+  "sig": "ELDKs0oYyRVjLv/GtZpp18/GggRbULmmwlpGdp1UuZNCRD3cJ0xApTG3JtddQHtoKDIojY2Ow42UBY1edkmUDg=="
 }
