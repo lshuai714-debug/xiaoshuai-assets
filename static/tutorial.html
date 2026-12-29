@@ -229,7 +229,7 @@ pre code{background:none;color:inherit;padding:0}
 <a href="#fb-downgrade" style="padding-left:32px;font-size:12px">熔断降级线刷</a>
 <a href="#fb-fastbootd" style="padding-left:32px;font-size:12px">纯 FastbootD 线刷</a>
 <a href="#edl"><span class="toc-icon">📡</span>EDL 9008 线刷</a>
-<a href="#mtk-inner" style="padding-left:32px;font-size:12px">MTK 线刷（内测）</a>
+<a href="#mtk-inner" style="padding-left:32px;font-size:12px">MTK 线刷</a>
 <a href="#hide"><span class="toc-icon">🛡</span>环境隐藏</a>
 <a href="#scrcpy"><span class="toc-icon">📱</span>Scrcpy 投屏</a>
 <a href="#unpack"><span class="toc-icon">📦</span>Payload 解包</a>
@@ -366,7 +366,8 @@ pre code{background:none;color:inherit;padding:0}
 <tr><td>文件管理、应用管理、分区管理、下载器、GitHub APK</td><td><span class="tag tag-green">可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
 <tr><td>Fastboot 线刷</td><td><span class="tag tag-red">不可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
 <tr><td>EDL 9008 线刷</td><td><span class="tag tag-red">不可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
-<tr><td>MTK 线刷</td><td><span class="tag tag-orange">内测中</span></td><td><span class="tag tag-orange">内测中</span></td></tr>
+<tr><td>一键强解</td><td><span class="tag tag-red">不可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
+<tr><td>MTK 线刷</td><td><span class="tag tag-red">不可用</span></td><td><span class="tag tag-green">可用</span></td></tr>
 <tr><td>Rom 固件</td><td><span class="tag tag-red">不可用</span></td><td><span class="tag tag-orange">需二次开通</span></td></tr>
 </tbody>
 </table>
@@ -414,7 +415,7 @@ pre code{background:none;color:inherit;padding:0}
 <tr><td>🔓</td><td><strong>一键强解</strong></td><td>8E / 8Gen5 / 8EE Gen6 系列一键解锁 Bootloader，自动匹配机型与方案，内置提权与分区备份</td><td><span class="tag tag-green">基础</span></td></tr>
 <tr><td>⚡</td><td><strong>Fastboot 线刷</strong></td><td>全量包 / 售后散包线刷、升降级 / 救砖、熔断降级、Super 合成线刷、纯 FastbootD 线刷等</td><td><span class="tag tag-orange">VIP</span></td></tr>
 <tr><td>📡</td><td><strong>EDL 线刷</strong></td><td>内置海量引导、9008 底层刷写、分区读写、槽位管理、OCDT 生成等</td><td><span class="tag tag-orange">VIP</span></td></tr>
-<tr><td>📲</td><td><strong>MTK 线刷</strong></td><td>DA / Preloader / Auth、读取分区表、整包刷写、全盘备份、目录刷写</td><td><span class="tag tag-orange">内测</span></td></tr>
+<tr><td>📲</td><td><strong>MTK 线刷</strong></td><td>DA / Preloader / Auth、读取分区表、整包刷写、全盘备份、目录刷写</td><td><span class="tag tag-orange">VIP</span></td></tr>
 <tr><td>🛡</td><td><strong>Env 隐藏</strong></td><td>自动检测管理器、安装模块、导入配置、Zygisk / Znctl 隐藏方案</td><td><span class="tag tag-green">基础</span></td></tr>
 <tr><td>📱</td><td><strong>Scrcpy 投屏</strong></td><td>一键投射设备屏幕到电脑，多帧率、多码率、多分辨率自由调节</td><td><span class="tag tag-green">基础</span></td></tr>
 <tr><td>📦</td><td><strong>Payload 解包</strong></td><td>解包全量包提取分区镜像，支持分区表自由选择提取</td><td><span class="tag tag-green">基础</span></td></tr>
@@ -509,7 +510,7 @@ pre code{background:none;color:inherit;padding:0}
 <div class="feature-item"><div class="feature-icon">⬇️</div><div class="feature-name">下载器</div><div class="feature-desc">基于自研 Rust 多连接引擎，支持直链、断点续传、暂停 / 继续、自定义 UA、链接更新、打开文件或目录。</div></div>
 <div class="feature-item"><div class="feature-icon">🐙</div><div class="feature-name">GitHub APK</div><div class="feature-desc">输入 <code>owner/repo</code> 或仓库地址加载 Releases，按正式 / 预发布 / 草稿筛选，可复制链接或加入下载器。</div></div>
 <div class="feature-item"><div class="feature-icon">☁️</div><div class="feature-name">Rom 固件</div><div class="feature-desc">按品牌 → 地区 → 机型浏览在线固件，查看 Android 版本与刷机类型，一键加入下载器。</div></div>
-<div class="feature-item"><div class="feature-icon">📲</div><div class="feature-name">MTK 线刷</div><div class="feature-desc">联发科 BROM / Preloader 模式刷写，支持读取分区表、整包刷写、全盘备份、目录刷写。<span class="tag tag-orange">内测</span></div></div>
+<div class="feature-item"><div class="feature-icon">📲</div><div class="feature-name">MTK 线刷</div><div class="feature-desc">联发科 BROM / Preloader 模式刷写，支持读取分区表、整包刷写、全盘备份、目录刷写。</div></div>
 </div>
 </div>
 
@@ -1682,7 +1683,7 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 <div class="section-header">
 <div class="section-icon" style="background:#fef3c7;color:var(--warning)">📲</div>
 <div>
-<div class="section-title">MTK 线刷（内测）</div>
+<div class="section-title">MTK 线刷</div>
 <div class="section-desc">联发科 BROM / Preloader 模式整包刷写、分区读写与底层修复</div>
 </div>
 </div>
@@ -1691,7 +1692,7 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 <div class="card-title">📲 使用前提</div>
 <div class="alert alert-warning">
 <span class="alert-icon">🧪</span>
-<div>该模块当前处于<strong>内测阶段</strong>，进入页面后需要输入作者发放的内测密码，验证通过后即可使用。</div>
+<div>该模块为 <strong>VIP 会员功能</strong>，开通 VIP 会员后即可使用；进入前会在线校验会员状态，离线状态无法使用。</div>
 </div>
 <div class="steps">
 <div class="step">
@@ -2124,9 +2125,9 @@ Ksu类 APP，首页应显示 工作中 和 Ksu 版本号。
 <p>这些资源已改为按需下载：选择对应芯片、管理器或执行隐藏时才会下载并缓存，首次使用需要联网。下载完成后同一资源不会重复下载，之后可离线使用。</p>
 </div>
 
-<div class="card-subtitle">Q: MTK 线刷显示「内测中」？</div>
+<div class="card-subtitle">Q: MTK 线刷提示 VIP 专属？</div>
 <div style="font-size:13px;color:var(--text2);margin-bottom:16px">
-<p>MTK 线刷仍在内测，入口暂以占位页展示。开放后会通过更新日志与群公告通知，请勿使用来源不明的 scatter 文件提前尝试。</p>
+<p>MTK 线刷已转为 VIP 会员功能，未开通会员时进入会被拦截，点击「升级 VIP」开通后即可使用；使用前仍建议备份重要数据并确认 scatter 与机型匹配。</p>
 </div>
 
 <div class="card-subtitle">Q: 刷写过程中断开连接怎么办？</div>
