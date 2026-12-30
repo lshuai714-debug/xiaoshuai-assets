@@ -1,21 +1,21 @@
 {
-  "version": "26.12.29",
-  "dateVersion": "20261229000000",
-  "date": "2026-12-29",
+  "version": "26.12.30",
+  "dateVersion": "20261230000000",
+  "date": "2026-12-30",
   "filename": "XiaoshuaiTools.exe",
-  "size": 20630016,
-  "sha256": "543ba65fd932bb42d9ded213b020fd4583469c5110232c5959074b40e3ce5ab1",
+  "size": 20650496,
+  "sha256": "ae5858e285a495bc20e390144cb429cdb3b12016f42130aa9bfa5b75f86b07f4",
   "notes": [
-    "ROM 固件库：新增固件分类筛选，可按 全量包 / 线刷包 / 回退包 / 增量包 / 尝鲜包 筛选",
-    "ROM 固件库：搜索匹配升级，机型与版本搜索支持无空格匹配（如「真我GT」「GT8」）"
+    "修复 8E 系列一键强解部分机型、版本遇到的分区表解析错误问题",
+    "修复内置下载器部分链接返回名称乱码的问题"
   ],
   "download_url": "https://oneplus.realmegt.eu.org/api/apps/download-current",
   "download_fallback_url": "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
   "mirrors": [
     "https://oneplus.jiawo.eu.org/d/mobile/xiaoshuai_tools/client/XiaoshuaiTools.exe",
     "https://oneplus.jiawo.eu.org/d/phone/xiaoshuai_tools/client/XiaoshuaiTools.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.29/XiaoshuaiTools.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lshuai714-debug/xiaoshuai-assets/main/static/apps_storage/26.12.30/XiaoshuaiTools.exe",
     "https://oneplus.realmegt.eu.org/static/apps_storage/XiaoshuaiTools.exe"
   ],
-  "sig": "7phtC/7c7RnTPQgavNPadYeNWr2iz1FgyLIkqf4pjYn26LIKpdRn376L7GciSE257qxmlMvMnPGCb+UFJJOwBw=="
+  "sig": "bBU1WnZX2kpB37jE+3JNnKU94dhUY7sncSFEl1WFViQlknT8BzaIbLLhCPRx2uDE3lJ4GKCK7S4Liu+zbuawBQ=="
 }
